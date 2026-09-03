@@ -11,11 +11,11 @@ Phase 0--RTL Engineering and Verification
 
 ## Phase 0 Components
 
--Synchronous FIFO
--Asynchronous FIFO
--Skid buffer
--Round-robin arbiter
--Register slice
--Pipelined multiplier
--SRAM controller
--Stream crossbar
+- Synchronous FIFO
+- Asynchronous FIFO
+- Skid buffer
+- Round-robin arbiter
+- Register slice
+- Pipelined multiplier
+- SRAM controller
+- Stream crossbar
