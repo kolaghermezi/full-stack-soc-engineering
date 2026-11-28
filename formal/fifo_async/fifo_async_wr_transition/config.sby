@@ -1,0 +1,34 @@
+
+[options]
+# Prove the write-pointer register transitions.
+mode prove
+
+# Five formal steps for the base case and k-induction.
+depth 5  
+
+# The FIFO has separate write and read clocks.
+multiclock on
+
+
+[engines]
+# Use the Z3 SMT solver.
+smtbmc z3
+
+
+[script]
+# Read the actual FIFO RTL with formal observation ports enabled.
+read -formal -D FORMAL fifo_async.sv
+
+# Read the registered write-pointer transition harness.
+read -formal -D FORMAL fifo_async_wr_transition_formal.sv
+
+# Set the transition harness as the formal top-level module.
+prep -top fifo_async_wr_transition_formal
+
+
+[files]
+# Stage the actual FIFO RTL.
+rtl/common/fifo_async.sv
+
+# Stage the transition harness.
+formal/fifo_async/fifo_async_wr_transition_formal.sv

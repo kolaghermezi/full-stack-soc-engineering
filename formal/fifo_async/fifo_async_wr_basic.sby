@@ -1,0 +1,33 @@
+[options]
+# Prove the listed assertions rather than merely search for a bounded counterexample.
+mode prove
+
+# These properties are combinational, so only a small depth is needed.
+depth 5
+
+# The instantiated FIFO still contains two independent clock domains.
+multiclock on
+
+
+[engines]
+# Use Yosys SMTBMC with Z3, matching the rest of the Phase-10 flow.
+smtbmc z3
+
+
+[script]
+# Define FORMAL so fifo_async exposes its verification-only observation ports.
+read -formal -D FORMAL fifo_async.sv
+
+# Read the intentionally small basic write-safety formal harness.
+read -formal -D FORMAL fifo_async_wr_basic_formal.sv
+
+# Elaborate the basic write-side harness as the formal top level.
+prep -top fifo_async_wr_basic_formal
+
+
+[files]
+# Stage the actual asynchronous FIFO RTL into the SymbiYosys work directory.
+rtl/common/fifo_async.sv
+
+# Stage the basic write-domain formal harness into the SymbiYosys work directory.
+formal/fifo_async/fifo_async_wr_basic_formal.sv

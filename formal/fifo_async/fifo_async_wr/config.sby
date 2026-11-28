@@ -1,0 +1,33 @@
+[options]
+# Run an inductive proof.
+mode prove
+
+# Use a modest initial proof depth for the write-domain control proof.
+depth 30
+
+# Enable independent write/read clock handling.
+multiclock on
+
+
+[engines]
+# Use Yosys SMTBMC with the Z3 solver.
+smtbmc z3
+
+
+[script]
+# Define FORMAL so fifo_async exposes its verification-only observation ports.
+read -formal -D FORMAL fifo_async.sv
+
+# Parse the formal harness under the same FORMAL build configuration.
+read -formal -D FORMAL fifo_async_wr_formal.sv
+
+# Elaborate the write-domain formal harness as the top-level module.
+prep -top fifo_async_wr_formal
+
+
+[files]
+# Stage the asynchronous FIFO RTL into the SBY working directory.
+rtl/common/fifo_async.sv
+
+# Stage the write-domain formal harness into the SBY working directory.
+formal/fifo_async/fifo_async_wr_formal.sv

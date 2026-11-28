@@ -1,0 +1,17 @@
+
+[options]
+mode prove
+depth 5
+multiclock on
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_rd_basic_formal.sv
+prep -top fifo_async_rd_basic_formal
+
+[files]
+rtl/common/fifo_async.sv
+formal/fifo_async/fifo_async_rd_basic_formal.sv

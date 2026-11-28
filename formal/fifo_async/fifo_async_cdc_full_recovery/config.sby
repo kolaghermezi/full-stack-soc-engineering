@@ -1,0 +1,16 @@
+[options]
+mode cover
+depth 35
+multiclock on
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL -D FIFO_CDC_FULL fifo_async_cdc_recovery_formal.sv
+prep -top fifo_async_cdc_recovery_formal
+
+[files]
+rtl/common/fifo_async.sv
+formal/fifo_async/fifo_async_cdc_recovery_formal.sv

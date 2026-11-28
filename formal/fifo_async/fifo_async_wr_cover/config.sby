@@ -1,0 +1,15 @@
+[options]
+mode cover
+depth 20
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_wr_cover_formal.sv
+prep -top fifo_async_wr_cover_formal
+
+[files]
+rtl/common/fifo_async.sv
+formal/fifo_async/fifo_async_wr_cover_formal.sv

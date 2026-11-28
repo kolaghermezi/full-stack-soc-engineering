@@ -1,0 +1,15 @@
+[options]
+mode prove
+depth 10
+
+[engines]
+abc pdr
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_wr_gray_reg_formal.sv
+prep -top fifo_async_wr_gray_reg_formal
+
+[files]
+rtl/common/fifo_async.sv
+formal/fifo_async/fifo_async_wr_gray_reg_formal.sv

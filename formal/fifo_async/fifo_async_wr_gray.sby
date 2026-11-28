@@ -1,0 +1,34 @@
+[options]
+# Prove the isolated write-pointer Gray-code invariant.
+mode prove
+
+# A small depth is sufficient because this property is local to each registered
+# write-pointer update and should be inductive once reset history is established.
+depth 5
+
+# The instantiated asynchronous FIFO still contains independent write/read clocks.
+multiclock on
+
+
+[engines]
+# Use the same Yosys SMTBMC + Z3 flow as the successful 10A-1 proof.
+smtbmc z3
+
+
+[script]
+# Define FORMAL so fifo_async exposes its verification-only observation ports.
+read -formal -D FORMAL fifo_async.sv
+
+# Read the isolated write-pointer Gray-code formal harness.
+read -formal -D FORMAL fifo_async_wr_gray_formal.sv
+
+# Elaborate the Gray-code harness as the top-level formal design.
+prep -top fifo_async_wr_gray_formal
+
+
+[files]
+# Stage the actual asynchronous FIFO RTL into the SymbiYosys work directory.
+rtl/common/fifo_async.sv
+
+# Stage the isolated write-pointer Gray-code harness into the work directory.
+formal/fifo_async/fifo_async_wr_gray_formal.sv
