@@ -1,0 +1,19 @@
+[options]
+mode prove
+depth 16
+multiclock on
+
+[engines]
+abc pdr
+
+[script]
+read -formal -sv fifo_sync.sv
+read -formal -sv fifo_sync_instrumented.sv
+read -formal -sv fifo_sync_equiv_miter.sv
+chparam -set DATA_WIDTH 8 -set DEPTH 1 fifo_sync_equiv_miter
+prep -top fifo_sync_equiv_miter
+
+[files]
+rtl/common/fifo_sync.sv
+formal/fifo_sync/fifo_sync_instrumented.sv
+formal/fifo_sync/fifo_sync_equiv_miter.sv

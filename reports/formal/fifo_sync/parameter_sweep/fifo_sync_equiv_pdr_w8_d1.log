@@ -1,0 +1,53 @@
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1'.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_sync.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1/src/fifo_sync.sv'.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_instrumented.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1/src/fifo_sync_instrumented.sv'.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_miter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1/src/fifo_sync_equiv_miter.sv'.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: abc pdr
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] base: starting process "cd formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] base: finished (returncode=0)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] prep: starting process "cd formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1/model; yosys -ql design_prep.log design_prep.ys"
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] prep: finished (returncode=0)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] aig: starting process "cd formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] aig: finished (returncode=0)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: starting process "cd formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 159. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 1 : 0 2                                                                 1     3      0.00 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 2 : 0 2 1                                                               1     4      0.00 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 3 : 0 4 21 44                                                           5    47      0.01 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 4 : 0 4 3 21 21 ~20                                                      1    47      0.01 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 5 : 0 4 3 20 21 5 ~20                                                    2    47      0.02 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 6 : 0 4 3 28 33 18 34 ~20                                                7    65      0.03 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 6 : 0 4 3 34 45 40 64 ~20                                                5    77      0.05 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 6 : 0 4 3 38 53 57 90 ~20                                                5    81      0.06 sec  T/O =  0  PRV =  0
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Proved output 0 in frame 6.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Proved output 1 in frame 6.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 7 : 0 4 3 38 36 33 9 36 ~77                                              1    81      0.07 sec  T/O =  0  PRV =  2
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 8 : 0 4 3 38 36 33 9 16 4 ~85                                            0    81      0.08 sec  T/O =  0  PRV =  2
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 9 : 0 4 3 38 36 33 9 16 9 -4 ~85                                 1    81      0.08 sec  T/O =  0  PRV =  2
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 10 : 0 4 3 38 36 33 9 16 19 14 13 ~77                                     5    81      0.10 sec  T/O =  0  PRV =  2
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 11 : 0 4 3 38 36 33 9 6 6 7 7 9 ~97                                       5    81      0.11 sec  T/O =  0  PRV =  2
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Proved output 2 in frame 11.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: 12 : 0 4 3 38 36 33 9 0 0 0 0 0 -9 ~114                           0    81      0.12 sec  T/O =  0  PRV =  3
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Block =   17  Oblig =   493  Clause =   336  Call =  3620 (sat=71.3%)  Cex =   0  Start =   6
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: SAT solving =     0.07 sec ( 54.81 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: unsat     =     0.01 sec (  4.64 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: sat       =     0.06 sec ( 50.17 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Generalize  =     0.04 sec ( 34.45 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Push clause =     0.02 sec ( 19.08 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Ternary sim =     0.00 sec (  1.05 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Containment =     0.00 sec (  0.10 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: CNF compute =     0.00 sec (  2.02 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: TOTAL       =     0.12 sec (100.00 %)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Property proved.  Time =     0.13 sec
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Counter-example is not available.
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: finished (returncode=0)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] engine_0: Status returned by engine: PASS
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] summary: engine_0 (abc pdr) returned PASS
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] summary: engine_0 did not produce any traces
+SBY 11:46:09 [formal/fifo_sync/fifo_sync_equiv_pdr_w8_d1] DONE (PASS, rc=0)

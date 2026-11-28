@@ -1,0 +1,5 @@
+START fifo_sync DW=8 DEPTH=16 SEED=1 RANDOM_CYCLES=2000
+COVER cycles=2117 checks=4233 resets=9 writes=1568 reads=1515 concurrent=1138
+COVER full_hits=17 empty_hits=117 blocked_writes=12 blocked_reads=92 write_wraps=94 read_wraps=90
+PASS fifo_sync DW=8 DEPTH=16 SEED=1
+tb/fifo_sync/tb_fifo_sync.sv:213: $finish called at 21176000 (1ps)

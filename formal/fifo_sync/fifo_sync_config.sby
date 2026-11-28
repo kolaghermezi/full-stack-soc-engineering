@@ -1,0 +1,69 @@
+# ============================================================================
+# Synchronous FIFO Formal Verification Configuration
+# ============================================================================
+
+# Define independently selectable formal tasks.
+[tasks]
+prove
+cover
+
+
+# ============================================================================
+# Formal run options
+# ============================================================================
+
+[options]
+
+# Prove that all assertions hold.
+prove: mode prove
+
+# Search for traces satisfying cover properties.
+cover: mode cover
+
+# Maximum formal depth for the proof task.
+prove: depth 40
+
+# Allow greater exploration depth for coverage.
+cover: depth 80
+
+# Required because the harness uses $global_clock.
+multiclock on
+
+
+# ============================================================================
+# Formal engines
+# ============================================================================
+
+[engines]
+
+# Use SMT-based model checking with Z3.
+smtbmc z3
+
+
+# ============================================================================
+# Yosys formal elaboration
+# ============================================================================
+
+[script]
+
+# SBY stages this file from rtl/common/ into its source workspace.
+read -formal -sv fifo_sync.sv
+
+# SBY stages this file from formal/fifo_sync/ into its source workspace.
+read -formal -sv fifo_sync_formal.sv
+
+# Use the formal harness, not the DUT itself, as the formal top level.
+prep -top fifo_sync_formal
+
+
+# ============================================================================
+# Source files
+# ============================================================================
+
+[files]
+
+# Repository location of synthesizable FIFO RTL.
+rtl/common/fifo_sync.sv
+
+# Repository location of formal verification harness.
+formal/fifo_sync/fifo_sync_formal.sv

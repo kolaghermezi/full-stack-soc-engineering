@@ -1,0 +1,18 @@
+COMMAND: verilator --lint-only -Wall --top-module fifo_sync -GDATA_WIDTH=8 -GDEPTH=-1 rtl/common/fifo_sync.sv
+%Warning-ASCRANGE: rtl/common/fifo_sync.sv:31:22: Ascending bit range vector: left < right of bit range: [-1:0]
+                                                : ... note: In instance 'fifo_sync'
+   31 |     localparam logic [COUNT_WIDTH-1:0] DEPTH_COUNT =
+      |                      ^
+                   ... For warning description see https://verilator.org/warn/ASCRANGE?v=5.032
+                   ... Use "/* verilator lint_off ASCRANGE */" and lint_on around source to disable this message.
+%Error: rtl/common/fifo_sync.sv:32:20: Size-changing cast to zero or negative size
+                                     : ... note: In instance 'fifo_sync'
+   32 |         COUNT_WIDTH'(DEPTH);
+      |                    ^
+%Warning-WIDTHEXPAND: rtl/common/fifo_sync.sv:31:40: Operator VAR 'DEPTH_COUNT' expects 2 bits on the Initial value, but Initial value's SEL generates 1 bits.
+                                                   : ... note: In instance 'fifo_sync'
+   31 |     localparam logic [COUNT_WIDTH-1:0] DEPTH_COUNT =
+      |                                        ^~~~~~~~~~~
+%Error: Exiting due to 1 error(s), 2 warning(s)
+
+EXIT_CODE: 1

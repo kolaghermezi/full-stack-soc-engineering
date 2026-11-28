@@ -1,0 +1,212 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Running command `
+read_verilog -sv rtl/common/fifo_sync.sv
+hierarchy -check -top fifo_sync
+proc
+opt
+check -assert
+stat
+' --
+
+1. Executing Verilog-2005 frontend: rtl/common/fifo_sync.sv
+Parsing SystemVerilog input from `rtl/common/fifo_sync.sv' to AST representation.
+Generating RTLIL representation for module `\fifo_sync'.
+Successfully finished Verilog frontend.
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+
+2.1. Analyzing design hierarchy..
+Top module:  \fifo_sync
+
+2.2. Analyzing design hierarchy..
+Top module:  \fifo_sync
+Removed 0 unused modules.
+
+3. Executing PROC pass (convert processes to netlists).
+
+3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$rtl/common/fifo_sync.sv:51$8 in module fifo_sync.
+Removed a total of 0 dead cases.
+
+3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 3 assignments to connections.
+
+3.4. Executing PROC_INIT pass (extract init attributes).
+
+3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~8 debug messages>
+
+3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+     1/10: $2$memwr$\mem$rtl/common/fifo_sync.sv:61$1_EN[31:0]$18
+     2/10: $2$memwr$\mem$rtl/common/fifo_sync.sv:61$1_DATA[31:0]$17
+     3/10: $2$memwr$\mem$rtl/common/fifo_sync.sv:61$1_ADDR[3:0]$16
+     4/10: $1$memwr$\mem$rtl/common/fifo_sync.sv:61$1_EN[31:0]$15
+     5/10: $1$memwr$\mem$rtl/common/fifo_sync.sv:61$1_DATA[31:0]$14
+     6/10: $1$memwr$\mem$rtl/common/fifo_sync.sv:61$1_ADDR[3:0]$13
+     7/10: $0\rd_ptr[3:0]
+     8/10: $0\wr_ptr[3:0]
+     9/10: $0\occupancy[4:0]
+    10/10: $0\out_data[31:0]
+
+3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\fifo_sync.\out_data' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$80' with positive edge clock.
+Creating register for signal `\fifo_sync.\occupancy' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$81' with positive edge clock.
+Creating register for signal `\fifo_sync.\wr_ptr' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$82' with positive edge clock.
+Creating register for signal `\fifo_sync.\rd_ptr' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$83' with positive edge clock.
+Creating register for signal `\fifo_sync.$memwr$\mem$rtl/common/fifo_sync.sv:61$1_ADDR' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$84' with positive edge clock.
+Creating register for signal `\fifo_sync.$memwr$\mem$rtl/common/fifo_sync.sv:61$1_DATA' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$85' with positive edge clock.
+Creating register for signal `\fifo_sync.$memwr$\mem$rtl/common/fifo_sync.sv:61$1_EN' using process `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+  created $dff cell `$procdff$86' with positive edge clock.
+
+3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 8 empty switches in `\fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+Removing empty process `fifo_sync.$proc$rtl/common/fifo_sync.sv:51$8'.
+Cleaned up 8 empty switches.
+
+3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync.
+<suppressed ~11 debug messages>
+
+4. Executing OPT pass (performing simple optimizations).
+
+4.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync.
+
+4.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync'.
+Removed a total of 0 cells.
+
+4.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_sync..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$42.
+    dead port 2/2 on $mux $procmux$36.
+    dead port 2/2 on $mux $procmux$30.
+Removed 3 multiplexer ports.
+<suppressed ~7 debug messages>
+
+4.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_sync.
+    Consolidated identical input bits for $mux cell $procmux$27:
+      Old ports: A=0, B=32'11111111111111111111111111111111, Y=$procmux$27_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$27_Y [0]
+      New connections: $procmux$27_Y [31:1] = { $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] $procmux$27_Y [0] }
+  Optimizing cells in module \fifo_sync.
+    Consolidated identical input bits for $mux cell $procmux$45:
+      Old ports: A=0, B=$2$memwr$\mem$rtl/common/fifo_sync.sv:61$1_EN[31:0]$18, Y=$procmux$45_Y
+      New ports: A=1'0, B=$procmux$27_Y [0], Y=$procmux$45_Y [0]
+      New connections: $procmux$45_Y [31:1] = { $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] $procmux$45_Y [0] }
+  Optimizing cells in module \fifo_sync.
+Performed a total of 2 changes.
+
+4.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync'.
+Removed a total of 0 cells.
+
+4.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$80 ($dff) from module fifo_sync (D = $procmux$75_Y, Q = \out_data, rval = 0).
+Adding EN signal on $auto$ff.cc:266:slice$88 ($sdff) from module fifo_sync (D = $memrd$\mem$rtl/common/fifo_sync.sv:66$19_DATA, Q = \out_data).
+Adding SRST signal on $procdff$81 ($dff) from module fifo_sync (D = $procmux$69_Y, Q = \occupancy, rval = 5'00000).
+Adding EN signal on $auto$ff.cc:266:slice$90 ($sdff) from module fifo_sync (D = $procmux$69_Y, Q = \occupancy).
+Adding SRST signal on $procdff$82 ($dff) from module fifo_sync (D = $procmux$64_Y, Q = \wr_ptr, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:266:slice$94 ($sdff) from module fifo_sync (D = $procmux$62_Y, Q = \wr_ptr).
+Adding SRST signal on $procdff$83 ($dff) from module fifo_sync (D = $procmux$56_Y, Q = \rd_ptr, rval = 4'0000).
+Adding EN signal on $auto$ff.cc:266:slice$96 ($sdff) from module fifo_sync (D = $procmux$54_Y, Q = \rd_ptr).
+
+4.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync..
+Removed 11 unused cells and 51 unused wires.
+<suppressed ~12 debug messages>
+
+4.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync.
+<suppressed ~1 debug messages>
+
+4.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_sync..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~6 debug messages>
+
+4.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_sync.
+Performed a total of 0 changes.
+
+4.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync'.
+Removed a total of 0 cells.
+
+4.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+4.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync..
+
+4.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync.
+
+4.16. Finished OPT passes. (There is nothing left to do.)
+
+5. Executing CHECK pass (checking for obvious problems).
+Checking module fifo_sync...
+Found and reported 0 problems.
+
+6. Printing statistics.
+
+=== fifo_sync ===
+
+   Number of wires:                 34
+   Number of wire bits:            291
+   Number of public wires:          15
+   Number of public wire bits:      87
+   Number of ports:                 11
+   Number of port bits:             77
+   Number of memories:               1
+   Number of memory bits:          512
+   Number of processes:              0
+   Number of cells:                 30
+     $add                            3
+     $eq                             5
+     $logic_and                      2
+     $logic_not                      3
+     $memrd                          1
+     $memwr_v2                       1
+     $mux                            8
+     $pmux                           1
+     $reduce_bool                    1
+     $sdffe                          4
+     $sub                            1
+
+End of script. Logfile hash: f3c2167fc6, CPU: user 0.04s system 0.03s, MEM: 14.24 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 28% 4x opt_expr (0 sec), 22% 2x opt_clean (0 sec), ...

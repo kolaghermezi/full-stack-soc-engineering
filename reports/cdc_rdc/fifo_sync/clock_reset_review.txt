@@ -1,0 +1,22 @@
+6:    input  logic                         rst_n,
+18:    output logic [$clog2(DEPTH+1)-1:0]   occupancy
+19:    //output logic [COUNT_DEPTH-1:0]     occupancy --> declaring localparam inside module body isn't available to size a port declaration appearing before it
+34:    logic [PTR_WIDTH-1:0] wr_ptr;
+35:    logic [PTR_WIDTH-1:0] rd_ptr;
+42:    assign empty = (occupancy == 0);
+43:    assign full  = (occupancy == DEPTH_COUNT);
+51:    always_ff @(posedge clk) begin
+52:        if (!rst_n) begin
+53:            wr_ptr    <= '0;
+54:            rd_ptr    <= '0;
+55:            occupancy <= '0;
+61:                mem[wr_ptr] <= in_data;
+66:                out_data <= mem[rd_ptr];
+71:                if (wr_ptr == LAST_ADDR)
+72:                    wr_ptr <= '0;
+74:                    wr_ptr <= wr_ptr + 1'b1;
+79:                if (rd_ptr == LAST_ADDR)
+80:                    rd_ptr <= '0;
+82:                    rd_ptr <= rd_ptr + 1'b1;
+87:                2'b10: occupancy <= occupancy + 1'b1;
+88:                2'b01: occupancy <= occupancy - 1'b1;
