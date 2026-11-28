@@ -1,0 +1,14 @@
+[options]
+mode prove
+depth 40
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv skid_buffer.sv skid_buffer_formal.sv
+prep -top skid_buffer_formal
+
+[files]
+rtl/common/skid_buffer.sv
+formal/skid_buffer/skid_buffer_formal.sv

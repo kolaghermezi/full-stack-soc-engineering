@@ -1,0 +1,15 @@
+[options]
+mode prove
+depth 40
+
+[engines]
+abc pdr
+
+[script]
+read -formal -sv skid_buffer.sv skid_buffer_formal.sv
+chparam -set DATA_WIDTH 32 -set CLEAR_DATA_ON_RESET 0 skid_buffer_formal
+prep -top skid_buffer_formal
+
+[files]
+rtl/common/skid_buffer.sv
+formal/skid_buffer/skid_buffer_formal.sv

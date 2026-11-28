@@ -1,0 +1,39 @@
+PASS: 128-bit output vector aliases resolved
+===== SDC OUTPUT LOAD COMMANDS =====
+Load: 0.01 pF, Ports: in_ready out_valid
+Load: 0.01 pF, Ports: out_data[*]
+PASS: Output load commands verified
+===== FULL NETLIST CAPACITANCE AUDIT =====
+Netlist: build/skid_buffer/sky130_fanout_repair_v2/skid_w128_c0.v
+Units: pF
+Cells: 432
+Verilog assignments: 1
+Simple aliases resolved: 1
+Driver nets evaluated: 432
+Missing driver limits: 0
+Missing sink capacitances: 0
+Multiple-driver nets: 0
+Capacitance violations: 0
+\n===== WORST 20 MARGINS =====
+_006_                        _158_/Y        load=0.009327 limit=0.074168 margin=+0.064841 pF
+in_ready                     _173_/Y        load=0.010000 limit=0.082407 margin=+0.072407 pF
+_017_                        _184_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_018_                        _195_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_019_                        _206_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_020_                        _217_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_021_                        _228_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_022_                        _239_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_023_                        _250_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_024_                        _261_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_025_                        _272_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_026_                        _283_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_027_                        _294_/X        load=0.032150 limit=0.130015 margin=+0.097865 pF
+_012_                        _166_/X        load=0.031280 limit=0.130015 margin=+0.098735 pF
+_011_                        _165_/X        load=0.031038 limit=0.130015 margin=+0.098977 pF
+_016_                        _183_/X        load=0.021030 limit=0.130015 margin=+0.108985 pF
+_004_                        _156_/X        load=0.016216 limit=0.130015 margin=+0.113799 pF
+_005_                        _157_/X        load=0.016026 limit=0.130015 margin=+0.113989 pF
+_009_                        _163_/Y        load=0.005407 limit=0.143748 margin=+0.138341 pF
+_010_                        _164_/Y        load=0.006309 limit=0.146494 margin=+0.140185 pF
+\n===== VIOLATING NETS =====
+\nPASS: All evaluated cell outputs meet the preliminary maximum-capacitance limits
