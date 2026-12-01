@@ -1,0 +1,16 @@
+[options]
+mode prove
+depth 40
+
+[engines]
+abc pdr
+
+[script]
+read -formal -sv rr_arbiter_c0.sv rr_arbiter.sv rr_equiv.sv
+chparam -set NUM_REQ 16 rr_equiv
+prep -top rr_equiv
+
+[files]
+rtl/archive/rr_arbiter/rr_arbiter_c0.sv
+rtl/common/rr_arbiter.sv
+formal/rr_arbiter/equiv/rr_equiv.sv

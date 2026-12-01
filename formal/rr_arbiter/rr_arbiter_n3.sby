@@ -1,0 +1,15 @@
+[options]
+mode prove
+depth 40
+
+[engines]
+abc pdr
+
+[script]
+read -formal -sv rr_arbiter.sv rr_arbiter_formal.sv
+chparam -set NUM_REQ 3 rr_arbiter_formal
+prep -top rr_arbiter_formal
+
+[files]
+rtl/common/rr_arbiter.sv
+formal/rr_arbiter/rr_arbiter_formal.sv
