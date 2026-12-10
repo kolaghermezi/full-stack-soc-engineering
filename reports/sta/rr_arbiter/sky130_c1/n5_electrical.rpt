@@ -1,0 +1,113 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+
+=====================================
+RR ARBITER - SKY130 PRE-LAYOUT STA
+=====================================
+Clock: 10 ns, ideal
+Input delay: min=0, max=1 ns
+Output delay: min=0, max=1 ns
+Output load: 0.01 pF
+No extracted interconnect parasitics
+
+===== MAX DELAY / SETUP =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[1] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[0] (in)
+   0.23    1.23 ^ _37_/X (sky130_fd_sc_hd__or4b_1)
+   0.15    1.38 v _42_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.72    2.10 ^ _47_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.00    2.10 ^ grant[1] (out)
+           2.10   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -2.10   data arrival time
+---------------------------------------------------------
+           6.90   slack (MET)
+
+
+
+===== MIN DELAY / HOLD =====
+Startpoint: req[4] (input port clocked by clk)
+Endpoint: grant_valid (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ req[4] (in)
+   0.15    0.15 ^ _32_/X (sky130_fd_sc_hd__lpflow_inputiso1p_1)
+   0.00    0.15 ^ grant_valid (out)
+           0.15   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.15   data arrival time
+---------------------------------------------------------
+           0.15   slack (MET)
+
+
+
+===== UNCONSTRAINED PATH CHECK =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[1] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[0] (in)
+   0.23    1.23 ^ _37_/X (sky130_fd_sc_hd__or4b_1)
+   0.15    1.38 v _42_/Y (sky130_fd_sc_hd__o211ai_1)
+   0.72    2.10 ^ _47_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.00    2.10 ^ grant[1] (out)
+           2.10   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -2.10   data arrival time
+---------------------------------------------------------
+           6.90   slack (MET)
+
+
+
+===== STA COMPLETE =====
+
+===== MAX TRANSITION AUDIT =====
+
+===== ELECTRICAL AUDIT COMPLETE =====

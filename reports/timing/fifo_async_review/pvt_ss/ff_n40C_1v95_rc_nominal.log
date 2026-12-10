@@ -1,0 +1,1021 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+===== PVT INPUTS =====
+Case: ff_n40C_1v95_rc_nominal
+Cell Liberty: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ff_n40C_1v95.lib
+SPEF: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/fifo_async/review/rcx_ss_nominal/fifo_async_ss_nominal.spef
+===== PARASITIC ANNOTATION COVERAGE =====
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+===== PVT TIMING =====
+===== PATH crossing $auto$ff.cc:266:slice$637 $auto$ff.cc:266:slice$1170 max =====
+Startpoint: $auto$ff.cc:266:slice$637
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1170
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$637/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$637/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.09    0.28 v $abc$2805$auto$blifparse.cc:396:parse_blif$2883/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.28 v $auto$ff.cc:266:slice$1170/D (sky130_fd_sc_hd__dfxtp_2)
+           0.28   data arrival time
+
+  10.00   10.00   max_delay
+  -0.07    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -0.28   data arrival time
+---------------------------------------------------------
+           9.65   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 max =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.37 v $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.47 v $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.47 v $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           0.47   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.17   14.17   clock network delay (propagated)
+   0.00   14.17   clock reconvergence pessimism
+          14.17 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   14.11   library setup time
+          14.11   data required time
+---------------------------------------------------------
+          14.11   data required time
+          -0.47   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 min =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 ^ $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.44 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           0.44   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17   clock reconvergence pessimism
+           0.17 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.16   library hold time
+           0.16   data required time
+---------------------------------------------------------
+           0.16   data required time
+          -0.44   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$638 $auto$ff.cc:266:slice$1171 max =====
+Startpoint: $auto$ff.cc:266:slice$638
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1171
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$638/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$638/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.30 v $abc$2805$auto$blifparse.cc:396:parse_blif$2884/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.30 v $auto$ff.cc:266:slice$1171/D (sky130_fd_sc_hd__dfxtp_2)
+           0.30   data arrival time
+
+  10.00   10.00   max_delay
+  -0.07    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+           9.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 max =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 v $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.47 v $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.47 v $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           0.47   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.17   14.17   clock network delay (propagated)
+   0.00   14.17   clock reconvergence pessimism
+          14.17 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   14.10   library setup time
+          14.10   data required time
+---------------------------------------------------------
+          14.10   data required time
+          -0.47   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 min =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.43 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           0.43   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17   clock reconvergence pessimism
+           0.17 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.15   library hold time
+           0.15   data required time
+---------------------------------------------------------
+           0.15   data required time
+          -0.43   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$639 $auto$ff.cc:266:slice$1172 max =====
+Startpoint: $auto$ff.cc:266:slice$639
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1172
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$639/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$639/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.30 v $abc$2805$auto$blifparse.cc:396:parse_blif$2885/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.30 v $auto$ff.cc:266:slice$1172/D (sky130_fd_sc_hd__dfxtp_2)
+           0.30   data arrival time
+
+  10.00   10.00   max_delay
+  -0.07    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+           9.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 max =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.37 v $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.47 v $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.47 v $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           0.47   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.17   14.17   clock network delay (propagated)
+   0.00   14.17   clock reconvergence pessimism
+          14.17 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   14.11   library setup time
+          14.11   data required time
+---------------------------------------------------------
+          14.11   data required time
+          -0.47   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 min =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 ^ $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.44 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           0.44   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17   clock reconvergence pessimism
+           0.17 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.16   library hold time
+           0.16   data required time
+---------------------------------------------------------
+           0.16   data required time
+          -0.44   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$640 $auto$ff.cc:266:slice$1173 max =====
+Startpoint: $auto$ff.cc:266:slice$640
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1173
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$640/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.20    0.20 v $auto$ff.cc:266:slice$640/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.31 v $abc$2805$auto$blifparse.cc:396:parse_blif$2886/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.31 v $auto$ff.cc:266:slice$1173/D (sky130_fd_sc_hd__dfxtp_2)
+           0.31   data arrival time
+
+  10.00   10.00   max_delay
+  -0.07    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -0.31   data arrival time
+---------------------------------------------------------
+           9.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 max =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.37 v $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.47 v $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.47 v $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           0.47   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.17   14.17   clock network delay (propagated)
+   0.00   14.17   clock reconvergence pessimism
+          14.17 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   14.10   library setup time
+          14.10   data required time
+---------------------------------------------------------
+          14.10   data required time
+          -0.47   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 min =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 ^ $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.08    0.44 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           0.44   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17   clock reconvergence pessimism
+           0.17 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.16   library hold time
+           0.16   data required time
+---------------------------------------------------------
+           0.16   data required time
+          -0.44   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$641 $auto$ff.cc:266:slice$1174 max =====
+Startpoint: $auto$ff.cc:266:slice$641
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1174
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$641/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.22    0.22 v $auto$ff.cc:266:slice$641/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.34 v $abc$2805$auto$blifparse.cc:396:parse_blif$2887/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.34 v $auto$ff.cc:266:slice$1174/D (sky130_fd_sc_hd__dfxtp_2)
+           0.34   data arrival time
+
+  10.00   10.00   max_delay
+  -0.07    9.93   library setup time
+           9.93   data required time
+---------------------------------------------------------
+           9.93   data required time
+          -0.34   data arrival time
+---------------------------------------------------------
+           9.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 max =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 v $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.48 v $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.48 v $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           0.48   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.17   14.17   clock network delay (propagated)
+   0.00   14.17   clock reconvergence pessimism
+          14.17 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   14.10   library setup time
+          14.10   data required time
+---------------------------------------------------------
+          14.10   data required time
+          -0.48   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 min =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 ^ $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.08    0.44 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           0.44   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17   clock reconvergence pessimism
+           0.17 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.16   library hold time
+           0.16   data required time
+---------------------------------------------------------
+           0.16   data required time
+          -0.44   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$567 $auto$ff.cc:266:slice$1190 max =====
+Startpoint: $auto$ff.cc:266:slice$567
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1190
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$567/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$567/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.30 v $abc$2805$auto$blifparse.cc:396:parse_blif$2893/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.30 v $auto$ff.cc:266:slice$1190/D (sky130_fd_sc_hd__dfxtp_2)
+           0.30   data arrival time
+
+  14.00   14.00   max_delay
+  -0.07   13.93   library setup time
+          13.93   data required time
+---------------------------------------------------------
+          13.93   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 max =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.62 v $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.09    0.71 v $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.71 v $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           0.71   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.43   10.43   clock network delay (propagated)
+   0.00   10.43   clock reconvergence pessimism
+          10.43 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   10.36   library setup time
+          10.36   data required time
+---------------------------------------------------------
+          10.36   data required time
+          -0.71   data arrival time
+---------------------------------------------------------
+           9.65   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 min =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.61 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.68 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.68 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           0.68   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.41   library hold time
+           0.41   data required time
+---------------------------------------------------------
+           0.41   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+           0.27   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$568 $auto$ff.cc:266:slice$1191 max =====
+Startpoint: $auto$ff.cc:266:slice$568
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1191
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$568/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$568/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.30 v $abc$2805$auto$blifparse.cc:396:parse_blif$2894/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.30 v $auto$ff.cc:266:slice$1191/D (sky130_fd_sc_hd__dfxtp_2)
+           0.30   data arrival time
+
+  14.00   14.00   max_delay
+  -0.07   13.93   library setup time
+          13.93   data required time
+---------------------------------------------------------
+          13.93   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 max =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.62 v $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.72 v $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.72 v $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           0.72   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.43   10.43   clock network delay (propagated)
+   0.00   10.43   clock reconvergence pessimism
+          10.43 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   10.36   library setup time
+          10.36   data required time
+---------------------------------------------------------
+          10.36   data required time
+          -0.72   data arrival time
+---------------------------------------------------------
+           9.64   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 min =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.62 ^ $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.69 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.69 ^ $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           0.69   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.41   library hold time
+           0.41   data required time
+---------------------------------------------------------
+           0.41   data required time
+          -0.69   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$569 $auto$ff.cc:266:slice$1192 max =====
+Startpoint: $auto$ff.cc:266:slice$569
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1192
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$569/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$569/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.30 v $abc$2805$auto$blifparse.cc:396:parse_blif$2895/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.30 v $auto$ff.cc:266:slice$1192/D (sky130_fd_sc_hd__dfxtp_2)
+           0.30   data arrival time
+
+  14.00   14.00   max_delay
+  -0.07   13.93   library setup time
+          13.93   data required time
+---------------------------------------------------------
+          13.93   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 max =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.62 v $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.73 v $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.73 v $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           0.73   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.43   10.43   clock network delay (propagated)
+   0.00   10.43   clock reconvergence pessimism
+          10.43 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   10.36   library setup time
+          10.36   data required time
+---------------------------------------------------------
+          10.36   data required time
+          -0.73   data arrival time
+---------------------------------------------------------
+           9.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 min =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.61 ^ $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.08    0.69 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.69 ^ $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           0.69   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.41   library hold time
+           0.41   data required time
+---------------------------------------------------------
+           0.41   data required time
+          -0.69   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$570 $auto$ff.cc:266:slice$1193 max =====
+Startpoint: $auto$ff.cc:266:slice$570
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1193
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$570/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.19 v $auto$ff.cc:266:slice$570/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.30 v $abc$2805$auto$blifparse.cc:396:parse_blif$2896/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.30 v $auto$ff.cc:266:slice$1193/D (sky130_fd_sc_hd__dfxtp_2)
+           0.30   data arrival time
+
+  14.00   14.00   max_delay
+  -0.07   13.93   library setup time
+          13.93   data required time
+---------------------------------------------------------
+          13.93   data required time
+          -0.30   data arrival time
+---------------------------------------------------------
+          13.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 max =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.42    0.42   clock network delay (propagated)
+   0.00    0.42 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.61 v $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.72 v $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.72 v $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           0.72   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.42   10.42   clock network delay (propagated)
+   0.00   10.42   clock reconvergence pessimism
+          10.42 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   10.36   library setup time
+          10.36   data required time
+---------------------------------------------------------
+          10.36   data required time
+          -0.72   data arrival time
+---------------------------------------------------------
+           9.64   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 min =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.42    0.42   clock network delay (propagated)
+   0.00    0.42 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.61 ^ $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.68 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.68 ^ $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           0.68   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.42    0.42   clock network delay (propagated)
+   0.00    0.42   clock reconvergence pessimism
+           0.42 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.41   library hold time
+           0.41   data required time
+---------------------------------------------------------
+           0.41   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$571 $auto$ff.cc:266:slice$1194 max =====
+Startpoint: $auto$ff.cc:266:slice$571
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1194
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$571/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.22    0.22 v $auto$ff.cc:266:slice$571/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.34 v $abc$2805$auto$blifparse.cc:396:parse_blif$2897/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.34 v $auto$ff.cc:266:slice$1194/D (sky130_fd_sc_hd__dfxtp_2)
+           0.34   data arrival time
+
+  14.00   14.00   max_delay
+  -0.07   13.93   library setup time
+          13.93   data required time
+---------------------------------------------------------
+          13.93   data required time
+          -0.34   data arrival time
+---------------------------------------------------------
+          13.59   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 max =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.62 v $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.11    0.72 v $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.72 v $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           0.72   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.42   10.42   clock network delay (propagated)
+   0.00   10.42   clock reconvergence pessimism
+          10.42 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   10.36   library setup time
+          10.36   data required time
+---------------------------------------------------------
+          10.36   data required time
+          -0.72   data arrival time
+---------------------------------------------------------
+           9.63   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 min =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.62 ^ $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.69 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.69 ^ $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           0.69   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.42    0.42   clock network delay (propagated)
+   0.00    0.42   clock reconvergence pessimism
+           0.42 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.41   library hold time
+           0.41   data required time
+---------------------------------------------------------
+           0.41   data required time
+          -0.69   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== LOCAL DOMAIN TIMING =====
+Domain wr_clk / max
+Startpoint: in_valid (input port clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$720
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (propagated)
+   2.00    2.00 ^ input external delay
+   0.00    2.00 ^ in_valid (in)
+   0.12    2.12 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2814/X (sky130_fd_sc_hd__and2b_2)
+   0.28    2.40 v $abc$2805$auto$blifparse.cc:396:parse_blif$2815/X (sky130_fd_sc_hd__or3b_4)
+   0.39    2.79 v $abc$2805$auto$blifparse.cc:396:parse_blif$3180/X (sky130_fd_sc_hd__or3_4)
+   0.36    3.15 v $abc$2805$auto$blifparse.cc:396:parse_blif$3195/X (sky130_fd_sc_hd__mux2_1)
+   0.00    3.15 v $auto$ff.cc:266:slice$720/D (sky130_fd_sc_hd__dfxtp_2)
+           3.15   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.42   10.42   clock network delay (propagated)
+   0.00   10.42   clock reconvergence pessimism
+          10.42 ^ $auto$ff.cc:266:slice$720/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.07   10.35   library setup time
+          10.35   data required time
+---------------------------------------------------------
+          10.35   data required time
+          -3.15   data arrival time
+---------------------------------------------------------
+           7.20   slack (MET)
+
+
+Domain wr_clk / min
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.61 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.68 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.68 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           0.68   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.41   library hold time
+           0.41   data required time
+---------------------------------------------------------
+           0.41   data required time
+          -0.68   data arrival time
+---------------------------------------------------------
+           0.27   slack (MET)
+
+
+Domain rd_clk / max
+Startpoint: $auto$ff.cc:266:slice$563
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: out_data[10] (output port clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$563/CLK (sky130_fd_sc_hd__dfxtp_4)
+   0.47    0.64 ^ $auto$ff.cc:266:slice$563/Q (sky130_fd_sc_hd__dfxtp_4)
+   0.19    0.83 ^ wire9/X (sky130_fd_sc_hd__buf_12)
+   0.33    1.16 v $abc$2805$auto$blifparse.cc:396:parse_blif$3484/X (sky130_fd_sc_hd__mux4_1)
+   0.18    1.34 v $abc$2805$auto$blifparse.cc:396:parse_blif$3486/X (sky130_fd_sc_hd__mux2_1)
+   0.20    1.55 v $abc$2805$auto$blifparse.cc:396:parse_blif$3487/X (sky130_fd_sc_hd__mux2_8)
+   0.00    1.55 v out_data[10] (out)
+           1.55   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (propagated)
+   0.00   14.00   clock reconvergence pessimism
+  -2.00   12.00   output external delay
+          12.00   data required time
+---------------------------------------------------------
+          12.00   data required time
+          -1.55   data arrival time
+---------------------------------------------------------
+          10.45   slack (MET)
+
+
+Domain rd_clk / min
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.36 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.07    0.43 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           0.43   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.17    0.17   clock network delay (propagated)
+   0.00    0.17   clock reconvergence pessimism
+           0.17 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.02    0.15   library hold time
+           0.15   data required time
+---------------------------------------------------------
+           0.15   data required time
+          -0.43   data arrival time
+---------------------------------------------------------
+           0.28   slack (MET)
+
+
+===== PVT ELECTRICAL VIOLATIONS =====
+COMPLETED: FIFO PVT STA ff_n40C_1v95_rc_nominal

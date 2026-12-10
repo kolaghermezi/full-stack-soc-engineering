@@ -1,0 +1,58 @@
+# ============================================================================
+# Synchronous FIFO Formal Verification Configuration
+# ============================================================================
+
+# Define independently selectable formal tasks.
+[options]
+
+# Prove that all assertions hold.
+
+# Search for traces satisfying cover properties.
+mode cover
+
+# Maximum formal depth for the proof task.
+
+# Coverage gets additional depth to explore longer FIFO sequences.
+depth 80
+
+# Required because the formal harness generates a clock using $global_clock.
+multiclock on
+
+
+# ============================================================================
+# Formal engines
+# ============================================================================
+
+[engines]
+
+# Use SMT-based bounded model checking / induction with Z3.
+smtbmc z3
+
+
+# ============================================================================
+# Yosys formal elaboration
+# ============================================================================
+
+[script]
+
+# Read the synthesizable synchronous FIFO.
+read -formal -sv rtl/common/fifo_sync.sv
+
+# Read the formal verification harness.
+read -formal -sv formal/fifo_sync/fifo_sync_formal.sv
+
+# Elaborate the formal harness as the top-level module.
+prep -top fifo_sync_formal
+
+
+# ============================================================================
+# Source files
+# ============================================================================
+
+[files]
+
+# Synthesizable FIFO RTL.
+rtl/common/fifo_sync.sv
+
+# Formal properties and verification harness.
+formal/fifo_sync/fifo_sync_formal.sv

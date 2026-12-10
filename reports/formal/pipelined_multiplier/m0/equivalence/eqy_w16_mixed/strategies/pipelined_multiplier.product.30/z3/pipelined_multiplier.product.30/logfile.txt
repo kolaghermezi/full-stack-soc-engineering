@@ -1,0 +1,50 @@
+SBY 15:55:00 [pipelined_multiplier.product.30] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w16_mixed/strategies/pipelined_multiplier.product.30/z3/pipelined_multiplier.product.30'.
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0: smtbmc z3
+SBY 15:55:00 [pipelined_multiplier.product.30] base: starting process "cd pipelined_multiplier.product.30/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 15:55:00 [pipelined_multiplier.product.30] base: Warning: Unhandled cell __po_product[30]__assert ($scopeinfo) during maybe-x marking
+SBY 15:55:00 [pipelined_multiplier.product.30] base: Warning: Unhandled cell gate ($scopeinfo) during maybe-x marking
+SBY 15:55:00 [pipelined_multiplier.product.30] base: Warning: Unhandled cell gold ($scopeinfo) during maybe-x marking
+SBY 15:55:00 [pipelined_multiplier.product.30] base: finished (returncode=0)
+SBY 15:55:00 [pipelined_multiplier.product.30] prep: starting process "cd pipelined_multiplier.product.30/model; yosys -ql design_prep.log design_prep.ys"
+SBY 15:55:00 [pipelined_multiplier.product.30] prep: finished (returncode=0)
+SBY 15:55:00 [pipelined_multiplier.product.30] smt2: starting process "cd pipelined_multiplier.product.30/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 15:55:00 [pipelined_multiplier.product.30] smt2: finished (returncode=0)
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: starting process "cd pipelined_multiplier.product.30; yosys-smtbmc -s z3 --presat --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: finished (returncode=0)
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: starting process "cd pipelined_multiplier.product.30; yosys-smtbmc -s z3 --presat -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Trying induction in step 0..
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Temporal induction failed!
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Assert failed in miter: ../../../../../partitions/pipelined_multiplier.product.30.sv:482.37-482.49 (_witness_.assert_flatten___po_product_30___assert__assert________________partitions_pipelined_multiplier_product_30_sv_482_10995)
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Writing trace to VCD file: engine_0/trace_induct.vcd
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Writing trace to constraints file: engine_0/trace_induct.smtc
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace_induct.yw
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: ##   0:00:00  Status: failed
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: finished (returncode=1)
+SBY 15:55:00 [pipelined_multiplier.product.30] engine_0.induction: Status returned by engine for induction: FAIL
+SBY 15:55:00 [pipelined_multiplier.product.30] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 15:55:00 [pipelined_multiplier.product.30] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 15:55:00 [pipelined_multiplier.product.30] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY 15:55:00 [pipelined_multiplier.product.30] summary: engine_0 (smtbmc z3) returned FAIL for induction
+SBY 15:55:00 [pipelined_multiplier.product.30] summary: counterexample trace [induction]: pipelined_multiplier.product.30/engine_0/trace_induct.vcd
+SBY 15:55:00 [pipelined_multiplier.product.30] summary:   failed assertion miter._witness_.assert_flatten___po_product_30___assert__assert________________partitions_pipelined_multiplier_product_30_sv_482_10995 at ../../../../../partitions/pipelined_multiplier.product.30.sv:482.37-482.49
+SBY 15:55:00 [pipelined_multiplier.product.30] DONE (UNKNOWN, rc=0)

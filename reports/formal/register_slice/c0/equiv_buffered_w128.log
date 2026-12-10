@@ -1,0 +1,1543 @@
+
+-- Running command `
+    # Gate implementation and functional cell models
+    read_verilog -sv formal/register_slice/models/sky130_udp_compat.v
+
+    read_verilog -sv         -DFUNCTIONAL         -DNO_PRIMITIVES         -DUNIT_DELAY=         /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v
+
+    read_verilog build/register_slice/c0/buffered/register_slice_w128.v
+
+    hierarchy -check -top register_slice
+    proc
+    flatten
+    opt_clean
+
+    rename register_slice gate
+
+    # Reference RTL
+    read_verilog -sv rtl/common/register_slice.sv
+    chparam -set DATA_WIDTH 128 register_slice
+
+    proc register_slice
+    opt register_slice
+
+    rename register_slice gold
+
+    # Establish equivalence relationships
+    equiv_make gold gate equiv
+
+    equiv_simple
+    equiv_induct -seq 10
+
+    equiv_status -assert
+' --
+
+1. Executing Verilog-2005 frontend: formal/register_slice/models/sky130_udp_compat.v
+Parsing SystemVerilog input from `formal/register_slice/models/sky130_udp_compat.v' to AST representation.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_dff$P'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__udp_mux_2to1'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v
+Parsing SystemVerilog input from `/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v' to AST representation.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_ef_sc_hd__fill_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21bo_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21boi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a21oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a22oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a31oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a32oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a41oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a211oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a221oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a222oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a311oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111o_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__a2111oi_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__and4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__buf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__bufinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkbuf_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__clkinvlp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__conb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__decap_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__diode_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ebufn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__edfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvn_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__einvp_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fa_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fah_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcin_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fahcon_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__fill_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__ha_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__inv_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__macro_sparecell'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__maj3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux2i_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__mux4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nand4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__nor4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21ba_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o21bai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o22ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o31ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o32ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o41ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o211ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o221ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o311ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111a_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__o2111ai_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_0'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or2b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or3b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4b_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__or4bb_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probe_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__probec_p_8'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbn_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfbbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtn_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfrtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfsbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfstp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sdlclkp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxbp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__sedfxtp_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tap_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__tapvpwrvgnd_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xnor3_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor2_4'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_1'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_2'.
+Generating RTLIL representation for module `\sky130_fd_sc_hd__xor3_4'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: build/register_slice/c0/buffered/register_slice_w128.v
+Parsing Verilog input from `build/register_slice/c0/buffered/register_slice_w128.v' to AST representation.
+Generating RTLIL representation for module `\register_slice'.
+Successfully finished Verilog frontend.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \register_slice
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__dfxtp_1
+Used module:         \sky130_fd_sc_hd__udp_dff$P
+Used module:     \sky130_fd_sc_hd__edfxtp_1
+Used module:         \sky130_fd_sc_hd__udp_mux_2to1
+Used module:     \sky130_fd_sc_hd__and3_1
+Used module:     \sky130_fd_sc_hd__a21boi_0
+Used module:     \sky130_fd_sc_hd__nand2b_1
+Used module:     \sky130_fd_sc_hd__clkinv_1
+
+4.2. Analyzing design hierarchy..
+Top module:  \register_slice
+Used module:     \sky130_fd_sc_hd__buf_4
+Used module:     \sky130_fd_sc_hd__dfxtp_1
+Used module:         \sky130_fd_sc_hd__udp_dff$P
+Used module:     \sky130_fd_sc_hd__edfxtp_1
+Used module:         \sky130_fd_sc_hd__udp_mux_2to1
+Used module:     \sky130_fd_sc_hd__and3_1
+Used module:     \sky130_fd_sc_hd__a21boi_0
+Used module:     \sky130_fd_sc_hd__nand2b_1
+Used module:     \sky130_fd_sc_hd__clkinv_1
+Removing unused module `\sky130_fd_sc_hd__xor3_4'.
+Removing unused module `\sky130_fd_sc_hd__xor3_2'.
+Removing unused module `\sky130_fd_sc_hd__xor3_1'.
+Removing unused module `\sky130_fd_sc_hd__xor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xor2_2'.
+Removing unused module `\sky130_fd_sc_hd__xor2_1'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_2'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_1'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_2'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_1'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdlclkp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn_1'.
+Removing unused module `\sky130_fd_sc_hd__probec_p_8'.
+Removing unused module `\sky130_fd_sc_hd__probe_p_8'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__or4b_4'.
+Removing unused module `\sky130_fd_sc_hd__or4b_2'.
+Removing unused module `\sky130_fd_sc_hd__or4b_1'.
+Removing unused module `\sky130_fd_sc_hd__or4_4'.
+Removing unused module `\sky130_fd_sc_hd__or4_2'.
+Removing unused module `\sky130_fd_sc_hd__or4_1'.
+Removing unused module `\sky130_fd_sc_hd__or3b_4'.
+Removing unused module `\sky130_fd_sc_hd__or3b_2'.
+Removing unused module `\sky130_fd_sc_hd__or3b_1'.
+Removing unused module `\sky130_fd_sc_hd__or3_4'.
+Removing unused module `\sky130_fd_sc_hd__or3_2'.
+Removing unused module `\sky130_fd_sc_hd__or3_1'.
+Removing unused module `\sky130_fd_sc_hd__or2b_4'.
+Removing unused module `\sky130_fd_sc_hd__or2b_2'.
+Removing unused module `\sky130_fd_sc_hd__or2b_1'.
+Removing unused module `\sky130_fd_sc_hd__or2_4'.
+Removing unused module `\sky130_fd_sc_hd__or2_2'.
+Removing unused module `\sky130_fd_sc_hd__or2_1'.
+Removing unused module `\sky130_fd_sc_hd__or2_0'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_1'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_0'.
+Removing unused module `\sky130_fd_sc_hd__o311a_4'.
+Removing unused module `\sky130_fd_sc_hd__o311a_2'.
+Removing unused module `\sky130_fd_sc_hd__o311a_1'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o221a_4'.
+Removing unused module `\sky130_fd_sc_hd__o221a_2'.
+Removing unused module `\sky130_fd_sc_hd__o221a_1'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o211a_4'.
+Removing unused module `\sky130_fd_sc_hd__o211a_2'.
+Removing unused module `\sky130_fd_sc_hd__o211a_1'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o41a_4'.
+Removing unused module `\sky130_fd_sc_hd__o41a_2'.
+Removing unused module `\sky130_fd_sc_hd__o41a_1'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o32a_4'.
+Removing unused module `\sky130_fd_sc_hd__o32a_2'.
+Removing unused module `\sky130_fd_sc_hd__o32a_1'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o31a_4'.
+Removing unused module `\sky130_fd_sc_hd__o31a_2'.
+Removing unused module `\sky130_fd_sc_hd__o31a_1'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o22a_4'.
+Removing unused module `\sky130_fd_sc_hd__o22a_2'.
+Removing unused module `\sky130_fd_sc_hd__o22a_1'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_0'.
+Removing unused module `\sky130_fd_sc_hd__o21a_4'.
+Removing unused module `\sky130_fd_sc_hd__o21a_2'.
+Removing unused module `\sky130_fd_sc_hd__o21a_1'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4_1'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor3_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3_1'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor2_8'.
+Removing unused module `\sky130_fd_sc_hd__nor2_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4_1'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand3_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3_1'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2_8'.
+Removing unused module `\sky130_fd_sc_hd__nand2_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2_1'.
+Removing unused module `\sky130_fd_sc_hd__mux4_4'.
+Removing unused module `\sky130_fd_sc_hd__mux4_2'.
+Removing unused module `\sky130_fd_sc_hd__mux4_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2_8'.
+Removing unused module `\sky130_fd_sc_hd__mux2_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2_1'.
+Removing unused module `\sky130_fd_sc_hd__maj3_4'.
+Removing unused module `\sky130_fd_sc_hd__maj3_2'.
+Removing unused module `\sky130_fd_sc_hd__maj3_1'.
+Removing unused module `\sky130_fd_sc_hd__macro_sparecell'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Removing unused module `\sky130_fd_sc_hd__inv_16'.
+Removing unused module `\sky130_fd_sc_hd__inv_12'.
+Removing unused module `\sky130_fd_sc_hd__inv_8'.
+Removing unused module `\sky130_fd_sc_hd__inv_6'.
+Removing unused module `\sky130_fd_sc_hd__inv_4'.
+Removing unused module `\sky130_fd_sc_hd__inv_2'.
+Removing unused module `\sky130_fd_sc_hd__inv_1'.
+Removing unused module `\sky130_fd_sc_hd__ha_4'.
+Removing unused module `\sky130_fd_sc_hd__ha_2'.
+Removing unused module `\sky130_fd_sc_hd__ha_1'.
+Removing unused module `\sky130_fd_sc_hd__fill_8'.
+Removing unused module `\sky130_fd_sc_hd__fill_4'.
+Removing unused module `\sky130_fd_sc_hd__fill_2'.
+Removing unused module `\sky130_fd_sc_hd__fill_1'.
+Removing unused module `\sky130_fd_sc_hd__fahcon_1'.
+Removing unused module `\sky130_fd_sc_hd__fahcin_1'.
+Removing unused module `\sky130_fd_sc_hd__fah_1'.
+Removing unused module `\sky130_fd_sc_hd__fa_4'.
+Removing unused module `\sky130_fd_sc_hd__fa_2'.
+Removing unused module `\sky130_fd_sc_hd__fa_1'.
+Removing unused module `\sky130_fd_sc_hd__einvp_8'.
+Removing unused module `\sky130_fd_sc_hd__einvp_4'.
+Removing unused module `\sky130_fd_sc_hd__einvp_2'.
+Removing unused module `\sky130_fd_sc_hd__einvp_1'.
+Removing unused module `\sky130_fd_sc_hd__einvn_8'.
+Removing unused module `\sky130_fd_sc_hd__einvn_4'.
+Removing unused module `\sky130_fd_sc_hd__einvn_2'.
+Removing unused module `\sky130_fd_sc_hd__einvn_1'.
+Removing unused module `\sky130_fd_sc_hd__einvn_0'.
+Removing unused module `\sky130_fd_sc_hd__edfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_8'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_4'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_2'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp_4'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlclkp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfbbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_1'.
+Removing unused module `\sky130_fd_sc_hd__conb_1'.
+Removing unused module `\sky130_fd_sc_hd__clkinvlp_4'.
+Removing unused module `\sky130_fd_sc_hd__clkinvlp_2'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_16'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_8'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_4'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_4'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_2'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_1'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_16'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_8'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__buf_16'.
+Removing unused module `\sky130_fd_sc_hd__buf_12'.
+Removing unused module `\sky130_fd_sc_hd__buf_8'.
+Removing unused module `\sky130_fd_sc_hd__buf_6'.
+Removing unused module `\sky130_fd_sc_hd__buf_2'.
+Removing unused module `\sky130_fd_sc_hd__buf_1'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__and4b_4'.
+Removing unused module `\sky130_fd_sc_hd__and4b_2'.
+Removing unused module `\sky130_fd_sc_hd__and4b_1'.
+Removing unused module `\sky130_fd_sc_hd__and4_4'.
+Removing unused module `\sky130_fd_sc_hd__and4_2'.
+Removing unused module `\sky130_fd_sc_hd__and4_1'.
+Removing unused module `\sky130_fd_sc_hd__and3b_4'.
+Removing unused module `\sky130_fd_sc_hd__and3b_2'.
+Removing unused module `\sky130_fd_sc_hd__and3b_1'.
+Removing unused module `\sky130_fd_sc_hd__and3_4'.
+Removing unused module `\sky130_fd_sc_hd__and3_2'.
+Removing unused module `\sky130_fd_sc_hd__and2b_4'.
+Removing unused module `\sky130_fd_sc_hd__and2b_2'.
+Removing unused module `\sky130_fd_sc_hd__and2b_1'.
+Removing unused module `\sky130_fd_sc_hd__and2_4'.
+Removing unused module `\sky130_fd_sc_hd__and2_2'.
+Removing unused module `\sky130_fd_sc_hd__and2_1'.
+Removing unused module `\sky130_fd_sc_hd__and2_0'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_0'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_1'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a311o_4'.
+Removing unused module `\sky130_fd_sc_hd__a311o_2'.
+Removing unused module `\sky130_fd_sc_hd__a311o_1'.
+Removing unused module `\sky130_fd_sc_hd__a222oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a221o_4'.
+Removing unused module `\sky130_fd_sc_hd__a221o_2'.
+Removing unused module `\sky130_fd_sc_hd__a221o_1'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a211o_4'.
+Removing unused module `\sky130_fd_sc_hd__a211o_2'.
+Removing unused module `\sky130_fd_sc_hd__a211o_1'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a41o_4'.
+Removing unused module `\sky130_fd_sc_hd__a41o_2'.
+Removing unused module `\sky130_fd_sc_hd__a41o_1'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a32o_4'.
+Removing unused module `\sky130_fd_sc_hd__a32o_2'.
+Removing unused module `\sky130_fd_sc_hd__a32o_1'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a31o_4'.
+Removing unused module `\sky130_fd_sc_hd__a31o_2'.
+Removing unused module `\sky130_fd_sc_hd__a31o_1'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a22o_4'.
+Removing unused module `\sky130_fd_sc_hd__a22o_2'.
+Removing unused module `\sky130_fd_sc_hd__a22o_1'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a21o_4'.
+Removing unused module `\sky130_fd_sc_hd__a21o_2'.
+Removing unused module `\sky130_fd_sc_hd__a21o_1'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_2'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_1'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_4'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_2'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_1'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_1'.
+Removing unused module `\sky130_ef_sc_hd__fill_12'.
+Removing unused module `\sky130_ef_sc_hd__fill_8'.
+Removing unused module `\sky130_ef_sc_hd__fill_4'.
+Removed 416 unused modules.
+Mapping positional arguments of cell sky130_fd_sc_hd__edfxtp_1.dff0 (sky130_fd_sc_hd__udp_dff$P).
+Mapping positional arguments of cell sky130_fd_sc_hd__edfxtp_1.mux_2to10 (sky130_fd_sc_hd__udp_mux_2to1).
+Mapping positional arguments of cell sky130_fd_sc_hd__dfxtp_1.dff0 (sky130_fd_sc_hd__udp_dff$P).
+
+5. Executing PROC pass (convert processes to netlists).
+
+5.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+5.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 1 assignment to connection.
+
+5.4. Executing PROC_INIT pass (extract init attributes).
+
+5.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+5.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\sky130_fd_sc_hd__udp_dff$P.$proc$formal/register_slice/models/sky130_udp_compat.v:13$1'.
+
+5.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\sky130_fd_sc_hd__udp_dff$P.\Q' using process `\sky130_fd_sc_hd__udp_dff$P.$proc$formal/register_slice/models/sky130_udp_compat.v:13$1'.
+  created $dff cell `$procdff$1099' with positive edge clock.
+
+5.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Removing empty process `sky130_fd_sc_hd__udp_dff$P.$proc$formal/register_slice/models/sky130_udp_compat.v:13$1'.
+Cleaned up 0 empty switches.
+
+5.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sky130_fd_sc_hd__buf_4.
+Optimizing module sky130_fd_sc_hd__clkinv_1.
+Optimizing module sky130_fd_sc_hd__edfxtp_1.
+Optimizing module register_slice.
+Optimizing module sky130_fd_sc_hd__nand2b_1.
+Optimizing module sky130_fd_sc_hd__dfxtp_1.
+Optimizing module sky130_fd_sc_hd__a21boi_0.
+Optimizing module sky130_fd_sc_hd__and3_1.
+Optimizing module sky130_fd_sc_hd__udp_mux_2to1.
+Optimizing module sky130_fd_sc_hd__udp_dff$P.
+
+6. Executing FLATTEN pass (flatten design).
+Deleting now unused module sky130_fd_sc_hd__buf_4.
+Deleting now unused module sky130_fd_sc_hd__clkinv_1.
+Deleting now unused module sky130_fd_sc_hd__edfxtp_1.
+Deleting now unused module sky130_fd_sc_hd__nand2b_1.
+Deleting now unused module sky130_fd_sc_hd__dfxtp_1.
+Deleting now unused module sky130_fd_sc_hd__a21boi_0.
+Deleting now unused module sky130_fd_sc_hd__and3_1.
+Deleting now unused module sky130_fd_sc_hd__udp_mux_2to1.
+Deleting now unused module sky130_fd_sc_hd__udp_dff$P.
+<suppressed ~144 debug messages>
+
+7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_slice..
+Removed 0 unused cells and 267 unused wires.
+<suppressed ~1 debug messages>
+Renaming module \register_slice to \gate.
+
+8. Executing Verilog-2005 frontend: rtl/common/register_slice.sv
+Parsing SystemVerilog input from `rtl/common/register_slice.sv' to AST representation.
+Generating RTLIL representation for module `\register_slice'.
+Successfully finished Verilog frontend.
+Parameter \DATA_WIDTH = 128
+
+9. Executing AST frontend in derive mode using pre-parsed AST for module `\register_slice'.
+Parameter \DATA_WIDTH = 128
+Generating RTLIL representation for module `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000010000000'.
+
+10. Executing PROC pass (convert processes to netlists).
+
+10.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+10.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/common/register_slice.sv:33$1250 in module register_slice.
+Removed a total of 0 dead cases.
+
+10.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+10.4. Executing PROC_INIT pass (extract init attributes).
+
+10.5. Executing PROC_ARST pass (detect async resets in processes).
+
+10.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+10.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\register_slice.$proc$rtl/common/register_slice.sv:33$1250'.
+     1/2: $0\valid_q[0:0]
+     2/2: $0\data_q[127:0]
+
+10.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+10.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\register_slice.\data_q' using process `\register_slice.$proc$rtl/common/register_slice.sv:33$1250'.
+  created $dff cell `$procdff$1264' with positive edge clock.
+Creating register for signal `\register_slice.\valid_q' using process `\register_slice.$proc$rtl/common/register_slice.sv:33$1250'.
+  created $dff cell `$procdff$1265' with positive edge clock.
+
+10.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+10.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\register_slice.$proc$rtl/common/register_slice.sv:33$1250'.
+Removing empty process `register_slice.$proc$rtl/common/register_slice.sv:33$1250'.
+Cleaned up 3 empty switches.
+
+10.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_slice.
+<suppressed ~2 debug messages>
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_slice.
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_slice'.
+Removed a total of 0 cells.
+
+11.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_slice..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~2 debug messages>
+
+11.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_slice.
+Performed a total of 0 changes.
+
+11.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_slice'.
+Removed a total of 0 cells.
+
+11.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding EN signal on $procdff$1264 ($dff) from module register_slice (D = \s_data, Q = \data_q).
+Adding SRST signal on $procdff$1265 ($dff) from module register_slice (D = $procmux$1252_Y, Q = \valid_q, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$1269 ($sdff) from module register_slice (D = \s_valid, Q = \valid_q).
+
+11.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_slice..
+Removed 6 unused cells and 14 unused wires.
+<suppressed ~7 debug messages>
+
+11.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_slice.
+
+11.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+11.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \register_slice..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+11.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \register_slice.
+Performed a total of 0 changes.
+
+11.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\register_slice'.
+Removed a total of 0 cells.
+
+11.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \register_slice..
+
+11.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module register_slice.
+
+11.16. Finished OPT passes. (There is nothing left to do.)
+Renaming module \register_slice to \gold.
+
+12. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: clk_gold (\clk_gold), clk_gate (\clk_gate) -> clk
+Presumably equivalent wires: data_q_gold (\data_q_gold), data_q_gate ({ \_134_.dff0.Q_gate \_133_.dff0.Q_gate \_132_.dff0.Q_gate \_131_.dff0.Q_gate \_130_.dff0.Q_gate \_129_.dff0.Q_gate \_128_.dff0.Q_gate \_127_.dff0.Q_gate \_126_.dff0.Q_gate \_125_.dff0.Q_gate \_124_.dff0.Q_gate \_123_.dff0.Q_gate \_122_.dff0.Q_gate \_121_.dff0.Q_gate \_120_.dff0.Q_gate \_119_.dff0.Q_gate \_118_.dff0.Q_gate \_117_.dff0.Q_gate \_116_.dff0.Q_gate \_115_.dff0.Q_gate \_114_.dff0.Q_gate \_113_.dff0.Q_gate \_112_.dff0.Q_gate \_111_.dff0.Q_gate \_110_.dff0.Q_gate \_109_.dff0.Q_gate \_108_.dff0.Q_gate \_107_.dff0.Q_gate \_106_.dff0.Q_gate \_105_.dff0.Q_gate \_104_.dff0.Q_gate \_103_.dff0.Q_gate \_102_.dff0.Q_gate \_101_.dff0.Q_gate \_100_.dff0.Q_gate \_099_.dff0.Q_gate \_098_.dff0.Q_gate \_097_.dff0.Q_gate \_096_.dff0.Q_gate \_095_.dff0.Q_gate \_094_.dff0.Q_gate \_093_.dff0.Q_gate \_092_.dff0.Q_gate \_091_.dff0.Q_gate \_090_.dff0.Q_gate \_089_.dff0.Q_gate \_088_.dff0.Q_gate \_087_.dff0.Q_gate \_086_.dff0.Q_gate \_085_.dff0.Q_gate \_084_.dff0.Q_gate \_083_.dff0.Q_gate \_082_.dff0.Q_gate \_081_.dff0.Q_gate \_080_.dff0.Q_gate \_079_.dff0.Q_gate \_078_.dff0.Q_gate \_077_.dff0.Q_gate \_076_.dff0.Q_gate \_075_.dff0.Q_gate \_074_.dff0.Q_gate \_073_.dff0.Q_gate \_072_.dff0.Q_gate \_071_.dff0.Q_gate \_070_.dff0.Q_gate \_069_.dff0.Q_gate \_068_.dff0.Q_gate \_067_.dff0.Q_gate \_066_.dff0.Q_gate \_065_.dff0.Q_gate \_064_.dff0.Q_gate \_063_.dff0.Q_gate \_062_.dff0.Q_gate \_061_.dff0.Q_gate \_060_.dff0.Q_gate \_059_.dff0.Q_gate \_058_.dff0.Q_gate \_057_.dff0.Q_gate \_056_.dff0.Q_gate \_055_.dff0.Q_gate \_054_.dff0.Q_gate \_053_.dff0.Q_gate \_052_.dff0.Q_gate \_051_.dff0.Q_gate \_050_.dff0.Q_gate \_049_.dff0.Q_gate \_048_.dff0.Q_gate \_047_.dff0.Q_gate \_046_.dff0.Q_gate \_045_.dff0.Q_gate \_044_.dff0.Q_gate \_043_.dff0.Q_gate \_042_.dff0.Q_gate \_041_.dff0.Q_gate \_040_.dff0.Q_gate \_039_.dff0.Q_gate \_038_.dff0.Q_gate \_037_.dff0.Q_gate \_036_.dff0.Q_gate \_035_.dff0.Q_gate \_034_.dff0.Q_gate \_033_.dff0.Q_gate \_032_.dff0.Q_gate \_031_.dff0.Q_gate \_030_.dff0.Q_gate \_029_.dff0.Q_gate \_028_.dff0.Q_gate \_027_.dff0.Q_gate \_026_.dff0.Q_gate \_025_.dff0.Q_gate \_024_.dff0.Q_gate \_023_.dff0.Q_gate \_022_.dff0.Q_gate \_021_.dff0.Q_gate \_020_.dff0.Q_gate \_019_.dff0.Q_gate \_018_.dff0.Q_gate \_017_.dff0.Q_gate \_016_.dff0.Q_gate \_015_.dff0.Q_gate \_014_.dff0.Q_gate \_013_.dff0.Q_gate \_012_.dff0.Q_gate \_011_.dff0.Q_gate \_010_.dff0.Q_gate \_009_.dff0.Q_gate \_008_.dff0.Q_gate \_007_.dff0.Q_gate }) -> data_q
+Presumably equivalent wires: m_data_gold (\data_q_gold), m_data_gate ({ \_134_.dff0.Q_gate \_133_.dff0.Q_gate \_132_.dff0.Q_gate \_131_.dff0.Q_gate \_130_.dff0.Q_gate \_129_.dff0.Q_gate \_128_.dff0.Q_gate \_127_.dff0.Q_gate \_126_.dff0.Q_gate \_125_.dff0.Q_gate \_124_.dff0.Q_gate \_123_.dff0.Q_gate \_122_.dff0.Q_gate \_121_.dff0.Q_gate \_120_.dff0.Q_gate \_119_.dff0.Q_gate \_118_.dff0.Q_gate \_117_.dff0.Q_gate \_116_.dff0.Q_gate \_115_.dff0.Q_gate \_114_.dff0.Q_gate \_113_.dff0.Q_gate \_112_.dff0.Q_gate \_111_.dff0.Q_gate \_110_.dff0.Q_gate \_109_.dff0.Q_gate \_108_.dff0.Q_gate \_107_.dff0.Q_gate \_106_.dff0.Q_gate \_105_.dff0.Q_gate \_104_.dff0.Q_gate \_103_.dff0.Q_gate \_102_.dff0.Q_gate \_101_.dff0.Q_gate \_100_.dff0.Q_gate \_099_.dff0.Q_gate \_098_.dff0.Q_gate \_097_.dff0.Q_gate \_096_.dff0.Q_gate \_095_.dff0.Q_gate \_094_.dff0.Q_gate \_093_.dff0.Q_gate \_092_.dff0.Q_gate \_091_.dff0.Q_gate \_090_.dff0.Q_gate \_089_.dff0.Q_gate \_088_.dff0.Q_gate \_087_.dff0.Q_gate \_086_.dff0.Q_gate \_085_.dff0.Q_gate \_084_.dff0.Q_gate \_083_.dff0.Q_gate \_082_.dff0.Q_gate \_081_.dff0.Q_gate \_080_.dff0.Q_gate \_079_.dff0.Q_gate \_078_.dff0.Q_gate \_077_.dff0.Q_gate \_076_.dff0.Q_gate \_075_.dff0.Q_gate \_074_.dff0.Q_gate \_073_.dff0.Q_gate \_072_.dff0.Q_gate \_071_.dff0.Q_gate \_070_.dff0.Q_gate \_069_.dff0.Q_gate \_068_.dff0.Q_gate \_067_.dff0.Q_gate \_066_.dff0.Q_gate \_065_.dff0.Q_gate \_064_.dff0.Q_gate \_063_.dff0.Q_gate \_062_.dff0.Q_gate \_061_.dff0.Q_gate \_060_.dff0.Q_gate \_059_.dff0.Q_gate \_058_.dff0.Q_gate \_057_.dff0.Q_gate \_056_.dff0.Q_gate \_055_.dff0.Q_gate \_054_.dff0.Q_gate \_053_.dff0.Q_gate \_052_.dff0.Q_gate \_051_.dff0.Q_gate \_050_.dff0.Q_gate \_049_.dff0.Q_gate \_048_.dff0.Q_gate \_047_.dff0.Q_gate \_046_.dff0.Q_gate \_045_.dff0.Q_gate \_044_.dff0.Q_gate \_043_.dff0.Q_gate \_042_.dff0.Q_gate \_041_.dff0.Q_gate \_040_.dff0.Q_gate \_039_.dff0.Q_gate \_038_.dff0.Q_gate \_037_.dff0.Q_gate \_036_.dff0.Q_gate \_035_.dff0.Q_gate \_034_.dff0.Q_gate \_033_.dff0.Q_gate \_032_.dff0.Q_gate \_031_.dff0.Q_gate \_030_.dff0.Q_gate \_029_.dff0.Q_gate \_028_.dff0.Q_gate \_027_.dff0.Q_gate \_026_.dff0.Q_gate \_025_.dff0.Q_gate \_024_.dff0.Q_gate \_023_.dff0.Q_gate \_022_.dff0.Q_gate \_021_.dff0.Q_gate \_020_.dff0.Q_gate \_019_.dff0.Q_gate \_018_.dff0.Q_gate \_017_.dff0.Q_gate \_016_.dff0.Q_gate \_015_.dff0.Q_gate \_014_.dff0.Q_gate \_013_.dff0.Q_gate \_012_.dff0.Q_gate \_011_.dff0.Q_gate \_010_.dff0.Q_gate \_009_.dff0.Q_gate \_008_.dff0.Q_gate \_007_.dff0.Q_gate }) -> m_data
+Presumably equivalent wires: m_ready_gold (\m_ready_gold), m_ready_gate (\m_ready_gate) -> m_ready
+Presumably equivalent wires: m_valid_gold (\valid_q_gold), m_valid_gate (\_135_.dff0.Q_gate) -> m_valid
+Presumably equivalent wires: rst_n_gold (\rst_n_gold), rst_n_gate (\rst_n_gate) -> rst_n
+Presumably equivalent wires: s_data_gold (\s_data_gold), s_data_gate (\s_data_gate) -> s_data
+Presumably equivalent wires: s_ready_gold (\s_ready_gold), s_ready_gate (\_005_.A2_gate) -> s_ready
+Presumably equivalent wires: s_valid_gold (\s_valid_gold), s_valid_gate (\s_valid_gate) -> s_valid
+Presumably equivalent wires: valid_q_gold (\valid_q_gold), valid_q_gate (\_135_.dff0.Q_gate) -> valid_q
+Changing input A of cell $flatten\_004_.$not$/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v:0$557_gate ($not): \_135_.dff0.Q_gate -> \valid_q
+Changing input B of cell $flatten\_005_.$and$/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v:3887$42_gate ($and): \_005_.A2_gate -> \s_ready
+Changing input A of cell $flatten\_006_.$and$/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/verilog/sky130_fd_sc_hd.v:28564$300_gate ($and): \_005_.A2_gate -> \s_ready
+Changing input A of cell $flatten\_007_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_007_.dff0.Q_gate -> \m_data [0]
+Changing input A of cell $flatten\_008_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_008_.dff0.Q_gate -> \m_data [1]
+Changing input A of cell $flatten\_009_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_009_.dff0.Q_gate -> \m_data [2]
+Changing input A of cell $flatten\_010_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_010_.dff0.Q_gate -> \m_data [3]
+Changing input A of cell $flatten\_011_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_011_.dff0.Q_gate -> \m_data [4]
+Changing input A of cell $flatten\_012_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_012_.dff0.Q_gate -> \m_data [5]
+Changing input A of cell $flatten\_013_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_013_.dff0.Q_gate -> \m_data [6]
+Changing input A of cell $flatten\_014_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_014_.dff0.Q_gate -> \m_data [7]
+Changing input A of cell $flatten\_015_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_015_.dff0.Q_gate -> \m_data [8]
+Changing input A of cell $flatten\_016_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_016_.dff0.Q_gate -> \m_data [9]
+Changing input A of cell $flatten\_017_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_017_.dff0.Q_gate -> \m_data [10]
+Changing input A of cell $flatten\_018_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_018_.dff0.Q_gate -> \m_data [11]
+Changing input A of cell $flatten\_019_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_019_.dff0.Q_gate -> \m_data [12]
+Changing input A of cell $flatten\_020_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_020_.dff0.Q_gate -> \m_data [13]
+Changing input A of cell $flatten\_021_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_021_.dff0.Q_gate -> \m_data [14]
+Changing input A of cell $flatten\_022_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_022_.dff0.Q_gate -> \m_data [15]
+Changing input A of cell $flatten\_023_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_023_.dff0.Q_gate -> \m_data [16]
+Changing input A of cell $flatten\_024_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_024_.dff0.Q_gate -> \m_data [17]
+Changing input A of cell $flatten\_025_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_025_.dff0.Q_gate -> \m_data [18]
+Changing input A of cell $flatten\_026_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_026_.dff0.Q_gate -> \m_data [19]
+Changing input A of cell $flatten\_027_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_027_.dff0.Q_gate -> \m_data [20]
+Changing input A of cell $flatten\_028_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_028_.dff0.Q_gate -> \m_data [21]
+Changing input A of cell $flatten\_029_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_029_.dff0.Q_gate -> \m_data [22]
+Changing input A of cell $flatten\_030_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_030_.dff0.Q_gate -> \m_data [23]
+Changing input A of cell $flatten\_031_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_031_.dff0.Q_gate -> \m_data [24]
+Changing input A of cell $flatten\_032_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_032_.dff0.Q_gate -> \m_data [25]
+Changing input A of cell $flatten\_033_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_033_.dff0.Q_gate -> \m_data [26]
+Changing input A of cell $flatten\_034_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_034_.dff0.Q_gate -> \m_data [27]
+Changing input A of cell $flatten\_035_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_035_.dff0.Q_gate -> \m_data [28]
+Changing input A of cell $flatten\_036_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_036_.dff0.Q_gate -> \m_data [29]
+Changing input A of cell $flatten\_037_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_037_.dff0.Q_gate -> \m_data [30]
+Changing input A of cell $flatten\_038_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_038_.dff0.Q_gate -> \m_data [31]
+Changing input A of cell $flatten\_039_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_039_.dff0.Q_gate -> \m_data [32]
+Changing input A of cell $flatten\_040_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_040_.dff0.Q_gate -> \m_data [33]
+Changing input A of cell $flatten\_041_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_041_.dff0.Q_gate -> \m_data [34]
+Changing input A of cell $flatten\_042_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_042_.dff0.Q_gate -> \m_data [35]
+Changing input A of cell $flatten\_043_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_043_.dff0.Q_gate -> \m_data [36]
+Changing input A of cell $flatten\_044_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_044_.dff0.Q_gate -> \m_data [37]
+Changing input A of cell $flatten\_045_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_045_.dff0.Q_gate -> \m_data [38]
+Changing input A of cell $flatten\_046_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_046_.dff0.Q_gate -> \m_data [39]
+Changing input A of cell $flatten\_047_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_047_.dff0.Q_gate -> \m_data [40]
+Changing input A of cell $flatten\_048_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_048_.dff0.Q_gate -> \m_data [41]
+Changing input A of cell $flatten\_049_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_049_.dff0.Q_gate -> \m_data [42]
+Changing input A of cell $flatten\_050_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_050_.dff0.Q_gate -> \m_data [43]
+Changing input A of cell $flatten\_051_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_051_.dff0.Q_gate -> \m_data [44]
+Changing input A of cell $flatten\_052_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_052_.dff0.Q_gate -> \m_data [45]
+Changing input A of cell $flatten\_053_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_053_.dff0.Q_gate -> \m_data [46]
+Changing input A of cell $flatten\_054_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_054_.dff0.Q_gate -> \m_data [47]
+Changing input A of cell $flatten\_055_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_055_.dff0.Q_gate -> \m_data [48]
+Changing input A of cell $flatten\_056_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_056_.dff0.Q_gate -> \m_data [49]
+Changing input A of cell $flatten\_057_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_057_.dff0.Q_gate -> \m_data [50]
+Changing input A of cell $flatten\_058_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_058_.dff0.Q_gate -> \m_data [51]
+Changing input A of cell $flatten\_059_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_059_.dff0.Q_gate -> \m_data [52]
+Changing input A of cell $flatten\_060_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_060_.dff0.Q_gate -> \m_data [53]
+Changing input A of cell $flatten\_061_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_061_.dff0.Q_gate -> \m_data [54]
+Changing input A of cell $flatten\_062_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_062_.dff0.Q_gate -> \m_data [55]
+Changing input A of cell $flatten\_063_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_063_.dff0.Q_gate -> \m_data [56]
+Changing input A of cell $flatten\_064_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_064_.dff0.Q_gate -> \m_data [57]
+Changing input A of cell $flatten\_065_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_065_.dff0.Q_gate -> \m_data [58]
+Changing input A of cell $flatten\_066_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_066_.dff0.Q_gate -> \m_data [59]
+Changing input A of cell $flatten\_067_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_067_.dff0.Q_gate -> \m_data [60]
+Changing input A of cell $flatten\_068_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_068_.dff0.Q_gate -> \m_data [61]
+Changing input A of cell $flatten\_069_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_069_.dff0.Q_gate -> \m_data [62]
+Changing input A of cell $flatten\_070_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_070_.dff0.Q_gate -> \m_data [63]
+Changing input A of cell $flatten\_071_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_071_.dff0.Q_gate -> \m_data [64]
+Changing input A of cell $flatten\_072_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_072_.dff0.Q_gate -> \m_data [65]
+Changing input A of cell $flatten\_073_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_073_.dff0.Q_gate -> \m_data [66]
+Changing input A of cell $flatten\_074_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_074_.dff0.Q_gate -> \m_data [67]
+Changing input A of cell $flatten\_075_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_075_.dff0.Q_gate -> \m_data [68]
+Changing input A of cell $flatten\_076_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_076_.dff0.Q_gate -> \m_data [69]
+Changing input A of cell $flatten\_077_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_077_.dff0.Q_gate -> \m_data [70]
+Changing input A of cell $flatten\_078_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_078_.dff0.Q_gate -> \m_data [71]
+Changing input A of cell $flatten\_079_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_079_.dff0.Q_gate -> \m_data [72]
+Changing input A of cell $flatten\_080_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_080_.dff0.Q_gate -> \m_data [73]
+Changing input A of cell $flatten\_081_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_081_.dff0.Q_gate -> \m_data [74]
+Changing input A of cell $flatten\_082_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_082_.dff0.Q_gate -> \m_data [75]
+Changing input A of cell $flatten\_083_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_083_.dff0.Q_gate -> \m_data [76]
+Changing input A of cell $flatten\_084_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_084_.dff0.Q_gate -> \m_data [77]
+Changing input A of cell $flatten\_085_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_085_.dff0.Q_gate -> \m_data [78]
+Changing input A of cell $flatten\_086_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_086_.dff0.Q_gate -> \m_data [79]
+Changing input A of cell $flatten\_087_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_087_.dff0.Q_gate -> \m_data [80]
+Changing input A of cell $flatten\_088_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_088_.dff0.Q_gate -> \m_data [81]
+Changing input A of cell $flatten\_089_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_089_.dff0.Q_gate -> \m_data [82]
+Changing input A of cell $flatten\_090_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_090_.dff0.Q_gate -> \m_data [83]
+Changing input A of cell $flatten\_091_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_091_.dff0.Q_gate -> \m_data [84]
+Changing input A of cell $flatten\_092_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_092_.dff0.Q_gate -> \m_data [85]
+Changing input A of cell $flatten\_093_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_093_.dff0.Q_gate -> \m_data [86]
+Changing input A of cell $flatten\_094_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_094_.dff0.Q_gate -> \m_data [87]
+Changing input A of cell $flatten\_095_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_095_.dff0.Q_gate -> \m_data [88]
+Changing input A of cell $flatten\_096_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_096_.dff0.Q_gate -> \m_data [89]
+Changing input A of cell $flatten\_097_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_097_.dff0.Q_gate -> \m_data [90]
+Changing input A of cell $flatten\_098_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_098_.dff0.Q_gate -> \m_data [91]
+Changing input A of cell $flatten\_099_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_099_.dff0.Q_gate -> \m_data [92]
+Changing input A of cell $flatten\_100_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_100_.dff0.Q_gate -> \m_data [93]
+Changing input A of cell $flatten\_101_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_101_.dff0.Q_gate -> \m_data [94]
+Changing input A of cell $flatten\_102_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_102_.dff0.Q_gate -> \m_data [95]
+Changing input A of cell $flatten\_103_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_103_.dff0.Q_gate -> \m_data [96]
+Changing input A of cell $flatten\_104_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_104_.dff0.Q_gate -> \m_data [97]
+Changing input A of cell $flatten\_105_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_105_.dff0.Q_gate -> \m_data [98]
+Changing input A of cell $flatten\_106_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_106_.dff0.Q_gate -> \m_data [99]
+Changing input A of cell $flatten\_107_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_107_.dff0.Q_gate -> \m_data [100]
+Changing input A of cell $flatten\_108_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_108_.dff0.Q_gate -> \m_data [101]
+Changing input A of cell $flatten\_109_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_109_.dff0.Q_gate -> \m_data [102]
+Changing input A of cell $flatten\_110_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_110_.dff0.Q_gate -> \m_data [103]
+Changing input A of cell $flatten\_111_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_111_.dff0.Q_gate -> \m_data [104]
+Changing input A of cell $flatten\_112_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_112_.dff0.Q_gate -> \m_data [105]
+Changing input A of cell $flatten\_113_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_113_.dff0.Q_gate -> \m_data [106]
+Changing input A of cell $flatten\_114_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_114_.dff0.Q_gate -> \m_data [107]
+Changing input A of cell $flatten\_115_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_115_.dff0.Q_gate -> \m_data [108]
+Changing input A of cell $flatten\_116_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_116_.dff0.Q_gate -> \m_data [109]
+Changing input A of cell $flatten\_117_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_117_.dff0.Q_gate -> \m_data [110]
+Changing input A of cell $flatten\_118_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_118_.dff0.Q_gate -> \m_data [111]
+Changing input A of cell $flatten\_119_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_119_.dff0.Q_gate -> \m_data [112]
+Changing input A of cell $flatten\_120_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_120_.dff0.Q_gate -> \m_data [113]
+Changing input A of cell $flatten\_121_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_121_.dff0.Q_gate -> \m_data [114]
+Changing input A of cell $flatten\_122_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_122_.dff0.Q_gate -> \m_data [115]
+Changing input A of cell $flatten\_123_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_123_.dff0.Q_gate -> \m_data [116]
+Changing input A of cell $flatten\_124_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_124_.dff0.Q_gate -> \m_data [117]
+Changing input A of cell $flatten\_125_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_125_.dff0.Q_gate -> \m_data [118]
+Changing input A of cell $flatten\_126_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_126_.dff0.Q_gate -> \m_data [119]
+Changing input A of cell $flatten\_127_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_127_.dff0.Q_gate -> \m_data [120]
+Changing input A of cell $flatten\_128_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_128_.dff0.Q_gate -> \m_data [121]
+Changing input A of cell $flatten\_129_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_129_.dff0.Q_gate -> \m_data [122]
+Changing input A of cell $flatten\_130_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_130_.dff0.Q_gate -> \m_data [123]
+Changing input A of cell $flatten\_131_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_131_.dff0.Q_gate -> \m_data [124]
+Changing input A of cell $flatten\_132_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_132_.dff0.Q_gate -> \m_data [125]
+Changing input A of cell $flatten\_133_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_133_.dff0.Q_gate -> \m_data [126]
+Changing input A of cell $flatten\_134_.\mux_2to10.$ternary$formal/register_slice/models/sky130_udp_compat.v:29$2_gate ($mux): \_134_.dff0.Q_gate -> \m_data [127]
+Changing input EN of cell $auto$ff.cc:266:slice$1270_gold ($sdffe): \s_ready_gold -> \s_ready
+Changing input A of cell $auto$opt_dff.cc:220:make_patterns_logic$1268_gold ($reduce_and): { \s_valid_gold \s_ready_gold \rst_n_gold } -> { \s_valid_gold \s_ready \rst_n_gold }
+Changing input A of cell $logic_not$rtl/common/register_slice.sv:27$1248_gold ($logic_not): \valid_q_gold -> \valid_q
+
+13. Executing EQUIV_SIMPLE pass.
+Found 259 unproven $equiv cells (5 groups) in equiv:
+ Grouping SAT models for \data_q:
+  Trying to prove $equiv for \data_q [0]: success!
+  Trying to prove $equiv for \data_q [1]: success!
+  Trying to prove $equiv for \data_q [2]: success!
+  Trying to prove $equiv for \data_q [3]: success!
+  Trying to prove $equiv for \data_q [4]: success!
+  Trying to prove $equiv for \data_q [5]: success!
+  Trying to prove $equiv for \data_q [6]: success!
+  Trying to prove $equiv for \data_q [7]: success!
+  Trying to prove $equiv for \data_q [8]: success!
+  Trying to prove $equiv for \data_q [9]: success!
+  Trying to prove $equiv for \data_q [10]: success!
+  Trying to prove $equiv for \data_q [11]: success!
+  Trying to prove $equiv for \data_q [12]: success!
+  Trying to prove $equiv for \data_q [13]: success!
+  Trying to prove $equiv for \data_q [14]: success!
+  Trying to prove $equiv for \data_q [15]: success!
+  Trying to prove $equiv for \data_q [16]: success!
+  Trying to prove $equiv for \data_q [17]: success!
+  Trying to prove $equiv for \data_q [18]: success!
+  Trying to prove $equiv for \data_q [19]: success!
+  Trying to prove $equiv for \data_q [20]: success!
+  Trying to prove $equiv for \data_q [21]: success!
+  Trying to prove $equiv for \data_q [22]: success!
+  Trying to prove $equiv for \data_q [23]: success!
+  Trying to prove $equiv for \data_q [24]: success!
+  Trying to prove $equiv for \data_q [25]: success!
+  Trying to prove $equiv for \data_q [26]: success!
+  Trying to prove $equiv for \data_q [27]: success!
+  Trying to prove $equiv for \data_q [28]: success!
+  Trying to prove $equiv for \data_q [29]: success!
+  Trying to prove $equiv for \data_q [30]: success!
+  Trying to prove $equiv for \data_q [31]: success!
+  Trying to prove $equiv for \data_q [32]: success!
+  Trying to prove $equiv for \data_q [33]: success!
+  Trying to prove $equiv for \data_q [34]: success!
+  Trying to prove $equiv for \data_q [35]: success!
+  Trying to prove $equiv for \data_q [36]: success!
+  Trying to prove $equiv for \data_q [37]: success!
+  Trying to prove $equiv for \data_q [38]: success!
+  Trying to prove $equiv for \data_q [39]: success!
+  Trying to prove $equiv for \data_q [40]: success!
+  Trying to prove $equiv for \data_q [41]: success!
+  Trying to prove $equiv for \data_q [42]: success!
+  Trying to prove $equiv for \data_q [43]: success!
+  Trying to prove $equiv for \data_q [44]: success!
+  Trying to prove $equiv for \data_q [45]: success!
+  Trying to prove $equiv for \data_q [46]: success!
+  Trying to prove $equiv for \data_q [47]: success!
+  Trying to prove $equiv for \data_q [48]: success!
+  Trying to prove $equiv for \data_q [49]: success!
+  Trying to prove $equiv for \data_q [50]: success!
+  Trying to prove $equiv for \data_q [51]: success!
+  Trying to prove $equiv for \data_q [52]: success!
+  Trying to prove $equiv for \data_q [53]: success!
+  Trying to prove $equiv for \data_q [54]: success!
+  Trying to prove $equiv for \data_q [55]: success!
+  Trying to prove $equiv for \data_q [56]: success!
+  Trying to prove $equiv for \data_q [57]: success!
+  Trying to prove $equiv for \data_q [58]: success!
+  Trying to prove $equiv for \data_q [59]: success!
+  Trying to prove $equiv for \data_q [60]: success!
+  Trying to prove $equiv for \data_q [61]: success!
+  Trying to prove $equiv for \data_q [62]: success!
+  Trying to prove $equiv for \data_q [63]: success!
+  Trying to prove $equiv for \data_q [64]: success!
+  Trying to prove $equiv for \data_q [65]: success!
+  Trying to prove $equiv for \data_q [66]: success!
+  Trying to prove $equiv for \data_q [67]: success!
+  Trying to prove $equiv for \data_q [68]: success!
+  Trying to prove $equiv for \data_q [69]: success!
+  Trying to prove $equiv for \data_q [70]: success!
+  Trying to prove $equiv for \data_q [71]: success!
+  Trying to prove $equiv for \data_q [72]: success!
+  Trying to prove $equiv for \data_q [73]: success!
+  Trying to prove $equiv for \data_q [74]: success!
+  Trying to prove $equiv for \data_q [75]: success!
+  Trying to prove $equiv for \data_q [76]: success!
+  Trying to prove $equiv for \data_q [77]: success!
+  Trying to prove $equiv for \data_q [78]: success!
+  Trying to prove $equiv for \data_q [79]: success!
+  Trying to prove $equiv for \data_q [80]: success!
+  Trying to prove $equiv for \data_q [81]: success!
+  Trying to prove $equiv for \data_q [82]: success!
+  Trying to prove $equiv for \data_q [83]: success!
+  Trying to prove $equiv for \data_q [84]: success!
+  Trying to prove $equiv for \data_q [85]: success!
+  Trying to prove $equiv for \data_q [86]: success!
+  Trying to prove $equiv for \data_q [87]: success!
+  Trying to prove $equiv for \data_q [88]: success!
+  Trying to prove $equiv for \data_q [89]: success!
+  Trying to prove $equiv for \data_q [90]: success!
+  Trying to prove $equiv for \data_q [91]: success!
+  Trying to prove $equiv for \data_q [92]: success!
+  Trying to prove $equiv for \data_q [93]: success!
+  Trying to prove $equiv for \data_q [94]: success!
+  Trying to prove $equiv for \data_q [95]: success!
+  Trying to prove $equiv for \data_q [96]: success!
+  Trying to prove $equiv for \data_q [97]: success!
+  Trying to prove $equiv for \data_q [98]: success!
+  Trying to prove $equiv for \data_q [99]: success!
+  Trying to prove $equiv for \data_q [100]: success!
+  Trying to prove $equiv for \data_q [101]: success!
+  Trying to prove $equiv for \data_q [102]: success!
+  Trying to prove $equiv for \data_q [103]: success!
+  Trying to prove $equiv for \data_q [104]: success!
+  Trying to prove $equiv for \data_q [105]: success!
+  Trying to prove $equiv for \data_q [106]: success!
+  Trying to prove $equiv for \data_q [107]: success!
+  Trying to prove $equiv for \data_q [108]: success!
+  Trying to prove $equiv for \data_q [109]: success!
+  Trying to prove $equiv for \data_q [110]: success!
+  Trying to prove $equiv for \data_q [111]: success!
+  Trying to prove $equiv for \data_q [112]: success!
+  Trying to prove $equiv for \data_q [113]: success!
+  Trying to prove $equiv for \data_q [114]: success!
+  Trying to prove $equiv for \data_q [115]: success!
+  Trying to prove $equiv for \data_q [116]: success!
+  Trying to prove $equiv for \data_q [117]: success!
+  Trying to prove $equiv for \data_q [118]: success!
+  Trying to prove $equiv for \data_q [119]: success!
+  Trying to prove $equiv for \data_q [120]: success!
+  Trying to prove $equiv for \data_q [121]: success!
+  Trying to prove $equiv for \data_q [122]: success!
+  Trying to prove $equiv for \data_q [123]: success!
+  Trying to prove $equiv for \data_q [124]: success!
+  Trying to prove $equiv for \data_q [125]: success!
+  Trying to prove $equiv for \data_q [126]: success!
+  Trying to prove $equiv for \data_q [127]: success!
+ Grouping SAT models for \m_data:
+  Trying to prove $equiv for \m_data [0]: success!
+  Trying to prove $equiv for \m_data [1]: success!
+  Trying to prove $equiv for \m_data [2]: success!
+  Trying to prove $equiv for \m_data [3]: success!
+  Trying to prove $equiv for \m_data [4]: success!
+  Trying to prove $equiv for \m_data [5]: success!
+  Trying to prove $equiv for \m_data [6]: success!
+  Trying to prove $equiv for \m_data [7]: success!
+  Trying to prove $equiv for \m_data [8]: success!
+  Trying to prove $equiv for \m_data [9]: success!
+  Trying to prove $equiv for \m_data [10]: success!
+  Trying to prove $equiv for \m_data [11]: success!
+  Trying to prove $equiv for \m_data [12]: success!
+  Trying to prove $equiv for \m_data [13]: success!
+  Trying to prove $equiv for \m_data [14]: success!
+  Trying to prove $equiv for \m_data [15]: success!
+  Trying to prove $equiv for \m_data [16]: success!
+  Trying to prove $equiv for \m_data [17]: success!
+  Trying to prove $equiv for \m_data [18]: success!
+  Trying to prove $equiv for \m_data [19]: success!
+  Trying to prove $equiv for \m_data [20]: success!
+  Trying to prove $equiv for \m_data [21]: success!
+  Trying to prove $equiv for \m_data [22]: success!
+  Trying to prove $equiv for \m_data [23]: success!
+  Trying to prove $equiv for \m_data [24]: success!
+  Trying to prove $equiv for \m_data [25]: success!
+  Trying to prove $equiv for \m_data [26]: success!
+  Trying to prove $equiv for \m_data [27]: success!
+  Trying to prove $equiv for \m_data [28]: success!
+  Trying to prove $equiv for \m_data [29]: success!
+  Trying to prove $equiv for \m_data [30]: success!
+  Trying to prove $equiv for \m_data [31]: success!
+  Trying to prove $equiv for \m_data [32]: success!
+  Trying to prove $equiv for \m_data [33]: success!
+  Trying to prove $equiv for \m_data [34]: success!
+  Trying to prove $equiv for \m_data [35]: success!
+  Trying to prove $equiv for \m_data [36]: success!
+  Trying to prove $equiv for \m_data [37]: success!
+  Trying to prove $equiv for \m_data [38]: success!
+  Trying to prove $equiv for \m_data [39]: success!
+  Trying to prove $equiv for \m_data [40]: success!
+  Trying to prove $equiv for \m_data [41]: success!
+  Trying to prove $equiv for \m_data [42]: success!
+  Trying to prove $equiv for \m_data [43]: success!
+  Trying to prove $equiv for \m_data [44]: success!
+  Trying to prove $equiv for \m_data [45]: success!
+  Trying to prove $equiv for \m_data [46]: success!
+  Trying to prove $equiv for \m_data [47]: success!
+  Trying to prove $equiv for \m_data [48]: success!
+  Trying to prove $equiv for \m_data [49]: success!
+  Trying to prove $equiv for \m_data [50]: success!
+  Trying to prove $equiv for \m_data [51]: success!
+  Trying to prove $equiv for \m_data [52]: success!
+  Trying to prove $equiv for \m_data [53]: success!
+  Trying to prove $equiv for \m_data [54]: success!
+  Trying to prove $equiv for \m_data [55]: success!
+  Trying to prove $equiv for \m_data [56]: success!
+  Trying to prove $equiv for \m_data [57]: success!
+  Trying to prove $equiv for \m_data [58]: success!
+  Trying to prove $equiv for \m_data [59]: success!
+  Trying to prove $equiv for \m_data [60]: success!
+  Trying to prove $equiv for \m_data [61]: success!
+  Trying to prove $equiv for \m_data [62]: success!
+  Trying to prove $equiv for \m_data [63]: success!
+  Trying to prove $equiv for \m_data [64]: success!
+  Trying to prove $equiv for \m_data [65]: success!
+  Trying to prove $equiv for \m_data [66]: success!
+  Trying to prove $equiv for \m_data [67]: success!
+  Trying to prove $equiv for \m_data [68]: success!
+  Trying to prove $equiv for \m_data [69]: success!
+  Trying to prove $equiv for \m_data [70]: success!
+  Trying to prove $equiv for \m_data [71]: success!
+  Trying to prove $equiv for \m_data [72]: success!
+  Trying to prove $equiv for \m_data [73]: success!
+  Trying to prove $equiv for \m_data [74]: success!
+  Trying to prove $equiv for \m_data [75]: success!
+  Trying to prove $equiv for \m_data [76]: success!
+  Trying to prove $equiv for \m_data [77]: success!
+  Trying to prove $equiv for \m_data [78]: success!
+  Trying to prove $equiv for \m_data [79]: success!
+  Trying to prove $equiv for \m_data [80]: success!
+  Trying to prove $equiv for \m_data [81]: success!
+  Trying to prove $equiv for \m_data [82]: success!
+  Trying to prove $equiv for \m_data [83]: success!
+  Trying to prove $equiv for \m_data [84]: success!
+  Trying to prove $equiv for \m_data [85]: success!
+  Trying to prove $equiv for \m_data [86]: success!
+  Trying to prove $equiv for \m_data [87]: success!
+  Trying to prove $equiv for \m_data [88]: success!
+  Trying to prove $equiv for \m_data [89]: success!
+  Trying to prove $equiv for \m_data [90]: success!
+  Trying to prove $equiv for \m_data [91]: success!
+  Trying to prove $equiv for \m_data [92]: success!
+  Trying to prove $equiv for \m_data [93]: success!
+  Trying to prove $equiv for \m_data [94]: success!
+  Trying to prove $equiv for \m_data [95]: success!
+  Trying to prove $equiv for \m_data [96]: success!
+  Trying to prove $equiv for \m_data [97]: success!
+  Trying to prove $equiv for \m_data [98]: success!
+  Trying to prove $equiv for \m_data [99]: success!
+  Trying to prove $equiv for \m_data [100]: success!
+  Trying to prove $equiv for \m_data [101]: success!
+  Trying to prove $equiv for \m_data [102]: success!
+  Trying to prove $equiv for \m_data [103]: success!
+  Trying to prove $equiv for \m_data [104]: success!
+  Trying to prove $equiv for \m_data [105]: success!
+  Trying to prove $equiv for \m_data [106]: success!
+  Trying to prove $equiv for \m_data [107]: success!
+  Trying to prove $equiv for \m_data [108]: success!
+  Trying to prove $equiv for \m_data [109]: success!
+  Trying to prove $equiv for \m_data [110]: success!
+  Trying to prove $equiv for \m_data [111]: success!
+  Trying to prove $equiv for \m_data [112]: success!
+  Trying to prove $equiv for \m_data [113]: success!
+  Trying to prove $equiv for \m_data [114]: success!
+  Trying to prove $equiv for \m_data [115]: success!
+  Trying to prove $equiv for \m_data [116]: success!
+  Trying to prove $equiv for \m_data [117]: success!
+  Trying to prove $equiv for \m_data [118]: success!
+  Trying to prove $equiv for \m_data [119]: success!
+  Trying to prove $equiv for \m_data [120]: success!
+  Trying to prove $equiv for \m_data [121]: success!
+  Trying to prove $equiv for \m_data [122]: success!
+  Trying to prove $equiv for \m_data [123]: success!
+  Trying to prove $equiv for \m_data [124]: success!
+  Trying to prove $equiv for \m_data [125]: success!
+  Trying to prove $equiv for \m_data [126]: success!
+  Trying to prove $equiv for \m_data [127]: success!
+  Trying to prove $equiv for \m_valid: success!
+  Trying to prove $equiv for \s_ready: success!
+  Trying to prove $equiv for \valid_q: success!
+Proved 259 previously unproven $equiv cells.
+
+14. Executing EQUIV_INDUCT pass.
+No selected unproven $equiv cells found in equiv.
+No selected unproven $equiv cells found in gold.
+No selected unproven $equiv cells found in gate.
+Proved 0 previously unproven $equiv cells.
+
+15. Executing EQUIV_STATUS pass.
+Found 259 $equiv cells in equiv:
+  Of those cells 259 are proven and 0 are unproven.
+  Equivalence successfully proven!
+No $equiv cells found in gold.
+No $equiv cells found in gate.

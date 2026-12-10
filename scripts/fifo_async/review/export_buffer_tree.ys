@@ -1,0 +1,4 @@
+read_json build/fifo_async/review/buffer_tree/fifo_async.json
+hierarchy -check -top fifo_async
+check -assert
+write_verilog -norename -noexpr build/fifo_async/review/buffer_tree/fifo_async.v

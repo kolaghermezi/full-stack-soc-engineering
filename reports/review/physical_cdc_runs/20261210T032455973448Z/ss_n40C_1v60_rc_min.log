@@ -1,0 +1,2937 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+===== PVT INPUTS =====
+Case: physical_cdc_ss_n40C_1v60_rc_min_20261210T032455973448Z
+Cell Liberty: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_n40C_1v60.lib
+SPEF: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/fifo_async/review/rcx_ss_branched_min/fifo_async_ss_branched_min.spef
+===== PARASITIC ANNOTATION COVERAGE =====
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+===== PVT TIMING =====
+===== PATH crossing $auto$ff.cc:266:slice$637 $auto$ff.cc:266:slice$1170 max =====
+Startpoint: $auto$ff.cc:266:slice$637
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1170
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$637/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    0.62 v $auto$ff.cc:266:slice$637/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.36    0.98 v $abc$2805$auto$blifparse.cc:396:parse_blif$2883/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.98 v $auto$ff.cc:266:slice$1170/D (sky130_fd_sc_hd__dfxtp_2)
+           0.98   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -0.98   data arrival time
+---------------------------------------------------------
+           8.67   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 max =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.07 v $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.48 v $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.48 v $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           1.48   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.44   14.44   clock network delay (propagated)
+   0.00   14.44   clock reconvergence pessimism
+          14.44 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.09   library setup time
+          14.09   data required time
+---------------------------------------------------------
+          14.09   data required time
+          -1.48   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 min =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.12 ^ $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.35 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.35 ^ $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           1.35   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44   clock reconvergence pessimism
+           0.44 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.35   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$638 $auto$ff.cc:266:slice$1171 max =====
+Startpoint: $auto$ff.cc:266:slice$638
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1171
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$638/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    0.62 v $auto$ff.cc:266:slice$638/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.03 v $abc$2805$auto$blifparse.cc:396:parse_blif$2884/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.03 v $auto$ff.cc:266:slice$1171/D (sky130_fd_sc_hd__dfxtp_2)
+           1.03   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.03   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 max =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.05 v $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.46 v $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.46 v $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           1.46   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.43   14.43   clock network delay (propagated)
+   0.00   14.43   clock reconvergence pessimism
+          14.43 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.07   library setup time
+          14.07   data required time
+---------------------------------------------------------
+          14.07   data required time
+          -1.46   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 min =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.10 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.33 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.33 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           1.33   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.37   library hold time
+           0.37   data required time
+---------------------------------------------------------
+           0.37   data required time
+          -1.33   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$639 $auto$ff.cc:266:slice$1172 max =====
+Startpoint: $auto$ff.cc:266:slice$639
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1172
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$639/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$639/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.05 v $abc$2805$auto$blifparse.cc:396:parse_blif$2885/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.05 v $auto$ff.cc:266:slice$1172/D (sky130_fd_sc_hd__dfxtp_2)
+           1.05   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.05   data arrival time
+---------------------------------------------------------
+           8.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 max =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.07 v $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.48 v $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.48 v $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           1.48   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.44   14.44   clock network delay (propagated)
+   0.00   14.44   clock reconvergence pessimism
+          14.44 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.09   library setup time
+          14.09   data required time
+---------------------------------------------------------
+          14.09   data required time
+          -1.48   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 min =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.12 ^ $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.35 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.35 ^ $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           1.35   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44   clock reconvergence pessimism
+           0.44 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.35   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$640 $auto$ff.cc:266:slice$1173 max =====
+Startpoint: $auto$ff.cc:266:slice$640
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1173
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$640/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$640/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.05 v $abc$2805$auto$blifparse.cc:396:parse_blif$2886/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.05 v $auto$ff.cc:266:slice$1173/D (sky130_fd_sc_hd__dfxtp_2)
+           1.05   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.05   data arrival time
+---------------------------------------------------------
+           8.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 max =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.07 v $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.48 v $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.48 v $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           1.48   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.44   14.44   clock network delay (propagated)
+   0.00   14.44   clock reconvergence pessimism
+          14.44 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.09   library setup time
+          14.09   data required time
+---------------------------------------------------------
+          14.09   data required time
+          -1.48   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 min =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.12 ^ $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.36 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.36 ^ $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           1.36   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44   clock reconvergence pessimism
+           0.44 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.38   library hold time
+           0.38   data required time
+---------------------------------------------------------
+           0.38   data required time
+          -1.36   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$641 $auto$ff.cc:266:slice$1174 max =====
+Startpoint: $auto$ff.cc:266:slice$641
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1174
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$641/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    0.68 v $auto$ff.cc:266:slice$641/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.44    1.12 v $abc$2805$auto$blifparse.cc:396:parse_blif$2887/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.12 v $auto$ff.cc:266:slice$1174/D (sky130_fd_sc_hd__dfxtp_2)
+           1.12   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.12   data arrival time
+---------------------------------------------------------
+           8.53   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 max =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.06 v $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.48 v $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.48 v $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           1.48   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.44   14.44   clock network delay (propagated)
+   0.00   14.44   clock reconvergence pessimism
+          14.44 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.09   library setup time
+          14.09   data required time
+---------------------------------------------------------
+          14.09   data required time
+          -1.48   data arrival time
+---------------------------------------------------------
+          12.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 min =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.12 ^ $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.24    1.36 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.36 ^ $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           1.36   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.44    0.44   clock network delay (propagated)
+   0.00    0.44   clock reconvergence pessimism
+           0.44 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.38   library hold time
+           0.38   data required time
+---------------------------------------------------------
+           0.38   data required time
+          -1.36   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$567 $auto$ff.cc:266:slice$1190 max =====
+Startpoint: $auto$ff.cc:266:slice$567
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1190
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$567/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$567/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2893/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1190/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 max =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.80 v $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.36    2.16 v $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.16 v $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           2.16   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.18   11.18   clock network delay (propagated)
+   0.00   11.18   clock reconvergence pessimism
+          11.18 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.83   library setup time
+          10.83   data required time
+---------------------------------------------------------
+          10.83   data required time
+          -2.16   data arrival time
+---------------------------------------------------------
+           8.67   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 min =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.67    1.86 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.22    2.08 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.08 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           2.08   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18   clock reconvergence pessimism
+           1.18 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.13   library hold time
+           1.13   data required time
+---------------------------------------------------------
+           1.13   data required time
+          -2.08   data arrival time
+---------------------------------------------------------
+           0.95   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$568 $auto$ff.cc:266:slice$1191 max =====
+Startpoint: $auto$ff.cc:266:slice$568
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1191
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$568/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$568/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2894/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1191/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 max =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.80 v $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.21 v $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.21 v $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           2.21   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.18   11.18   clock network delay (propagated)
+   0.00   11.18   clock reconvergence pessimism
+          11.18 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.83   library setup time
+          10.83   data required time
+---------------------------------------------------------
+          10.83   data required time
+          -2.21   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 min =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.86 ^ $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.09 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.09 ^ $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           2.09   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18   clock reconvergence pessimism
+           1.18 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.13   library hold time
+           1.13   data required time
+---------------------------------------------------------
+           1.13   data required time
+          -2.09   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$569 $auto$ff.cc:266:slice$1192 max =====
+Startpoint: $auto$ff.cc:266:slice$569
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1192
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$569/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$569/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2895/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1192/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 max =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.80 v $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.22 v $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.22 v $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           2.22   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.18   11.18   clock network delay (propagated)
+   0.00   11.18   clock reconvergence pessimism
+          11.18 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.83   library setup time
+          10.83   data required time
+---------------------------------------------------------
+          10.83   data required time
+          -2.22   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 min =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.86 ^ $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.09 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.09 ^ $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           2.09   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18   clock reconvergence pessimism
+           1.18 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.06    1.13   library hold time
+           1.13   data required time
+---------------------------------------------------------
+           1.13   data required time
+          -2.09   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$570 $auto$ff.cc:266:slice$1193 max =====
+Startpoint: $auto$ff.cc:266:slice$570
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1193
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$570/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$570/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2896/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1193/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 max =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.79 v $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.20 v $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.20 v $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           2.20   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.18   11.18   clock network delay (propagated)
+   0.00   11.18   clock reconvergence pessimism
+          11.18 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.82   library setup time
+          10.82   data required time
+---------------------------------------------------------
+          10.82   data required time
+          -2.20   data arrival time
+---------------------------------------------------------
+           8.62   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 min =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.67    1.85 ^ $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.08 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.08 ^ $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           2.08   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18   clock reconvergence pessimism
+           1.18 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.06    1.12   library hold time
+           1.12   data required time
+---------------------------------------------------------
+           1.12   data required time
+          -2.08   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$571 $auto$ff.cc:266:slice$1194 max =====
+Startpoint: $auto$ff.cc:266:slice$571
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1194
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$571/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    0.69 v $auto$ff.cc:266:slice$571/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.44    1.13 v $abc$2805$auto$blifparse.cc:396:parse_blif$2897/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.13 v $auto$ff.cc:266:slice$1194/D (sky130_fd_sc_hd__dfxtp_2)
+           1.13   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.13   data arrival time
+---------------------------------------------------------
+          12.51   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 max =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.80 v $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.21 v $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.21 v $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           2.21   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.18   11.18   clock network delay (propagated)
+   0.00   11.18   clock reconvergence pessimism
+          11.18 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.82   library setup time
+          10.82   data required time
+---------------------------------------------------------
+          10.82   data required time
+          -2.21   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 min =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.86 ^ $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.09 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.09 ^ $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           2.09   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18   clock reconvergence pessimism
+           1.18 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.12   library hold time
+           1.12   data required time
+---------------------------------------------------------
+           1.12   data required time
+          -2.09   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== LOCAL DOMAIN TIMING =====
+Domain wr_clk / max
+Startpoint: $auto$ff.cc:266:slice$839
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$688
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$839/CLK (sky130_fd_sc_hd__dfxtp_4)
+   0.77    1.94 v $auto$ff.cc:266:slice$839/Q (sky130_fd_sc_hd__dfxtp_4)
+   0.54    2.48 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2814/X (sky130_fd_sc_hd__and2b_2)
+   1.19    3.67 v $abc$2805$auto$blifparse.cc:396:parse_blif$2849/X (sky130_fd_sc_hd__or3b_4)
+   0.91    4.58 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3147/Y (sky130_fd_sc_hd__nor2_8)
+   0.71    5.29 ^ max_cap3/X (sky130_fd_sc_hd__buf_12)
+   0.90    6.20 v $abc$2805$auto$blifparse.cc:396:parse_blif$3162/X (sky130_fd_sc_hd__mux2_1)
+   0.00    6.20 v $auto$ff.cc:266:slice$688/D (sky130_fd_sc_hd__dfxtp_2)
+           6.20   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.16   11.16   clock network delay (propagated)
+   0.00   11.16   clock reconvergence pessimism
+          11.16 ^ $auto$ff.cc:266:slice$688/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.38   10.78   library setup time
+          10.78   data required time
+---------------------------------------------------------
+          10.78   data required time
+          -6.20   data arrival time
+---------------------------------------------------------
+           4.58   slack (MET)
+
+
+Domain wr_clk / min
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.67    1.86 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.22    2.08 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.08 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           2.08   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.18    1.18   clock network delay (propagated)
+   0.00    1.18   clock reconvergence pessimism
+           1.18 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.13   library hold time
+           1.13   data required time
+---------------------------------------------------------
+           1.13   data required time
+          -2.08   data arrival time
+---------------------------------------------------------
+           0.95   slack (MET)
+
+
+Domain rd_clk / max
+Startpoint: $auto$ff.cc:266:slice$563
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: out_data[10] (output port clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$563/CLK (sky130_fd_sc_hd__dfxtp_4)
+   1.49    1.92 ^ $auto$ff.cc:266:slice$563/Q (sky130_fd_sc_hd__dfxtp_4)
+   0.86    2.78 ^ wire9/X (sky130_fd_sc_hd__buf_12)
+   1.62    4.40 v $abc$2805$auto$blifparse.cc:396:parse_blif$3484/X (sky130_fd_sc_hd__mux4_1)
+   0.84    5.24 v $abc$2805$auto$blifparse.cc:396:parse_blif$3486/X (sky130_fd_sc_hd__mux2_1)
+   0.86    6.10 v $abc$2805$auto$blifparse.cc:396:parse_blif$3487/X (sky130_fd_sc_hd__mux2_8)
+   0.01    6.11 v out_data[10] (out)
+           6.11   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (propagated)
+   0.00   14.00   clock reconvergence pessimism
+  -2.00   12.00   output external delay
+          12.00   data required time
+---------------------------------------------------------
+          12.00   data required time
+          -6.11   data arrival time
+---------------------------------------------------------
+           5.89   slack (MET)
+
+
+Domain rd_clk / min
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.10 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.33 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.33 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           1.33   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.37   library hold time
+           0.37   data required time
+---------------------------------------------------------
+           0.37   data required time
+          -1.33   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PVT ELECTRICAL VIOLATIONS =====
+COMPLETED: FIFO PVT STA physical_cdc_ss_n40C_1v60_rc_min_20261210T032455973448Z
+===== PHYSICAL CDC INPUTS =====
+CASE: physical_cdc_ss_n40C_1v60_rc_min_20261210T032455973448Z
+LIBERTY: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_n40C_1v60.lib
+SPEF: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/fifo_async/review/rcx_ss_branched_min/fifo_async_ss_branched_min.spef
+ time 1ns
+ capacitance 1pF
+ resistance 1kohm
+ voltage 1v
+ current 1mA
+ power 1nW
+ distance 1um
+Clock                   Period          Waveform
+----------------------------------------------------
+wr_clk                   10.00        0.00      5.00
+rd_clk                   14.00        0.00      7.00
+===== REPORT COMMAND CAPABILITIES =====
+report_checks [-from from_list|-rise_from from_list|-fall_from from_list]
+   [-through through_list|-rise_through through_list|-fall_through through_list]
+   [-to to_list|-rise_to to_list|-fall_to to_list] [-unconstrained]
+   [-path_delay min|min_rise|min_fall|max|max_rise|max_fall|min_max]
+   [-corner corner] [-group_count path_count] [-endpoint_count path_count]
+   [-unique_paths_to_endpoint] [-slack_max slack_max] [-slack_min slack_min]
+   [-sort_by_slack] [-path_group group_name]
+   [-format full|full_clock|full_clock_expanded|short|end|summary]
+report_clock_properties [clocks]
+===== CLOCK LATENCY SURVEY =====
+CLOCK_LATENCY_UNAVAILABLE: command not installed
+===== CDC_STRUCTURE 0 =====
+CHAIN $auto$ff.cc:266:slice$637 $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 10.0
+REGISTER $auto$ff.cc:266:slice$637 sky130_fd_sc_hd__dfxtp_2 239.66 149.6
+REGISTER_NET $auto$ff.cc:266:slice$637/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2264
+REGISTER_NET $auto$ff.cc:266:slice$637/D PIN $auto$ff.cc:266:slice$637/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3135/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/Q NET wr_ptr_gray[0]
+REGISTER_NET $auto$ff.cc:266:slice$637/Q PIN $auto$ff.cc:266:slice$637/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/A sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$637/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1170 sky130_fd_sc_hd__dfxtp_2 243.34 144.16
+REGISTER_NET $auto$ff.cc:266:slice$1170/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1830
+REGISTER_NET $auto$ff.cc:266:slice$1170/D PIN $auto$ff.cc:266:slice$1170/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/Q NET wr_ptr_gray_sync1[0]
+REGISTER_NET $auto$ff.cc:266:slice$1170/Q PIN $auto$ff.cc:266:slice$1170/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1170/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$904 sky130_fd_sc_hd__dfxtp_2 243.8 141.44
+REGISTER_NET $auto$ff.cc:266:slice$904/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2668
+REGISTER_NET $auto$ff.cc:266:slice$904/D PIN $auto$ff.cc:266:slice$904/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/Q NET wr_ptr_gray_sync2[0]
+REGISTER_NET $auto$ff.cc:266:slice$904/Q PIN $auto$ff.cc:266:slice$904/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2810/A sky130_fd_sc_hd__inv_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$904/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2668
+TRACE 0 PIN $auto$ff.cc:266:slice$904/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET rd_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3098/B1 sky130_fd_sc_hd__o31ai_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3055/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3053/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3051/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3049/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3047/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3045/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3042/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3039/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3036/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT rd_rst_n INPUT
+TRACE 1 NET wr_ptr_gray_sync1[0]
+TRACE 1 PIN $auto$ff.cc:266:slice$1170/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 0 max =====
+Startpoint: $auto$ff.cc:266:slice$637
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1170
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$637/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.620893    0.620893 v $auto$ff.cc:266:slice$637/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.356690    0.977583 v $abc$2805$auto$blifparse.cc:396:parse_blif$2883/X (sky130_fd_sc_hd__and2_2)
+   0.000069    0.977652 v $auto$ff.cc:266:slice$1170/D (sky130_fd_sc_hd__dfxtp_2)
+               0.977652   data arrival time
+
+  10.000000   10.000000   max_delay
+  -0.350010    9.649989   library setup time
+               9.649989   data required time
+-----------------------------------------------------------------
+               9.649989   data required time
+              -0.977652   data arrival time
+-----------------------------------------------------------------
+               8.672338   slack (MET)
+
+
+===== CDC_INTERSTAGE 0 max =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001175    0.437532 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.627951    1.065483 v $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.412739    1.478223 v $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.000068    1.478290 v $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+               1.478290   data arrival time
+
+  14.000000   14.000000   clock rd_clk (rise edge)
+   0.000000   14.000000   clock source latency
+   0.000000   14.000000 ^ rd_clk (in)
+   0.191989   14.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244368   14.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001151   14.437508 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   14.437508   clock reconvergence pessimism
+  -0.349875   14.087633   library setup time
+              14.087633   data required time
+-----------------------------------------------------------------
+              14.087633   data required time
+              -1.478290   data arrival time
+-----------------------------------------------------------------
+              12.609343   slack (MET)
+
+
+===== CDC_INTERSTAGE 0 min =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001175    0.437532 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.684295    1.121827 ^ $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.230388    1.352216 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.000068    1.352284 ^ $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+               1.352284   data arrival time
+
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001151    0.437508 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    0.437508   clock reconvergence pessimism
+  -0.052237    0.385271   library hold time
+               0.385271   data required time
+-----------------------------------------------------------------
+               0.385271   data required time
+              -1.352284   data arrival time
+-----------------------------------------------------------------
+               0.967013   slack (MET)
+
+
+===== CDC_STRUCTURE 1 =====
+CHAIN $auto$ff.cc:266:slice$638 $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 10.0
+REGISTER $auto$ff.cc:266:slice$638 sky130_fd_sc_hd__dfxtp_2 226.32 152.32
+REGISTER_NET $auto$ff.cc:266:slice$638/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2266
+REGISTER_NET $auto$ff.cc:266:slice$638/D PIN $auto$ff.cc:266:slice$638/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3139/X sky130_fd_sc_hd__and2b_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/Q NET wr_ptr_gray[1]
+REGISTER_NET $auto$ff.cc:266:slice$638/Q PIN $auto$ff.cc:266:slice$638/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK NET clknet_6_45__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN $auto$ff.cc:266:slice$1551/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN $auto$ff.cc:266:slice$458/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN $auto$ff.cc:266:slice$605/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN $auto$ff.cc:266:slice$638/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN $auto$ff.cc:266:slice$840/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN $auto$ff.cc:266:slice$909/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$638/CLK PIN clkbuf_6_45__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1171 sky130_fd_sc_hd__dfxtp_2 224.48 146.88
+REGISTER_NET $auto$ff.cc:266:slice$1171/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1832
+REGISTER_NET $auto$ff.cc:266:slice$1171/D PIN $auto$ff.cc:266:slice$1171/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/Q NET wr_ptr_gray_sync1[1]
+REGISTER_NET $auto$ff.cc:266:slice$1171/Q PIN $auto$ff.cc:266:slice$1171/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK NET clknet_1_0__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$1171/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$562/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$563/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$564/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$565/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$571/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$604/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN $auto$ff.cc:266:slice$905/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1171/CLK PIN clkbuf_1_0__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$905 sky130_fd_sc_hd__dfxtp_2 225.86 144.16
+REGISTER_NET $auto$ff.cc:266:slice$905/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2670
+REGISTER_NET $auto$ff.cc:266:slice$905/D PIN $auto$ff.cc:266:slice$905/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/Q NET wr_ptr_gray_sync2[1]
+REGISTER_NET $auto$ff.cc:266:slice$905/Q PIN $auto$ff.cc:266:slice$905/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3094/A sky130_fd_sc_hd__nand2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3093/A sky130_fd_sc_hd__or2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK NET clknet_1_0__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$1171/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$562/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$563/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$564/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$565/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$571/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$604/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN $auto$ff.cc:266:slice$905/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$905/CLK PIN clkbuf_1_0__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2670
+TRACE 0 PIN $auto$ff.cc:266:slice$905/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET rd_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3098/B1 sky130_fd_sc_hd__o31ai_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3055/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3053/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3051/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3049/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3047/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3045/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3042/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3039/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3036/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT rd_rst_n INPUT
+TRACE 1 NET wr_ptr_gray_sync1[1]
+TRACE 1 PIN $auto$ff.cc:266:slice$1171/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 1 max =====
+Startpoint: $auto$ff.cc:266:slice$638
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1171
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$638/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.620069    0.620069 v $auto$ff.cc:266:slice$638/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.413952    1.034022 v $abc$2805$auto$blifparse.cc:396:parse_blif$2884/X (sky130_fd_sc_hd__and2_2)
+   0.000056    1.034078 v $auto$ff.cc:266:slice$1171/D (sky130_fd_sc_hd__dfxtp_2)
+               1.034078   data arrival time
+
+  10.000000   10.000000   max_delay
+  -0.353975    9.646026   library setup time
+               9.646026   data required time
+-----------------------------------------------------------------
+               9.646026   data required time
+              -1.034078   data arrival time
+-----------------------------------------------------------------
+               8.611949   slack (MET)
+
+
+===== CDC_INTERSTAGE 1 max =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.234320    0.426308 ^ clkbuf_1_0__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000454    0.426762 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.621721    1.048483 v $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.412721    1.461204 v $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.000067    1.461271 v $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+               1.461271   data arrival time
+
+  14.000000   14.000000   clock rd_clk (rise edge)
+   0.000000   14.000000   clock source latency
+   0.000000   14.000000 ^ rd_clk (in)
+   0.191989   14.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.234319   14.426308 ^ clkbuf_1_0__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000448   14.426755 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   14.426755   clock reconvergence pessimism
+  -0.353770   14.072985   library setup time
+              14.072985   data required time
+-----------------------------------------------------------------
+              14.072985   data required time
+              -1.461271   data arrival time
+-----------------------------------------------------------------
+              12.611714   slack (MET)
+
+
+===== CDC_INTERSTAGE 1 min =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.234320    0.426308 ^ clkbuf_1_0__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000454    0.426762 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.677548    1.104310 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.230181    1.334492 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.000067    1.334559 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+               1.334559   data arrival time
+
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.234320    0.426308 ^ clkbuf_1_0__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000447    0.426755 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    0.426755   clock reconvergence pessimism
+  -0.054803    0.371953   library hold time
+               0.371953   data required time
+-----------------------------------------------------------------
+               0.371953   data required time
+              -1.334559   data arrival time
+-----------------------------------------------------------------
+               0.962606   slack (MET)
+
+
+===== CDC_STRUCTURE 2 =====
+CHAIN $auto$ff.cc:266:slice$639 $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 10.0
+REGISTER $auto$ff.cc:266:slice$639 sky130_fd_sc_hd__dfxtp_2 258.52 130.56
+REGISTER_NET $auto$ff.cc:266:slice$639/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2268
+REGISTER_NET $auto$ff.cc:266:slice$639/D PIN $auto$ff.cc:266:slice$639/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3141/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/Q NET wr_ptr_gray[2]
+REGISTER_NET $auto$ff.cc:266:slice$639/Q PIN $auto$ff.cc:266:slice$639/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$639/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1172 sky130_fd_sc_hd__dfxtp_2 242.88 127.84
+REGISTER_NET $auto$ff.cc:266:slice$1172/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1834
+REGISTER_NET $auto$ff.cc:266:slice$1172/D PIN $auto$ff.cc:266:slice$1172/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/Q NET wr_ptr_gray_sync1[2]
+REGISTER_NET $auto$ff.cc:266:slice$1172/Q PIN $auto$ff.cc:266:slice$1172/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1172/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$906 sky130_fd_sc_hd__dfxtp_2 243.34 130.56
+REGISTER_NET $auto$ff.cc:266:slice$906/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2672
+REGISTER_NET $auto$ff.cc:266:slice$906/D PIN $auto$ff.cc:266:slice$906/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/Q NET wr_ptr_gray_sync2[2]
+REGISTER_NET $auto$ff.cc:266:slice$906/Q PIN $auto$ff.cc:266:slice$906/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2811/A sky130_fd_sc_hd__inv_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$906/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2672
+TRACE 0 PIN $auto$ff.cc:266:slice$906/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET rd_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3098/B1 sky130_fd_sc_hd__o31ai_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3055/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3053/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3051/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3049/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3047/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3045/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3042/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3039/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3036/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT rd_rst_n INPUT
+TRACE 1 NET wr_ptr_gray_sync1[2]
+TRACE 1 PIN $auto$ff.cc:266:slice$1172/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 2 max =====
+Startpoint: $auto$ff.cc:266:slice$639
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1172
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$639/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.628352    0.628352 v $auto$ff.cc:266:slice$639/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.418304    1.046656 v $abc$2805$auto$blifparse.cc:396:parse_blif$2885/X (sky130_fd_sc_hd__and2_2)
+   0.000091    1.046747 v $auto$ff.cc:266:slice$1172/D (sky130_fd_sc_hd__dfxtp_2)
+               1.046747   data arrival time
+
+  10.000000   10.000000   max_delay
+  -0.350977    9.649023   library setup time
+               9.649023   data required time
+-----------------------------------------------------------------
+               9.649023   data required time
+              -1.046747   data arrival time
+-----------------------------------------------------------------
+               8.602277   slack (MET)
+
+
+===== CDC_INTERSTAGE 2 max =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001014    0.437371 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.628893    1.066264 v $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.412273    1.478537 v $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.000065    1.478602 v $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+               1.478602   data arrival time
+
+  14.000000   14.000000   clock rd_clk (rise edge)
+   0.000000   14.000000   clock source latency
+   0.000000   14.000000 ^ rd_clk (in)
+   0.191989   14.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244368   14.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001058   14.437414 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   14.437414   clock reconvergence pessimism
+  -0.349655   14.087759   library setup time
+              14.087759   data required time
+-----------------------------------------------------------------
+              14.087759   data required time
+              -1.478602   data arrival time
+-----------------------------------------------------------------
+              12.609157   slack (MET)
+
+
+===== CDC_INTERSTAGE 2 min =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001014    0.437371 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.685807    1.123178 ^ $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.230051    1.353229 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.000065    1.353294 ^ $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+               1.353294   data arrival time
+
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.001057    0.437414 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    0.437414   clock reconvergence pessimism
+  -0.051936    0.385478   library hold time
+               0.385478   data required time
+-----------------------------------------------------------------
+               0.385478   data required time
+              -1.353294   data arrival time
+-----------------------------------------------------------------
+               0.967816   slack (MET)
+
+
+===== CDC_STRUCTURE 3 =====
+CHAIN $auto$ff.cc:266:slice$640 $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 10.0
+REGISTER $auto$ff.cc:266:slice$640 sky130_fd_sc_hd__dfxtp_2 254.38 106.08
+REGISTER_NET $auto$ff.cc:266:slice$640/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2270
+REGISTER_NET $auto$ff.cc:266:slice$640/D PIN $auto$ff.cc:266:slice$640/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3145/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/Q NET wr_ptr_gray[3]
+REGISTER_NET $auto$ff.cc:266:slice$640/Q PIN $auto$ff.cc:266:slice$640/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK NET clknet_6_46__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$1183/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$1184/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$1193/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$640/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$641/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$839/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN $auto$ff.cc:266:slice$854/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$640/CLK PIN clkbuf_6_46__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1173 sky130_fd_sc_hd__dfxtp_2 236.9 106.08
+REGISTER_NET $auto$ff.cc:266:slice$1173/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1836
+REGISTER_NET $auto$ff.cc:266:slice$1173/D PIN $auto$ff.cc:266:slice$1173/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/Q NET wr_ptr_gray_sync1[3]
+REGISTER_NET $auto$ff.cc:266:slice$1173/Q PIN $auto$ff.cc:266:slice$1173/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1173/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$907 sky130_fd_sc_hd__dfxtp_2 231.84 111.52
+REGISTER_NET $auto$ff.cc:266:slice$907/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2674
+REGISTER_NET $auto$ff.cc:266:slice$907/D PIN $auto$ff.cc:266:slice$907/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/Q NET wr_ptr_gray_sync2[3]
+REGISTER_NET $auto$ff.cc:266:slice$907/Q PIN $auto$ff.cc:266:slice$907/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3090/A sky130_fd_sc_hd__xor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$907/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2674
+TRACE 0 PIN $auto$ff.cc:266:slice$907/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET rd_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3098/B1 sky130_fd_sc_hd__o31ai_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3055/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3053/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3051/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3049/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3047/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3045/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3042/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3039/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3036/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT rd_rst_n INPUT
+TRACE 1 NET wr_ptr_gray_sync1[3]
+TRACE 1 PIN $auto$ff.cc:266:slice$1173/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 3 max =====
+Startpoint: $auto$ff.cc:266:slice$640
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1173
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$640/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.632229    0.632229 v $auto$ff.cc:266:slice$640/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.419377    1.051606 v $abc$2805$auto$blifparse.cc:396:parse_blif$2886/X (sky130_fd_sc_hd__and2_2)
+   0.000083    1.051690 v $auto$ff.cc:266:slice$1173/D (sky130_fd_sc_hd__dfxtp_2)
+               1.051690   data arrival time
+
+  10.000000   10.000000   max_delay
+  -0.350613    9.649387   library setup time
+               9.649387   data required time
+-----------------------------------------------------------------
+               9.649387   data required time
+              -1.051690   data arrival time
+-----------------------------------------------------------------
+               8.597698   slack (MET)
+
+
+===== CDC_INTERSTAGE 3 max =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000650    0.437007 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.629518    1.066525 v $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.413468    1.479993 v $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.000068    1.480061 v $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+               1.480061   data arrival time
+
+  14.000000   14.000000   clock rd_clk (rise edge)
+   0.000000   14.000000   clock source latency
+   0.000000   14.000000 ^ rd_clk (in)
+   0.191989   14.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244368   14.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000561   14.436918 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   14.436918   clock reconvergence pessimism
+  -0.349948   14.086969   library setup time
+              14.086969   data required time
+-----------------------------------------------------------------
+              14.086969   data required time
+              -1.480061   data arrival time
+-----------------------------------------------------------------
+              12.606909   slack (MET)
+
+
+===== CDC_INTERSTAGE 3 min =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000650    0.437007 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.686811    1.123819 ^ $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.231883    1.355701 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.000068    1.355770 ^ $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+               1.355770   data arrival time
+
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000561    0.436918 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    0.436918   clock reconvergence pessimism
+  -0.052331    0.384587   library hold time
+               0.384587   data required time
+-----------------------------------------------------------------
+               0.384587   data required time
+              -1.355770   data arrival time
+-----------------------------------------------------------------
+               0.971183   slack (MET)
+
+
+===== CDC_STRUCTURE 4 =====
+CHAIN $auto$ff.cc:266:slice$641 $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 10.0
+REGISTER $auto$ff.cc:266:slice$641 sky130_fd_sc_hd__dfxtp_2 248.86 111.52
+REGISTER_NET $auto$ff.cc:266:slice$641/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2272
+REGISTER_NET $auto$ff.cc:266:slice$641/D PIN $auto$ff.cc:266:slice$641/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3146/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/Q NET wr_ptr_gray[4]
+REGISTER_NET $auto$ff.cc:266:slice$641/Q PIN $auto$ff.cc:266:slice$641/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3143/A sky130_fd_sc_hd__xnor2_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK NET clknet_6_46__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$1183/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$1184/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$1193/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$640/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$641/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$839/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN $auto$ff.cc:266:slice$854/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$641/CLK PIN clkbuf_6_46__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1174 sky130_fd_sc_hd__dfxtp_2 238.28 114.24
+REGISTER_NET $auto$ff.cc:266:slice$1174/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1838
+REGISTER_NET $auto$ff.cc:266:slice$1174/D PIN $auto$ff.cc:266:slice$1174/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/Q NET wr_ptr_gray_sync1[4]
+REGISTER_NET $auto$ff.cc:266:slice$1174/Q PIN $auto$ff.cc:266:slice$1174/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1174/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$908 sky130_fd_sc_hd__dfxtp_2 233.68 119.68
+REGISTER_NET $auto$ff.cc:266:slice$908/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2676
+REGISTER_NET $auto$ff.cc:266:slice$908/D PIN $auto$ff.cc:266:slice$908/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/Q NET wr_ptr_gray_sync2[4]
+REGISTER_NET $auto$ff.cc:266:slice$908/Q PIN $auto$ff.cc:266:slice$908/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3092/A sky130_fd_sc_hd__nand2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3091/A sky130_fd_sc_hd__or2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$908/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2676
+TRACE 0 PIN $auto$ff.cc:266:slice$908/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET rd_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3359/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3358/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3357/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3356/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3098/B1 sky130_fd_sc_hd__o31ai_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3055/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3053/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3051/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3049/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3047/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3045/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3042/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3039/C_N sky130_fd_sc_hd__nor3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3036/C sky130_fd_sc_hd__and3b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2887/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2886/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2885/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2884/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2883/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT rd_rst_n INPUT
+TRACE 1 NET wr_ptr_gray_sync1[4]
+TRACE 1 PIN $auto$ff.cc:266:slice$1174/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3360/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 4 max =====
+Startpoint: $auto$ff.cc:266:slice$641
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1174
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$641/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.682041    0.682041 v $auto$ff.cc:266:slice$641/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.439835    1.121876 v $abc$2805$auto$blifparse.cc:396:parse_blif$2887/X (sky130_fd_sc_hd__and2_2)
+   0.000055    1.121931 v $auto$ff.cc:266:slice$1174/D (sky130_fd_sc_hd__dfxtp_2)
+               1.121931   data arrival time
+
+  10.000000   10.000000   max_delay
+  -0.350151    9.649849   library setup time
+               9.649849   data required time
+-----------------------------------------------------------------
+               9.649849   data required time
+              -1.121931   data arrival time
+-----------------------------------------------------------------
+               8.527918   slack (MET)
+
+
+===== CDC_INTERSTAGE 4 max =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000594    0.436951 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.626518    1.063470 v $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.418278    1.481748 v $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.000110    1.481858 v $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+               1.481858   data arrival time
+
+  14.000000   14.000000   clock rd_clk (rise edge)
+   0.000000   14.000000   clock source latency
+   0.000000   14.000000 ^ rd_clk (in)
+   0.191989   14.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244368   14.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000655   14.437011 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   14.437011   clock reconvergence pessimism
+  -0.351581   14.085430   library setup time
+              14.085430   data required time
+-----------------------------------------------------------------
+              14.085430   data required time
+              -1.481858   data arrival time
+-----------------------------------------------------------------
+              12.603572   slack (MET)
+
+
+===== CDC_INTERSTAGE 4 min =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000594    0.436951 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.682004    1.118956 ^ $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.237506    1.356462 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.000111    1.356572 ^ $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+               1.356572   data arrival time
+
+   0.000000    0.000000   clock rd_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ rd_clk (in)
+   0.191988    0.191988 ^ clkbuf_0_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.244369    0.436357 ^ clkbuf_1_1__f_rd_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000654    0.437011 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    0.437011   clock reconvergence pessimism
+  -0.054610    0.382402   library hold time
+               0.382402   data required time
+-----------------------------------------------------------------
+               0.382402   data required time
+              -1.356572   data arrival time
+-----------------------------------------------------------------
+               0.974170   slack (MET)
+
+
+===== CDC_STRUCTURE 5 =====
+CHAIN $auto$ff.cc:266:slice$567 $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 14.0
+REGISTER $auto$ff.cc:266:slice$567 sky130_fd_sc_hd__dfxtp_2 245.18 138.72
+REGISTER_NET $auto$ff.cc:266:slice$567/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2124
+REGISTER_NET $auto$ff.cc:266:slice$567/D PIN $auto$ff.cc:266:slice$567/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3047/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/Q NET rd_ptr_gray[0]
+REGISTER_NET $auto$ff.cc:266:slice$567/Q PIN $auto$ff.cc:266:slice$567/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$567/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1190 sky130_fd_sc_hd__dfxtp_2 256.22 144.16
+REGISTER_NET $auto$ff.cc:266:slice$1190/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1850
+REGISTER_NET $auto$ff.cc:266:slice$1190/D PIN $auto$ff.cc:266:slice$1190/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/Q NET rd_ptr_gray_sync1[0]
+REGISTER_NET $auto$ff.cc:266:slice$1190/Q PIN $auto$ff.cc:266:slice$1190/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/A sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1190/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1180 sky130_fd_sc_hd__dfxtp_2 259.9 146.88
+REGISTER_NET $auto$ff.cc:266:slice$1180/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1840
+REGISTER_NET $auto$ff.cc:266:slice$1180/D PIN $auto$ff.cc:266:slice$1180/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/Q NET rd_ptr_gray_sync2[0]
+REGISTER_NET $auto$ff.cc:266:slice$1180/Q PIN $auto$ff.cc:266:slice$1180/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3287/A sky130_fd_sc_hd__xnor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1180/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1840
+TRACE 0 PIN $auto$ff.cc:266:slice$1180/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET rd_ptr_gray_sync1[0]
+TRACE 1 PIN $auto$ff.cc:266:slice$1190/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 NET wr_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3289/A sky130_fd_sc_hd__and4_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3216/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3215/A sky130_fd_sc_hd__and3_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3214/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3213/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3146/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3145/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3141/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3139/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3135/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT wr_rst_n INPUT
+===== CDC_CROSS 5 max =====
+Startpoint: $auto$ff.cc:266:slice$567
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1190
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$567/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.627662    0.627662 v $auto$ff.cc:266:slice$567/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.409863    1.037525 v $abc$2805$auto$blifparse.cc:396:parse_blif$2893/X (sky130_fd_sc_hd__and2_2)
+   0.000053    1.037578 v $auto$ff.cc:266:slice$1190/D (sky130_fd_sc_hd__dfxtp_2)
+               1.037578   data arrival time
+
+  14.000000   14.000000   max_delay
+  -0.352503   13.647497   library setup time
+              13.647497   data required time
+-----------------------------------------------------------------
+              13.647497   data required time
+              -1.037578   data arrival time
+-----------------------------------------------------------------
+              12.609919   slack (MET)
+
+
+===== CDC_INTERSTAGE 5 max =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000758    1.181388 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.620277    1.801664 v $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.356341    2.158006 v $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.000053    2.158058 v $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+               2.158058   data arrival time
+
+  10.000000   10.000000   clock wr_clk (rise edge)
+   0.000000   10.000000   clock source latency
+   0.000000   10.000000 ^ wr_clk (in)
+   0.482262   10.482263 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797   10.929060 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251570   11.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000789   11.181418 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   11.181418   clock reconvergence pessimism
+  -0.353442   10.827977   library setup time
+              10.827977   data required time
+-----------------------------------------------------------------
+              10.827977   data required time
+              -2.158058   data arrival time
+-----------------------------------------------------------------
+               8.669918   slack (MET)
+
+
+===== CDC_INTERSTAGE 5 min =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000758    1.181388 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.674894    1.856282 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.221046    2.077328 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.000053    2.077381 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+               2.077381   data arrival time
+
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000789    1.181419 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    1.181419   clock reconvergence pessimism
+  -0.054527    1.126892   library hold time
+               1.126892   data required time
+-----------------------------------------------------------------
+               1.126892   data required time
+              -2.077381   data arrival time
+-----------------------------------------------------------------
+               0.950489   slack (MET)
+
+
+===== CDC_STRUCTURE 6 =====
+CHAIN $auto$ff.cc:266:slice$568 $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 14.0
+REGISTER $auto$ff.cc:266:slice$568 sky130_fd_sc_hd__dfxtp_2 232.3 146.88
+REGISTER_NET $auto$ff.cc:266:slice$568/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2126
+REGISTER_NET $auto$ff.cc:266:slice$568/D PIN $auto$ff.cc:266:slice$568/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3049/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/Q NET rd_ptr_gray[1]
+REGISTER_NET $auto$ff.cc:266:slice$568/Q PIN $auto$ff.cc:266:slice$568/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$568/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1191 sky130_fd_sc_hd__dfxtp_2 242.88 152.32
+REGISTER_NET $auto$ff.cc:266:slice$1191/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1852
+REGISTER_NET $auto$ff.cc:266:slice$1191/D PIN $auto$ff.cc:266:slice$1191/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/Q NET rd_ptr_gray_sync1[1]
+REGISTER_NET $auto$ff.cc:266:slice$1191/Q PIN $auto$ff.cc:266:slice$1191/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1191/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1181 sky130_fd_sc_hd__dfxtp_2 253.46 152.32
+REGISTER_NET $auto$ff.cc:266:slice$1181/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1842
+REGISTER_NET $auto$ff.cc:266:slice$1181/D PIN $auto$ff.cc:266:slice$1181/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/Q NET rd_ptr_gray_sync2[1]
+REGISTER_NET $auto$ff.cc:266:slice$1181/Q PIN $auto$ff.cc:266:slice$1181/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3284/A sky130_fd_sc_hd__xor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1181/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1842
+TRACE 0 PIN $auto$ff.cc:266:slice$1181/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET wr_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3289/A sky130_fd_sc_hd__and4_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3216/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3215/A sky130_fd_sc_hd__and3_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3214/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3213/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3146/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3145/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3141/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3139/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3135/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT wr_rst_n INPUT
+TRACE 1 NET rd_ptr_gray_sync1[1]
+TRACE 1 PIN $auto$ff.cc:266:slice$1191/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 6 max =====
+Startpoint: $auto$ff.cc:266:slice$568
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1191
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$568/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.626662    0.626662 v $auto$ff.cc:266:slice$568/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.413818    1.040480 v $abc$2805$auto$blifparse.cc:396:parse_blif$2894/X (sky130_fd_sc_hd__and2_2)
+   0.000078    1.040558 v $auto$ff.cc:266:slice$1191/D (sky130_fd_sc_hd__dfxtp_2)
+               1.040558   data arrival time
+
+  14.000000   14.000000   max_delay
+  -0.353731   13.646270   library setup time
+              13.646270   data required time
+-----------------------------------------------------------------
+              13.646270   data required time
+              -1.040558   data arrival time
+-----------------------------------------------------------------
+              12.605711   slack (MET)
+
+
+===== CDC_INTERSTAGE 6 max =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000904    1.181534 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.622337    1.803870 v $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.411005    2.214876 v $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.000060    2.214935 v $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+               2.214935   data arrival time
+
+  10.000000   10.000000   clock wr_clk (rise edge)
+   0.000000   10.000000   clock source latency
+   0.000000   10.000000 ^ wr_clk (in)
+   0.482262   10.482263 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797   10.929060 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251570   11.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000857   11.181487 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   11.181487   clock reconvergence pessimism
+  -0.352854   10.828632   library setup time
+              10.828632   data required time
+-----------------------------------------------------------------
+              10.828632   data required time
+              -2.214935   data arrival time
+-----------------------------------------------------------------
+               8.613697   slack (MET)
+
+
+===== CDC_INTERSTAGE 6 min =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000904    1.181534 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.678185    1.859719 ^ $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.227839    2.087558 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.000060    2.087618 ^ $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+               2.087618   data arrival time
+
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000857    1.181487 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    1.181487   clock reconvergence pessimism
+  -0.053945    1.127542   library hold time
+               1.127542   data required time
+-----------------------------------------------------------------
+               1.127542   data required time
+              -2.087618   data arrival time
+-----------------------------------------------------------------
+               0.960076   slack (MET)
+
+
+===== CDC_STRUCTURE 7 =====
+CHAIN $auto$ff.cc:266:slice$569 $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 14.0
+REGISTER $auto$ff.cc:266:slice$569 sky130_fd_sc_hd__dfxtp_2 244.72 133.28
+REGISTER_NET $auto$ff.cc:266:slice$569/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2128
+REGISTER_NET $auto$ff.cc:266:slice$569/D PIN $auto$ff.cc:266:slice$569/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3051/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/Q NET rd_ptr_gray[2]
+REGISTER_NET $auto$ff.cc:266:slice$569/Q PIN $auto$ff.cc:266:slice$569/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$569/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1192 sky130_fd_sc_hd__dfxtp_2 257.14 133.28
+REGISTER_NET $auto$ff.cc:266:slice$1192/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1854
+REGISTER_NET $auto$ff.cc:266:slice$1192/D PIN $auto$ff.cc:266:slice$1192/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/Q NET rd_ptr_gray_sync1[2]
+REGISTER_NET $auto$ff.cc:266:slice$1192/Q PIN $auto$ff.cc:266:slice$1192/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1192/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1182 sky130_fd_sc_hd__dfxtp_2 261.28 127.84
+REGISTER_NET $auto$ff.cc:266:slice$1182/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1844
+REGISTER_NET $auto$ff.cc:266:slice$1182/D PIN $auto$ff.cc:266:slice$1182/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/Q NET rd_ptr_gray_sync2[2]
+REGISTER_NET $auto$ff.cc:266:slice$1182/Q PIN $auto$ff.cc:266:slice$1182/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3285/A sky130_fd_sc_hd__xnor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1182/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1844
+TRACE 0 PIN $auto$ff.cc:266:slice$1182/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET wr_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3289/A sky130_fd_sc_hd__and4_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3216/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3215/A sky130_fd_sc_hd__and3_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3214/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3213/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3146/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3145/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3141/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3139/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3135/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT wr_rst_n INPUT
+TRACE 1 NET rd_ptr_gray_sync1[2]
+TRACE 1 PIN $auto$ff.cc:266:slice$1192/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 7 max =====
+Startpoint: $auto$ff.cc:266:slice$569
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1192
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$569/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.628627    0.628627 v $auto$ff.cc:266:slice$569/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.411691    1.040318 v $abc$2805$auto$blifparse.cc:396:parse_blif$2895/X (sky130_fd_sc_hd__and2_2)
+   0.000044    1.040362 v $auto$ff.cc:266:slice$1192/D (sky130_fd_sc_hd__dfxtp_2)
+               1.040362   data arrival time
+
+  14.000000   14.000000   max_delay
+  -0.352935   13.647064   library setup time
+              13.647064   data required time
+-----------------------------------------------------------------
+              13.647064   data required time
+              -1.040362   data arrival time
+-----------------------------------------------------------------
+              12.606703   slack (MET)
+
+
+===== CDC_INTERSTAGE 7 max =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000633    1.181263 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.621416    1.802680 v $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.413621    2.216300 v $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.000078    2.216378 v $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+               2.216378   data arrival time
+
+  10.000000   10.000000   clock wr_clk (rise edge)
+   0.000000   10.000000   clock source latency
+   0.000000   10.000000 ^ wr_clk (in)
+   0.482262   10.482263 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797   10.929060 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251570   11.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000568   11.181198 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   11.181198   clock reconvergence pessimism
+  -0.353706   10.827493   library setup time
+              10.827493   data required time
+-----------------------------------------------------------------
+              10.827493   data required time
+              -2.216378   data arrival time
+-----------------------------------------------------------------
+               8.611115   slack (MET)
+
+
+===== CDC_INTERSTAGE 7 min =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000633    1.181263 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.676737    1.858001 ^ $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.231143    2.089144 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.000078    2.089222 ^ $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+               2.089222   data arrival time
+
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000568    1.181198 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    1.181198   clock reconvergence pessimism
+  -0.055091    1.126107   library hold time
+               1.126107   data required time
+-----------------------------------------------------------------
+               1.126107   data required time
+              -2.089222   data arrival time
+-----------------------------------------------------------------
+               0.963115   slack (MET)
+
+
+===== CDC_STRUCTURE 8 =====
+CHAIN $auto$ff.cc:266:slice$570 $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 14.0
+REGISTER $auto$ff.cc:266:slice$570 sky130_fd_sc_hd__dfxtp_2 235.06 100.64
+REGISTER_NET $auto$ff.cc:266:slice$570/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2130
+REGISTER_NET $auto$ff.cc:266:slice$570/D PIN $auto$ff.cc:266:slice$570/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3053/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/Q NET rd_ptr_gray[3]
+REGISTER_NET $auto$ff.cc:266:slice$570/Q PIN $auto$ff.cc:266:slice$570/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK NET clknet_1_1__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$1170/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$1172/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$1173/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$1174/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$567/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$568/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$569/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$570/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$904/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$906/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$907/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN $auto$ff.cc:266:slice$908/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$570/CLK PIN clkbuf_1_1__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1193 sky130_fd_sc_hd__dfxtp_2 244.26 100.64
+REGISTER_NET $auto$ff.cc:266:slice$1193/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1856
+REGISTER_NET $auto$ff.cc:266:slice$1193/D PIN $auto$ff.cc:266:slice$1193/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/Q NET rd_ptr_gray_sync1[3]
+REGISTER_NET $auto$ff.cc:266:slice$1193/Q PIN $auto$ff.cc:266:slice$1193/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK NET clknet_6_46__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$1183/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$1184/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$1193/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$640/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$641/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$839/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN $auto$ff.cc:266:slice$854/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1193/CLK PIN clkbuf_6_46__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1183 sky130_fd_sc_hd__dfxtp_2 252.08 103.36
+REGISTER_NET $auto$ff.cc:266:slice$1183/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1846
+REGISTER_NET $auto$ff.cc:266:slice$1183/D PIN $auto$ff.cc:266:slice$1183/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/Q NET rd_ptr_gray_sync2[3]
+REGISTER_NET $auto$ff.cc:266:slice$1183/Q PIN $auto$ff.cc:266:slice$1183/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3283/A sky130_fd_sc_hd__xor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK NET clknet_6_46__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$1183/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$1184/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$1193/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$640/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$641/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$839/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN $auto$ff.cc:266:slice$854/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1183/CLK PIN clkbuf_6_46__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1846
+TRACE 0 PIN $auto$ff.cc:266:slice$1183/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET wr_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3289/A sky130_fd_sc_hd__and4_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3216/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3215/A sky130_fd_sc_hd__and3_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3214/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3213/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3146/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3145/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3141/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3139/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3135/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT wr_rst_n INPUT
+TRACE 1 NET rd_ptr_gray_sync1[3]
+TRACE 1 PIN $auto$ff.cc:266:slice$1193/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 8 max =====
+Startpoint: $auto$ff.cc:266:slice$570
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1193
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$570/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.627711    0.627711 v $auto$ff.cc:266:slice$570/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.409378    1.037089 v $abc$2805$auto$blifparse.cc:396:parse_blif$2896/X (sky130_fd_sc_hd__and2_2)
+   0.000049    1.037138 v $auto$ff.cc:266:slice$1193/D (sky130_fd_sc_hd__dfxtp_2)
+               1.037138   data arrival time
+
+  14.000000   14.000000   max_delay
+  -0.354492   13.645507   library setup time
+              13.645507   data required time
+-----------------------------------------------------------------
+              13.645507   data required time
+              -1.037138   data arrival time
+-----------------------------------------------------------------
+              12.608368   slack (MET)
+
+
+===== CDC_INTERSTAGE 8 max =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245619    1.174678 ^ clkbuf_6_46__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000607    1.175285 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.619115    1.794399 v $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.410483    2.204883 v $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.000056    2.204938 v $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+               2.204938   data arrival time
+
+  10.000000   10.000000   clock wr_clk (rise edge)
+   0.000000   10.000000   clock source latency
+   0.000000   10.000000 ^ wr_clk (in)
+   0.482262   10.482263 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797   10.929060 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245619   11.174679 ^ clkbuf_6_46__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000571   11.175249 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   11.175249   clock reconvergence pessimism
+  -0.354857   10.820392   library setup time
+              10.820392   data required time
+-----------------------------------------------------------------
+              10.820392   data required time
+              -2.204938   data arrival time
+-----------------------------------------------------------------
+               8.615454   slack (MET)
+
+
+===== CDC_INTERSTAGE 8 min =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245619    1.174678 ^ clkbuf_6_46__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000607    1.175285 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.674780    1.850065 ^ $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.227111    2.077176 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.000056    2.077232 ^ $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+               2.077232   data arrival time
+
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245619    1.174678 ^ clkbuf_6_46__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000572    1.175250 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    1.175250   clock reconvergence pessimism
+  -0.055149    1.120100   library hold time
+               1.120100   data required time
+-----------------------------------------------------------------
+               1.120100   data required time
+              -2.077232   data arrival time
+-----------------------------------------------------------------
+               0.957132   slack (MET)
+
+
+===== CDC_STRUCTURE 9 =====
+CHAIN $auto$ff.cc:266:slice$571 $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 14.0
+REGISTER $auto$ff.cc:266:slice$571 sky130_fd_sc_hd__dfxtp_2 224.02 119.68
+REGISTER_NET $auto$ff.cc:266:slice$571/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$2132
+REGISTER_NET $auto$ff.cc:266:slice$571/D PIN $auto$ff.cc:266:slice$571/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3055/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/Q NET rd_ptr_gray[4]
+REGISTER_NET $auto$ff.cc:266:slice$571/Q PIN $auto$ff.cc:266:slice$571/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3054/A sky130_fd_sc_hd__xor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3052/A sky130_fd_sc_hd__xnor2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK NET clknet_1_0__leaf_rd_clk
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$1171/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$562/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$563/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$564/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$565/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$571/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$604/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN $auto$ff.cc:266:slice$905/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$571/CLK PIN clkbuf_1_0__f_rd_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1194 sky130_fd_sc_hd__dfxtp_2 246.1 122.4
+REGISTER_NET $auto$ff.cc:266:slice$1194/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1858
+REGISTER_NET $auto$ff.cc:266:slice$1194/D PIN $auto$ff.cc:266:slice$1194/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/Q NET rd_ptr_gray_sync1[4]
+REGISTER_NET $auto$ff.cc:266:slice$1194/Q PIN $auto$ff.cc:266:slice$1194/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/B sky130_fd_sc_hd__and2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK NET clknet_6_47__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1180/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1181/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1182/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1190/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1191/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1192/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$1194/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$637/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN $auto$ff.cc:266:slice$639/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1194/CLK PIN clkbuf_6_47__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+REGISTER $auto$ff.cc:266:slice$1184 sky130_fd_sc_hd__dfxtp_2 257.14 122.4
+REGISTER_NET $auto$ff.cc:266:slice$1184/D NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1848
+REGISTER_NET $auto$ff.cc:266:slice$1184/D PIN $auto$ff.cc:266:slice$1184/D sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/D PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X sky130_fd_sc_hd__and2_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/Q NET rd_ptr_gray_sync2[4]
+REGISTER_NET $auto$ff.cc:266:slice$1184/Q PIN $auto$ff.cc:266:slice$1184/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3288/A1 sky130_fd_sc_hd__o2111a_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/Q PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3286/A sky130_fd_sc_hd__nand2_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK NET clknet_6_46__leaf_wr_clk
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$1183/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$1184/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$1193/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$640/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$641/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$839/CLK sky130_fd_sc_hd__dfxtp_4 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN $auto$ff.cc:266:slice$854/CLK sky130_fd_sc_hd__dfxtp_2 INPUT
+REGISTER_NET $auto$ff.cc:266:slice$1184/CLK PIN clkbuf_6_46__f_wr_clk/X sky130_fd_sc_hd__clkbuf_16 OUTPUT
+TRACE 0 NET $abc$2805$auto$rtlil.cc:3025:MuxGate$1848
+TRACE 0 PIN $auto$ff.cc:266:slice$1184/D sky130_fd_sc_hd__dfxtp_2 INPUT
+TRACE 0 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X sky130_fd_sc_hd__and2_2 OUTPUT
+TRACE 1 NET wr_rst_n
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3289/A sky130_fd_sc_hd__and4_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3216/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3215/A sky130_fd_sc_hd__and3_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3214/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3213/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3146/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3145/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3141/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3139/B sky130_fd_sc_hd__and2b_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$3135/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2897/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2896/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2895/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2894/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2893/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2891/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2890/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2889/A sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2888/B sky130_fd_sc_hd__and2_2 INPUT
+TRACE 1 PORT wr_rst_n INPUT
+TRACE 1 NET rd_ptr_gray_sync1[4]
+TRACE 1 PIN $auto$ff.cc:266:slice$1194/Q sky130_fd_sc_hd__dfxtp_2 OUTPUT
+TRACE 1 PIN $abc$2805$auto$blifparse.cc:396:parse_blif$2892/B sky130_fd_sc_hd__and2_2 INPUT
+===== CDC_CROSS 9 max =====
+Startpoint: $auto$ff.cc:266:slice$571
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1194
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000 ^ $auto$ff.cc:266:slice$571/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.691977    0.691977 v $auto$ff.cc:266:slice$571/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.442650    1.134627 v $abc$2805$auto$blifparse.cc:396:parse_blif$2897/X (sky130_fd_sc_hd__and2_2)
+   0.000045    1.134671 v $auto$ff.cc:266:slice$1194/D (sky130_fd_sc_hd__dfxtp_2)
+               1.134671   data arrival time
+
+  14.000000   14.000000   max_delay
+  -0.353018   13.646981   library setup time
+              13.646981   data required time
+-----------------------------------------------------------------
+              13.646981   data required time
+              -1.134671   data arrival time
+-----------------------------------------------------------------
+              12.512310   slack (MET)
+
+
+===== CDC_INTERSTAGE 9 max =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000401    1.181031 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.622936    1.803967 v $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.409888    2.213855 v $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.000053    2.213908 v $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+               2.213908   data arrival time
+
+  10.000000   10.000000   clock wr_clk (rise edge)
+   0.000000   10.000000   clock source latency
+   0.000000   10.000000 ^ wr_clk (in)
+   0.482262   10.482263 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797   10.929060 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245619   11.174679 ^ clkbuf_6_46__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000457   11.175136 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000   11.175136   clock reconvergence pessimism
+  -0.354627   10.820509   library setup time
+              10.820509   data required time
+-----------------------------------------------------------------
+              10.820509   data required time
+              -2.213908   data arrival time
+-----------------------------------------------------------------
+               8.606602   slack (MET)
+
+
+===== CDC_INTERSTAGE 9 min =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+      Delay        Time   Description
+-----------------------------------------------------------------
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.251571    1.180630 ^ clkbuf_6_47__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000401    1.181031 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.679150    1.860181 ^ $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.226509    2.086689 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.000053    2.086743 ^ $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+               2.086743   data arrival time
+
+   0.000000    0.000000   clock wr_clk (rise edge)
+   0.000000    0.000000   clock source latency
+   0.000000    0.000000 ^ wr_clk (in)
+   0.482262    0.482262 ^ clkbuf_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.446797    0.929059 ^ clkbuf_4_11_0_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.245619    1.174678 ^ clkbuf_6_46__f_wr_clk/X (sky130_fd_sc_hd__clkbuf_16)
+   0.000458    1.175135 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.000000    1.175135   clock reconvergence pessimism
+  -0.054829    1.120307   library hold time
+               1.120307   data required time
+-----------------------------------------------------------------
+               1.120307   data required time
+              -2.086743   data arrival time
+-----------------------------------------------------------------
+               0.966436   slack (MET)
+
+
+COMPLETED: FIFO physical CDC read-only survey

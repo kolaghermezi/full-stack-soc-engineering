@@ -1,0 +1,22 @@
+[options]
+mode prove
+depth 5
+expect pass,fail,unknown,timeout
+
+timeout 120
+
+[engines]
+abc pdr
+
+[script]
+verilog_defaults -add -D CHECK_OUTPUTS
+read_verilog -sv ../../../../../partitions/pipelined_multiplier.a_extended.47.sv
+read_rtlil ../../../../../partitions/pipelined_multiplier.a_extended.47.il
+hierarchy -top miter; proc
+
+async2sync
+formalff -clk2ff -ff2anyinit gate.pipelined_multiplier.a_extended.47
+setundef -anyseq gate.pipelined_multiplier.a_extended.47
+flatten -wb; dffunmap; opt_expr -keepdc -undriven; opt_clean
+xprop -formal -split-ports -assume-def-inputs miter
+

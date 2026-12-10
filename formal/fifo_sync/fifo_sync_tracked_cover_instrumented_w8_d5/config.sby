@@ -1,0 +1,16 @@
+[options]
+mode cover
+depth 80
+multiclock on
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv fifo_sync_instrumented.sv
+read -formal -sv fifo_sync_tracked_formal_instrumented_w8_d5.sv
+prep -top fifo_sync_tracked_formal
+
+[files]
+formal/fifo_sync/fifo_sync_instrumented.sv
+formal/fifo_sync/fifo_sync_tracked_formal_instrumented_w8_d5.sv

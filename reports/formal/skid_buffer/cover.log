@@ -1,0 +1,60 @@
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/skid_buffer_cover'.
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/skid_buffer.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/skid_buffer_cover/src/skid_buffer.sv'.
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/skid_buffer_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/skid_buffer_cover/src/skid_buffer_formal.sv'.
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: smtbmc z3
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] base: starting process "cd formal/skid_buffer/skid_buffer_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] base: Warning: Wire skid_buffer_formal.\clk is used but has no driver.
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] base: finished (returncode=0)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] prep: starting process "cd formal/skid_buffer/skid_buffer_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] prep: Warning: Wire skid_buffer_formal.\clk is used but has no driver.
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] prep: finished (returncode=0)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] smt2: starting process "cd formal/skid_buffer/skid_buffer_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] smt2: finished (returncode=0)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: starting process "cd formal/skid_buffer/skid_buffer_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 40  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Solver: z3
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Reached cover statement in step 1 at skid_buffer_formal: skid_buffer_formal.sv:130.13-130.36 (_witness_.check_cover_skid_buffer_formal_sv_130_63)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at skid_buffer_formal: skid_buffer_formal.sv:133.13-133.31 (_witness_.check_cover_skid_buffer_formal_sv_133_69)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at skid_buffer_formal: skid_buffer_formal.sv:131.13-131.36 (_witness_.check_cover_skid_buffer_formal_sv_131_65)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Reached cover statement in step 2 at skid_buffer_formal: skid_buffer_formal.sv:135.13-135.43 (_witness_.check_cover_skid_buffer_formal_sv_135_76)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at skid_buffer_formal: skid_buffer_formal.sv:134.13-134.61 (_witness_.check_cover_skid_buffer_formal_sv_134_71)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Reached cover statement in step 3 at skid_buffer_formal: skid_buffer_formal.sv:132.13-132.36 (_witness_.check_cover_skid_buffer_formal_sv_132_67)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: ##   0:00:00  Status: passed
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: finished (returncode=0)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] engine_0: Status returned by engine: pass
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: cover trace: formal/skid_buffer/skid_buffer_cover/engine_0/trace0.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary:   reached cover statement skid_buffer_formal._witness_.check_cover_skid_buffer_formal_sv_130_63 at skid_buffer_formal.sv:130.13-130.36 step 1
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: cover trace: formal/skid_buffer/skid_buffer_cover/engine_0/trace1.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary:   reached cover statement skid_buffer_formal._witness_.check_cover_skid_buffer_formal_sv_131_65 at skid_buffer_formal.sv:131.13-131.36 step 2
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary:   reached cover statement skid_buffer_formal._witness_.check_cover_skid_buffer_formal_sv_133_69 at skid_buffer_formal.sv:133.13-133.31 step 2
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: cover trace: formal/skid_buffer/skid_buffer_cover/engine_0/trace2.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary:   reached cover statement skid_buffer_formal._witness_.check_cover_skid_buffer_formal_sv_135_76 at skid_buffer_formal.sv:135.13-135.43 step 2
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary: cover trace: formal/skid_buffer/skid_buffer_cover/engine_0/trace3.vcd
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary:   reached cover statement skid_buffer_formal._witness_.check_cover_skid_buffer_formal_sv_132_67 at skid_buffer_formal.sv:132.13-132.36 step 3
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] summary:   reached cover statement skid_buffer_formal._witness_.check_cover_skid_buffer_formal_sv_134_71 at skid_buffer_formal.sv:134.13-134.61 step 3
+SBY 10:04:30 [formal/skid_buffer/skid_buffer_cover] DONE (PASS, rc=0)

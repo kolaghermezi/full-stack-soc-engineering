@@ -1,0 +1,15 @@
+[options]
+mode cover
+depth 30
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv register_slice.sv register_slice_cover.sv
+chparam -set DATA_WIDTH 128 register_slice_cover
+prep -top register_slice_cover
+
+[files]
+rtl/common/register_slice.sv
+formal/register_slice/register_slice_cover.sv

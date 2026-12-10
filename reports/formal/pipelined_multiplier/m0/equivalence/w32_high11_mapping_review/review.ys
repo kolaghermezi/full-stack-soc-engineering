@@ -1,0 +1,20 @@
+# running in reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_checksafe_z3_300/src/
+verilog_defaults -add -D CHECK_OUTPUTS
+read_verilog -sv partition.sv
+read_rtlil partition.il
+hierarchy -top miter; proc
+
+async2sync
+formalff -clk2ff -ff2anyinit gate.pipelined_multiplier.partial_high_q.11
+setundef -anyseq gate.pipelined_multiplier.partial_high_q.11
+flatten -wb; dffunmap; opt_expr -keepdc -undriven; opt_clean
+# Fully lower arithmetic and prune unused bit-level logic.
+# Require and preserve the original formal check.
+
+write_json "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_mapping_review/before.json"
+techmap
+opt_expr -keepdc
+opt_clean
+dffunmap
+opt_clean
+write_json "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_mapping_review/after.json"

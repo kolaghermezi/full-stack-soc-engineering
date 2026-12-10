@@ -1,0 +1,2378 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+
+=====================================
+RR ARBITER - SKY130 PRE-LAYOUT STA
+=====================================
+Clock: 10 ns, ideal
+Input delay: min=0, max=1 ns
+Output delay: min=0, max=1 ns
+Output load: 0.01 pF
+No extracted interconnect parasitics
+
+===== MAX DELAY / SETUP =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[14] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[0] (in)
+   0.59    1.59 v _099_/X (sky130_fd_sc_hd__or4_1)
+   0.31    1.91 ^ _102_/Y (sky130_fd_sc_hd__nor4_1)
+   0.26    2.17 ^ _103_/Y (sky130_fd_sc_hd__nor3b_1)
+   0.18    2.35 ^ _104_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.20    2.55 ^ _105_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.30    2.84 ^ _106_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.20    3.04 ^ _107_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.21    3.25 v _182_/Y (sky130_fd_sc_hd__o311ai_0)
+   0.16    3.41 ^ _183_/Y (sky130_fd_sc_hd__inv_1)
+   0.00    3.41 ^ grant[14] (out)
+           3.41   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -3.41   data arrival time
+---------------------------------------------------------
+           5.59   slack (MET)
+
+
+
+===== MIN DELAY / HOLD =====
+Startpoint: req[14] (input port clocked by clk)
+Endpoint: grant_valid (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ req[14] (in)
+   0.17    0.17 ^ _108_/Y (sky130_fd_sc_hd__nand2b_1)
+   0.00    0.17 ^ grant_valid (out)
+           0.17   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.17   data arrival time
+---------------------------------------------------------
+           0.17   slack (MET)
+
+
+
+===== UNCONSTRAINED PATH CHECK =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[14] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[0] (in)
+   0.59    1.59 v _099_/X (sky130_fd_sc_hd__or4_1)
+   0.31    1.91 ^ _102_/Y (sky130_fd_sc_hd__nor4_1)
+   0.26    2.17 ^ _103_/Y (sky130_fd_sc_hd__nor3b_1)
+   0.18    2.35 ^ _104_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.20    2.55 ^ _105_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.30    2.84 ^ _106_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.20    3.04 ^ _107_/Y (sky130_fd_sc_hd__nor2b_1)
+   0.21    3.25 v _182_/Y (sky130_fd_sc_hd__o311ai_0)
+   0.16    3.41 ^ _183_/Y (sky130_fd_sc_hd__inv_1)
+   0.00    3.41 ^ grant[14] (out)
+           3.41   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -3.41   data arrival time
+---------------------------------------------------------
+           5.59   slack (MET)
+
+
+
+===== STA COMPLETE =====
+
+===== NET INVENTORY BEGIN =====
+NET_COUNT 135
+===== NET_BEGIN _000_ =====
+Net _000_
+ Pin capacitance: r 0.001674 f 0.001681
+ Wire capacitance: r 0.000330 f 0.000330
+ Total capacitance: r 0.002004 f 0.002011
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _174_/X output (sky130_fd_sc_hd__o211a_1)
+
+Load pins
+ _205_/D input (sky130_fd_sc_hd__dfxtp_1) r 0.001674 f 0.001681
+===== NET_END _000_ =====
+===== NET_BEGIN _001_ =====
+Net _001_
+ Pin capacitance: r 0.001674 f 0.001681
+ Wire capacitance: r 0.000330 f 0.000330
+ Total capacitance: r 0.002004 f 0.002011
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _189_/Y output (sky130_fd_sc_hd__a21oi_1)
+
+Load pins
+ _206_/D input (sky130_fd_sc_hd__dfxtp_1) r 0.001674 f 0.001681
+===== NET_END _001_ =====
+===== NET_BEGIN _002_ =====
+Net _002_
+ Pin capacitance: r 0.001674 f 0.001681
+ Wire capacitance: r 0.000330 f 0.000330
+ Total capacitance: r 0.002004 f 0.002011
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _198_/Y output (sky130_fd_sc_hd__a31oi_1)
+
+Load pins
+ _207_/D input (sky130_fd_sc_hd__dfxtp_1) r 0.001674 f 0.001681
+===== NET_END _002_ =====
+===== NET_BEGIN _003_ =====
+Net _003_
+ Pin capacitance: r 0.001674 f 0.001681
+ Wire capacitance: r 0.000330 f 0.000330
+ Total capacitance: r 0.002004 f 0.002011
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _203_/X output (sky130_fd_sc_hd__o31a_1)
+
+Load pins
+ _208_/D input (sky130_fd_sc_hd__dfxtp_1) r 0.001674 f 0.001681
+===== NET_END _003_ =====
+===== NET_BEGIN _004_ =====
+Net _004_
+ Pin capacitance: r 0.001809 f 0.001604
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002139 f 0.001934
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _150_/Y output (sky130_fd_sc_hd__nand3b_1)
+
+Load pins
+ _160_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+===== NET_END _004_ =====
+===== NET_BEGIN _005_ =====
+Net _005_
+ Pin capacitance: r 0.009859 f 0.009057
+ Wire capacitance: 0.001225
+ Total capacitance: r 0.011084 f 0.010282
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ _151_/X output (sky130_fd_sc_hd__and4b_1)
+
+Load pins
+ _152_/C input (sky130_fd_sc_hd__and3b_1) r 0.001617 f 0.001479
+ _153_/C input (sky130_fd_sc_hd__nand3b_1) r 0.002438 f 0.002223
+ _159_/D input (sky130_fd_sc_hd__nand4_1) r 0.002405 f 0.002186
+ _163_/C input (sky130_fd_sc_hd__and3_1) r 0.001624 f 0.001488
+ _182_/B1 input (sky130_fd_sc_hd__o311ai_0) r 0.001775 f 0.001681
+===== NET_END _005_ =====
+===== NET_BEGIN _006_ =====
+Net _006_
+ Pin capacitance: r 0.019700 f 0.017815
+ Wire capacitance: r 0.001434 f 0.001434
+ Total capacitance: r 0.021134 f 0.019249
+ Number of drivers: 1
+ Number of loads: 8
+ Number of pins: 9
+
+Driver pins
+ _152_/X output (sky130_fd_sc_hd__and3b_1)
+
+Load pins
+ _154_/A3 input (sky130_fd_sc_hd__a31o_1) r 0.002507 f 0.002259
+ _165_/A3 input (sky130_fd_sc_hd__a31o_1) r 0.002507 f 0.002259
+ _166_/A3 input (sky130_fd_sc_hd__a311oi_1) r 0.002416 f 0.002205
+ _168_/A3 input (sky130_fd_sc_hd__a31oi_1) r 0.002433 f 0.002215
+ _170_/A3 input (sky130_fd_sc_hd__a32oi_1) r 0.002421 f 0.002202
+ _178_/A3 input (sky130_fd_sc_hd__a32o_1) r 0.002491 f 0.002213
+ _180_/A3 input (sky130_fd_sc_hd__a32oi_1) r 0.002421 f 0.002202
+ _192_/A4 input (sky130_fd_sc_hd__a41oi_1) r 0.002504 f 0.002260
+===== NET_END _006_ =====
+===== NET_BEGIN _007_ =====
+Net _007_
+ Pin capacitance: r 0.014199 f 0.013157
+ Wire capacitance: r 0.001197 f 0.001197
+ Total capacitance: r 0.015396 f 0.014354
+ Number of drivers: 1
+ Number of loads: 6
+ Number of pins: 7
+
+Driver pins
+ _153_/Y output (sky130_fd_sc_hd__nand3b_1)
+
+Load pins
+ _156_/B1 input (sky130_fd_sc_hd__o22ai_1) r 0.002505 f 0.002358
+ _158_/B1 input (sky130_fd_sc_hd__o22ai_1) r 0.002505 f 0.002358
+ _177_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _190_/A3 input (sky130_fd_sc_hd__o32ai_1) r 0.002459 f 0.002116
+ _200_/B1 input (sky130_fd_sc_hd__o22ai_1) r 0.002505 f 0.002358
+ _204_/B1 input (sky130_fd_sc_hd__o32ai_1) r 0.002407 f 0.002290
+===== NET_END _007_ =====
+===== NET_BEGIN _008_ =====
+Net _008_
+ Pin capacitance: r 0.002480 f 0.002247
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002810 f 0.002577
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _155_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _156_/B2 input (sky130_fd_sc_hd__o22ai_1) r 0.002480 f 0.002247
+===== NET_END _008_ =====
+===== NET_BEGIN _009_ =====
+Net _009_
+ Pin capacitance: r 0.002480 f 0.002247
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002810 f 0.002577
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _157_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _158_/B2 input (sky130_fd_sc_hd__o22ai_1) r 0.002480 f 0.002247
+===== NET_END _009_ =====
+===== NET_BEGIN _010_ =====
+Net _010_
+ Pin capacitance: r 0.001695 f 0.001622
+ Wire capacitance: r 0.000330 f 0.000330
+ Total capacitance: r 0.002025 f 0.001952
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _159_/Y output (sky130_fd_sc_hd__nand4_1)
+
+Load pins
+ _160_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+===== NET_END _010_ =====
+===== NET_BEGIN _011_ =====
+Net _011_
+ Pin capacitance: r 0.003926 f 0.003559
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.004382 f 0.004015
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _161_/X output (sky130_fd_sc_hd__or2_0)
+
+Load pins
+ _195_/A1 input (sky130_fd_sc_hd__o31ai_1) r 0.002400 f 0.002208
+ _196_/A input (sky130_fd_sc_hd__or4_1) r 0.001526 f 0.001351
+===== NET_END _011_ =====
+===== NET_BEGIN _012_ =====
+Net _012_
+ Pin capacitance: r 0.006760 f 0.006152
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007449 f 0.006841
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _162_/X output (sky130_fd_sc_hd__or4_1)
+
+Load pins
+ _173_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _187_/A1 input (sky130_fd_sc_hd__o41ai_1) r 0.002433 f 0.002225
+ _203_/A1 input (sky130_fd_sc_hd__o31a_1) r 0.002509 f 0.002250
+===== NET_END _012_ =====
+===== NET_BEGIN _013_ =====
+Net _013_
+ Pin capacitance: r 0.004955 f 0.004252
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.005411 f 0.004708
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _164_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _165_/B1 input (sky130_fd_sc_hd__a31o_1) r 0.002490 f 0.002152
+ _166_/C1 input (sky130_fd_sc_hd__a311oi_1) r 0.002465 f 0.002100
+===== NET_END _013_ =====
+===== NET_BEGIN _014_ =====
+Net _014_
+ Pin capacitance: r 0.004700 f 0.004506
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.005156 f 0.004962
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _166_/Y output (sky130_fd_sc_hd__a311oi_1)
+
+Load pins
+ _172_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+ _185_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+===== NET_END _014_ =====
+===== NET_BEGIN _015_ =====
+Net _015_
+ Pin capacitance: r 0.002448 f 0.002122
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002778 f 0.002452
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _167_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _168_/B1 input (sky130_fd_sc_hd__a31oi_1) r 0.002448 f 0.002122
+===== NET_END _015_ =====
+===== NET_BEGIN _016_ =====
+Net _016_
+ Pin capacitance: r 0.007245 f 0.006730
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007934 f 0.007419
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _168_/Y output (sky130_fd_sc_hd__a31oi_1)
+
+Load pins
+ _169_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _172_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+ _194_/C input (sky130_fd_sc_hd__nand4bb_1) r 0.002375 f 0.002205
+===== NET_END _016_ =====
+===== NET_BEGIN _017_ =====
+Net _017_
+ Pin capacitance: r 0.004853 f 0.004461
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.005309 f 0.004917
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _170_/Y output (sky130_fd_sc_hd__a32oi_1)
+
+Load pins
+ _171_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _172_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+===== NET_END _017_ =====
+===== NET_BEGIN _018_ =====
+Net _018_
+ Pin capacitance: r 0.004369 f 0.003881
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.004825 f 0.004337
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _172_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _173_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _187_/A2 input (sky130_fd_sc_hd__o41ai_1) r 0.002560 f 0.002277
+===== NET_END _018_ =====
+===== NET_BEGIN _019_ =====
+Net _019_
+ Pin capacitance: r 0.002394 f 0.002228
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002724 f 0.002558
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _173_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _174_/B1 input (sky130_fd_sc_hd__o211a_1) r 0.002394 f 0.002228
+===== NET_END _019_ =====
+===== NET_BEGIN _020_ =====
+Net _020_
+ Pin capacitance: r 0.001695 f 0.001622
+ Wire capacitance: r 0.000330 f 0.000330
+ Total capacitance: r 0.002025 f 0.001952
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _175_/Y output (sky130_fd_sc_hd__nand4_1)
+
+Load pins
+ _177_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+===== NET_END _020_ =====
+===== NET_BEGIN _021_ =====
+Net _021_
+ Pin capacitance: r 0.001809 f 0.001604
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002139 f 0.001934
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _176_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _177_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+===== NET_END _021_ =====
+===== NET_BEGIN _022_ =====
+Net _022_
+ Pin capacitance: r 0.002566 f 0.002249
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002896 f 0.002579
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _179_/X output (sky130_fd_sc_hd__or4_1)
+
+Load pins
+ _187_/A3 input (sky130_fd_sc_hd__o41ai_1) r 0.002566 f 0.002249
+===== NET_END _022_ =====
+===== NET_BEGIN _023_ =====
+Net _023_
+ Pin capacitance: r 0.007245 f 0.006779
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007934 f 0.007468
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _180_/Y output (sky130_fd_sc_hd__a32oi_1)
+
+Load pins
+ _181_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _184_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _185_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+===== NET_END _023_ =====
+===== NET_BEGIN _024_ =====
+Net _024_
+ Pin capacitance: r 0.007281 f 0.006681
+ Wire capacitance: 0.000689
+ Total capacitance: r 0.007970 f 0.007370
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _182_/Y output (sky130_fd_sc_hd__o311ai_0)
+
+Load pins
+ _183_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _184_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _185_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+===== NET_END _024_ =====
+===== NET_BEGIN _025_ =====
+Net _025_
+ Pin capacitance: r 0.004497 f 0.004008
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.004953 f 0.004464
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _184_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _195_/A2 input (sky130_fd_sc_hd__o31ai_1) r 0.002672 f 0.002378
+ _196_/B input (sky130_fd_sc_hd__or4_1) r 0.001825 f 0.001630
+===== NET_END _025_ =====
+===== NET_BEGIN _026_ =====
+Net _026_
+ Pin capacitance: r 0.002560 f 0.002199
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002890 f 0.002529
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _185_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _187_/A4 input (sky130_fd_sc_hd__o41ai_1) r 0.002560 f 0.002199
+===== NET_END _026_ =====
+===== NET_BEGIN _027_ =====
+Net _027_
+ Pin capacitance: r 0.006368 f 0.005907
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007057 f 0.006596
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _186_/Y output (sky130_fd_sc_hd__nor4_1)
+
+Load pins
+ _187_/B1 input (sky130_fd_sc_hd__o41ai_1) r 0.002349 f 0.002226
+ _195_/B1 input (sky130_fd_sc_hd__o31ai_1) r 0.002394 f 0.002266
+ _196_/C input (sky130_fd_sc_hd__or4_1) r 0.001625 f 0.001415
+===== NET_END _027_ =====
+===== NET_BEGIN _028_ =====
+Net _028_
+ Pin capacitance: r 0.002424 f 0.002217
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002754 f 0.002547
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _187_/Y output (sky130_fd_sc_hd__o41ai_1)
+
+Load pins
+ _189_/A2 input (sky130_fd_sc_hd__a21oi_1) r 0.002424 f 0.002217
+===== NET_END _028_ =====
+===== NET_BEGIN _029_ =====
+Net _029_
+ Pin capacitance: r 0.002477 f 0.002169
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002807 f 0.002499
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _188_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _189_/B1 input (sky130_fd_sc_hd__a21oi_1) r 0.002477 f 0.002169
+===== NET_END _029_ =====
+===== NET_BEGIN _030_ =====
+Net _030_
+ Pin capacitance: r 0.002485 f 0.002167
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002815 f 0.002497
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _191_/Y output (sky130_fd_sc_hd__nor3b_1)
+
+Load pins
+ _192_/B1 input (sky130_fd_sc_hd__a41oi_1) r 0.002485 f 0.002167
+===== NET_END _030_ =====
+===== NET_BEGIN _031_ =====
+Net _031_
+ Pin capacitance: r 0.004813 f 0.004417
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.005269 f 0.004873
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _192_/Y output (sky130_fd_sc_hd__a41oi_1)
+
+Load pins
+ _193_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _194_/D input (sky130_fd_sc_hd__nand4bb_1) r 0.002423 f 0.002203
+===== NET_END _031_ =====
+===== NET_BEGIN _032_ =====
+Net _032_
+ Pin capacitance: r 0.004116 f 0.003561
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.004572 f 0.004017
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _194_/Y output (sky130_fd_sc_hd__nand4bb_1)
+
+Load pins
+ _195_/A3 input (sky130_fd_sc_hd__o31ai_1) r 0.002665 f 0.002294
+ _196_/D input (sky130_fd_sc_hd__or4_1) r 0.001451 f 0.001267
+===== NET_END _032_ =====
+===== NET_BEGIN _033_ =====
+Net _033_
+ Pin capacitance: r 0.002513 f 0.002338
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002843 f 0.002668
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _195_/Y output (sky130_fd_sc_hd__o31ai_1)
+
+Load pins
+ _198_/A2 input (sky130_fd_sc_hd__a31oi_1) r 0.002513 f 0.002338
+===== NET_END _033_ =====
+===== NET_BEGIN _034_ =====
+Net _034_
+ Pin capacitance: r 0.002433 f 0.002215
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002763 f 0.002545
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _196_/X output (sky130_fd_sc_hd__or4_1)
+
+Load pins
+ _198_/A3 input (sky130_fd_sc_hd__a31oi_1) r 0.002433 f 0.002215
+===== NET_END _034_ =====
+===== NET_BEGIN _035_ =====
+Net _035_
+ Pin capacitance: r 0.002448 f 0.002122
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002778 f 0.002452
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _197_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _198_/B1 input (sky130_fd_sc_hd__a31oi_1) r 0.002448 f 0.002122
+===== NET_END _035_ =====
+===== NET_BEGIN _036_ =====
+Net _036_
+ Pin capacitance: r 0.002480 f 0.002247
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002810 f 0.002577
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _199_/Y output (sky130_fd_sc_hd__nand3b_1)
+
+Load pins
+ _200_/B2 input (sky130_fd_sc_hd__o22ai_1) r 0.002480 f 0.002247
+===== NET_END _036_ =====
+===== NET_BEGIN _037_ =====
+Net _037_
+ Pin capacitance: r 0.002513 f 0.002158
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002843 f 0.002488
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _201_/X output (sky130_fd_sc_hd__or4b_1)
+
+Load pins
+ _203_/A3 input (sky130_fd_sc_hd__o31a_1) r 0.002513 f 0.002158
+===== NET_END _037_ =====
+===== NET_BEGIN _038_ =====
+Net _038_
+ Pin capacitance: r 0.002436 f 0.002289
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002766 f 0.002619
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _202_/X output (sky130_fd_sc_hd__o21a_1)
+
+Load pins
+ _203_/B1 input (sky130_fd_sc_hd__o31a_1) r 0.002436 f 0.002289
+===== NET_END _038_ =====
+===== NET_BEGIN _039_ =====
+Net _039_
+ Pin capacitance: r 0.004868 f 0.004519
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.005324 f 0.004975
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _094_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ _170_/A1 input (sky130_fd_sc_hd__a32oi_1) r 0.002370 f 0.002248
+ _204_/B2 input (sky130_fd_sc_hd__o32ai_1) r 0.002498 f 0.002271
+===== NET_END _039_ =====
+===== NET_BEGIN _040_ =====
+Net _040_
+ Pin capacitance: r 0.002408 f 0.002220
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002738 f 0.002550
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _095_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ _190_/A1 input (sky130_fd_sc_hd__o32ai_1) r 0.002408 f 0.002220
+===== NET_END _040_ =====
+===== NET_BEGIN _041_ =====
+Net _041_
+ Pin capacitance: r 0.002369 f 0.002220
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002699 f 0.002550
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _096_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ _192_/A2 input (sky130_fd_sc_hd__a41oi_1) r 0.002369 f 0.002220
+===== NET_END _041_ =====
+===== NET_BEGIN _042_ =====
+Net _042_
+ Pin capacitance: r 0.002442 f 0.002230
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002772 f 0.002560
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _097_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _178_/A2 input (sky130_fd_sc_hd__a32o_1) r 0.002442 f 0.002230
+===== NET_END _042_ =====
+===== NET_BEGIN _043_ =====
+Net _043_
+ Pin capacitance: r 0.004887 f 0.004540
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.005343 f 0.004996
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _098_/Y output (sky130_fd_sc_hd__nor3_1)
+
+Load pins
+ _165_/A2 input (sky130_fd_sc_hd__a31o_1) r 0.002465 f 0.002279
+ _166_/A2 input (sky130_fd_sc_hd__a311oi_1) r 0.002422 f 0.002261
+===== NET_END _043_ =====
+===== NET_BEGIN _044_ =====
+Net _044_
+ Pin capacitance: r 0.010081 f 0.008768
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.010991 f 0.009678
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _099_/X output (sky130_fd_sc_hd__or4_1)
+
+Load pins
+ _100_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _101_/C input (sky130_fd_sc_hd__nor3_1) r 0.002495 f 0.002155
+ _102_/D input (sky130_fd_sc_hd__nor4_1) r 0.002537 f 0.002156
+ _190_/A2 input (sky130_fd_sc_hd__o32ai_1) r 0.002548 f 0.002251
+===== NET_END _044_ =====
+===== NET_BEGIN _045_ =====
+Net _045_
+ Pin capacitance: r 0.002513 f 0.002338
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002843 f 0.002668
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _100_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _168_/A2 input (sky130_fd_sc_hd__a31oi_1) r 0.002513 f 0.002338
+===== NET_END _045_ =====
+===== NET_BEGIN _046_ =====
+Net _046_
+ Pin capacitance: r 0.002441 f 0.002268
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002771 f 0.002598
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _101_/Y output (sky130_fd_sc_hd__nor3_1)
+
+Load pins
+ _180_/A2 input (sky130_fd_sc_hd__a32oi_1) r 0.002441 f 0.002268
+===== NET_END _046_ =====
+===== NET_BEGIN _047_ =====
+Net _047_
+ Pin capacitance: r 0.006378 f 0.005837
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007067 f 0.006526
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _102_/Y output (sky130_fd_sc_hd__nor4_1)
+
+Load pins
+ _103_/C_N input (sky130_fd_sc_hd__nor3b_1) r 0.001512 f 0.001394
+ _155_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _199_/C input (sky130_fd_sc_hd__nand3b_1) r 0.002438 f 0.002223
+===== NET_END _047_ =====
+===== NET_BEGIN _048_ =====
+Net _048_
+ Pin capacitance: r 0.003974 f 0.003654
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.004430 f 0.004110
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _103_/Y output (sky130_fd_sc_hd__nor3b_1)
+
+Load pins
+ _104_/B_N input (sky130_fd_sc_hd__nor2b_1) r 0.001546 f 0.001434
+ _157_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+===== NET_END _048_ =====
+===== NET_BEGIN _049_ =====
+Net _049_
+ Pin capacitance: r 0.003974 f 0.003654
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.004430 f 0.004110
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _104_/Y output (sky130_fd_sc_hd__nor2b_1)
+
+Load pins
+ _105_/B_N input (sky130_fd_sc_hd__nor2b_1) r 0.001546 f 0.001434
+ _176_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+===== NET_END _049_ =====
+===== NET_BEGIN _050_ =====
+Net _050_
+ Pin capacitance: r 0.006408 f 0.005919
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007097 f 0.006608
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _105_/Y output (sky130_fd_sc_hd__nor2b_1)
+
+Load pins
+ _106_/D_N input (sky130_fd_sc_hd__nor4b_1) r 0.001517 f 0.001399
+ _154_/A2 input (sky130_fd_sc_hd__a31o_1) r 0.002465 f 0.002279
+ _192_/A3 input (sky130_fd_sc_hd__a41oi_1) r 0.002426 f 0.002241
+===== NET_END _050_ =====
+===== NET_BEGIN _051_ =====
+Net _051_
+ Pin capacitance: r 0.004005 f 0.003757
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.004461 f 0.004213
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _106_/Y output (sky130_fd_sc_hd__nor4b_1)
+
+Load pins
+ _107_/B_N input (sky130_fd_sc_hd__nor2b_1) r 0.001546 f 0.001434
+ _159_/B input (sky130_fd_sc_hd__nand4_1) r 0.002459 f 0.002323
+===== NET_END _051_ =====
+===== NET_BEGIN _052_ =====
+Net _052_
+ Pin capacitance: r 0.004352 f 0.004009
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.004808 f 0.004465
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _107_/Y output (sky130_fd_sc_hd__nor2b_1)
+
+Load pins
+ _108_/B input (sky130_fd_sc_hd__nand2b_1) r 0.002507 f 0.002291
+ _182_/A1 input (sky130_fd_sc_hd__o311ai_0) r 0.001845 f 0.001718
+===== NET_END _052_ =====
+===== NET_BEGIN _053_ =====
+Net _053_
+ Pin capacitance: r 0.016634 f 0.015169
+ Wire capacitance: 0.001434
+ Total capacitance: r 0.018068 f 0.016603
+ Number of drivers: 1
+ Number of loads: 8
+ Number of pins: 9
+
+Driver pins
+ _109_/X output (sky130_fd_sc_hd__and2_0)
+
+Load pins
+ _173_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _174_/A2 input (sky130_fd_sc_hd__o211a_1) r 0.002505 f 0.002185
+ _188_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _189_/A1 input (sky130_fd_sc_hd__a21oi_1) r 0.002426 f 0.002279
+ _197_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _198_/A1 input (sky130_fd_sc_hd__a31oi_1) r 0.002364 f 0.002234
+ _201_/D_N input (sky130_fd_sc_hd__or4b_1) r 0.001461 f 0.001376
+ _202_/A2 input (sky130_fd_sc_hd__o21a_1) r 0.002565 f 0.002265
+===== NET_END _053_ =====
+===== NET_BEGIN _054_ =====
+Net _054_
+ Pin capacitance: r 0.012953 f 0.011874
+ Wire capacitance: r 0.001197 f 0.001197
+ Total capacitance: r 0.014150 f 0.013071
+ Number of drivers: 1
+ Number of loads: 6
+ Number of pins: 7
+
+Driver pins
+ _110_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _111_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _113_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _142_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+ _147_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _149_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _182_/A2 input (sky130_fd_sc_hd__o311ai_0) r 0.001981 f 0.001769
+===== NET_END _054_ =====
+===== NET_BEGIN _055_ =====
+Net _055_
+ Pin capacitance: r 0.008073 f 0.007428
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.008983 f 0.008338
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _111_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _145_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _150_/C input (sky130_fd_sc_hd__nand3b_1) r 0.002438 f 0.002223
+ _151_/D input (sky130_fd_sc_hd__and4b_1) r 0.001656 f 0.001532
+ _191_/C_N input (sky130_fd_sc_hd__nor3b_1) r 0.001512 f 0.001394
+===== NET_END _055_ =====
+===== NET_BEGIN _056_ =====
+Net _056_
+ Pin capacitance: r 0.007654 f 0.006977
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.008564 f 0.007887
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _112_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _129_/B input (sky130_fd_sc_hd__and3_1) r 0.001551 f 0.001488
+ _130_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+ _147_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _182_/A3 input (sky130_fd_sc_hd__o311ai_0) r 0.001814 f 0.001574
+===== NET_END _056_ =====
+===== NET_BEGIN _057_ =====
+Net _057_
+ Pin capacitance: r 0.002448 f 0.002122
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002778 f 0.002452
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _113_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _116_/B1 input (sky130_fd_sc_hd__a31oi_1) r 0.002448 f 0.002122
+===== NET_END _057_ =====
+===== NET_BEGIN _058_ =====
+Net _058_
+ Pin capacitance: r 0.002513 f 0.002338
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002843 f 0.002668
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _114_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _128_/A2 input (sky130_fd_sc_hd__a31oi_1) r 0.002513 f 0.002338
+===== NET_END _058_ =====
+===== NET_BEGIN _059_ =====
+Net _059_
+ Pin capacitance: r 0.002428 f 0.002220
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002758 f 0.002550
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _115_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _117_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+===== NET_END _059_ =====
+===== NET_BEGIN _060_ =====
+Net _060_
+ Pin capacitance: r 0.003779 f 0.003596
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.004235 f 0.004052
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _116_/Y output (sky130_fd_sc_hd__a31oi_1)
+
+Load pins
+ _144_/A_N input (sky130_fd_sc_hd__nand4b_1) r 0.001427 f 0.001324
+ _175_/A input (sky130_fd_sc_hd__nand4_1) r 0.002352 f 0.002272
+===== NET_END _060_ =====
+===== NET_BEGIN _061_ =====
+Net _061_
+ Pin capacitance: r 0.007268 f 0.006795
+ Wire capacitance: 0.000689
+ Total capacitance: r 0.007957 f 0.007484
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _117_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _144_/B input (sky130_fd_sc_hd__nand4b_1) r 0.002378 f 0.002244
+ _158_/A1 input (sky130_fd_sc_hd__o22ai_1) r 0.002431 f 0.002228
+ _175_/B input (sky130_fd_sc_hd__nand4_1) r 0.002459 f 0.002323
+===== NET_END _061_ =====
+===== NET_BEGIN _062_ =====
+Net _062_
+ Pin capacitance: r 0.006437 f 0.006013
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007126 f 0.006702
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _118_/Y output (sky130_fd_sc_hd__nand2b_1)
+
+Load pins
+ _139_/D input (sky130_fd_sc_hd__and4b_1) r 0.001656 f 0.001532
+ _140_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+ _156_/A1 input (sky130_fd_sc_hd__o22ai_1) r 0.002431 f 0.002228
+===== NET_END _062_ =====
+===== NET_BEGIN _063_ =====
+Net _063_
+ Pin capacitance: r 0.009146 f 0.008367
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.010056 f 0.009277
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _119_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _122_/A1 input (sky130_fd_sc_hd__o21a_1) r 0.002467 f 0.002255
+ _123_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _127_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _128_/A3 input (sky130_fd_sc_hd__a31oi_1) r 0.002433 f 0.002215
+===== NET_END _063_ =====
+===== NET_BEGIN _064_ =====
+Net _064_
+ Pin capacitance: r 0.006515 f 0.005955
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007204 f 0.006644
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _120_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _125_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _129_/C input (sky130_fd_sc_hd__and3_1) r 0.001624 f 0.001488
+ _130_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+===== NET_END _064_ =====
+===== NET_BEGIN _065_ =====
+Net _065_
+ Pin capacitance: r 0.009226 f 0.008306
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.010136 f 0.009216
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _121_/Y output (sky130_fd_sc_hd__a21oi_1)
+
+Load pins
+ _122_/A2 input (sky130_fd_sc_hd__o21a_1) r 0.002565 f 0.002265
+ _123_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _124_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _137_/A2 input (sky130_fd_sc_hd__a21oi_1) r 0.002424 f 0.002217
+===== NET_END _065_ =====
+===== NET_BEGIN _066_ =====
+Net _066_
+ Pin capacitance: r 0.002467 f 0.002149
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002797 f 0.002479
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _122_/X output (sky130_fd_sc_hd__o21a_1)
+
+Load pins
+ _180_/B2 input (sky130_fd_sc_hd__a32oi_1) r 0.002467 f 0.002149
+===== NET_END _066_ =====
+===== NET_BEGIN _067_ =====
+Net _067_
+ Pin capacitance: r 0.006432 f 0.006082
+ Wire capacitance: 0.000689
+ Total capacitance: r 0.007121 f 0.006771
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _123_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _138_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _139_/C input (sky130_fd_sc_hd__and4b_1) r 0.001577 f 0.001517
+ _140_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+===== NET_END _067_ =====
+===== NET_BEGIN _068_ =====
+Net _068_
+ Pin capacitance: r 0.004070 f 0.003823
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.004526 f 0.004279
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _124_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _139_/B input (sky130_fd_sc_hd__and4b_1) r 0.001603 f 0.001544
+ _167_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+===== NET_END _068_ =====
+===== NET_BEGIN _069_ =====
+Net _069_
+ Pin capacitance: r 0.007169 f 0.006804
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007858 f 0.007493
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _125_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _132_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+ _136_/A input (sky130_fd_sc_hd__nand4_1) r 0.002352 f 0.002272
+ _164_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+===== NET_END _069_ =====
+===== NET_BEGIN _070_ =====
+Net _070_
+ Pin capacitance: r 0.004915 f 0.004271
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.005371 f 0.004727
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _126_/Y output (sky130_fd_sc_hd__nor4b_1)
+
+Load pins
+ _128_/B1 input (sky130_fd_sc_hd__a31oi_1) r 0.002448 f 0.002122
+ _170_/B2 input (sky130_fd_sc_hd__a32oi_1) r 0.002467 f 0.002149
+===== NET_END _070_ =====
+===== NET_BEGIN _071_ =====
+Net _071_
+ Pin capacitance: r 0.004921 f 0.004336
+ Wire capacitance: 0.000456
+ Total capacitance: r 0.005377 f 0.004792
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _127_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _170_/B1 input (sky130_fd_sc_hd__a32oi_1) r 0.002462 f 0.002220
+ _204_/A3 input (sky130_fd_sc_hd__o32ai_1) r 0.002459 f 0.002116
+===== NET_END _071_ =====
+===== NET_BEGIN _072_ =====
+Net _072_
+ Pin capacitance: r 0.009742 f 0.008997
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.010652 f 0.009907
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _128_/Y output (sky130_fd_sc_hd__a31oi_1)
+
+Load pins
+ _131_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _132_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+ _136_/B input (sky130_fd_sc_hd__nand4_1) r 0.002459 f 0.002323
+ _178_/B2 input (sky130_fd_sc_hd__a32o_1) r 0.002428 f 0.002109
+===== NET_END _072_ =====
+===== NET_BEGIN _073_ =====
+Net _073_
+ Pin capacitance: r 0.002519 f 0.002236
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002849 f 0.002566
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _129_/X output (sky130_fd_sc_hd__and3_1)
+
+Load pins
+ _178_/B1 input (sky130_fd_sc_hd__a32o_1) r 0.002519 f 0.002236
+===== NET_END _073_ =====
+===== NET_BEGIN _074_ =====
+Net _074_
+ Pin capacitance: r 0.007323 f 0.006733
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.008012 f 0.007422
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _130_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _131_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _132_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+ _136_/C input (sky130_fd_sc_hd__nand4_1) r 0.002432 f 0.002266
+===== NET_END _074_ =====
+===== NET_BEGIN _075_ =====
+Net _075_
+ Pin capacitance: r 0.002501 f 0.002206
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002831 f 0.002536
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _131_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _164_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+===== NET_END _075_ =====
+===== NET_BEGIN _076_ =====
+Net _076_
+ Pin capacitance: r 0.002498 f 0.002271
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002828 f 0.002601
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _132_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _190_/B2 input (sky130_fd_sc_hd__o32ai_1) r 0.002498 f 0.002271
+===== NET_END _076_ =====
+===== NET_BEGIN _077_ =====
+Net _077_
+ Pin capacitance: r 0.001809 f 0.001604
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002139 f 0.001934
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _133_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _149_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+===== NET_END _077_ =====
+===== NET_BEGIN _078_ =====
+Net _078_
+ Pin capacitance: r 0.002438 f 0.002223
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002768 f 0.002553
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _134_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _135_/C input (sky130_fd_sc_hd__nand3b_1) r 0.002438 f 0.002223
+===== NET_END _078_ =====
+===== NET_BEGIN _079_ =====
+Net _079_
+ Pin capacitance: r 0.004812 f 0.004476
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.005268 f 0.004932
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _135_/Y output (sky130_fd_sc_hd__nand3b_1)
+
+Load pins
+ _136_/D input (sky130_fd_sc_hd__nand4_1) r 0.002405 f 0.002186
+ _190_/B1 input (sky130_fd_sc_hd__o32ai_1) r 0.002407 f 0.002290
+===== NET_END _079_ =====
+===== NET_BEGIN _080_ =====
+Net _080_
+ Pin capacitance: r 0.006629 f 0.005895
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007318 f 0.006584
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _136_/Y output (sky130_fd_sc_hd__nand4_1)
+
+Load pins
+ _137_/B1 input (sky130_fd_sc_hd__a21oi_1) r 0.002477 f 0.002169
+ _139_/A_N input (sky130_fd_sc_hd__and4b_1) r 0.001651 f 0.001520
+ _167_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+===== NET_END _080_ =====
+===== NET_BEGIN _081_ =====
+Net _081_
+ Pin capacitance: r 0.007353 f 0.006687
+ Wire capacitance: 0.000689
+ Total capacitance: r 0.008042 f 0.007376
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _137_/Y output (sky130_fd_sc_hd__a21oi_1)
+
+Load pins
+ _138_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _140_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+ _180_/B1 input (sky130_fd_sc_hd__a32oi_1) r 0.002462 f 0.002220
+===== NET_END _081_ =====
+===== NET_BEGIN _082_ =====
+Net _082_
+ Pin capacitance: r 0.002491 f 0.002198
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002821 f 0.002528
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _138_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _156_/A2 input (sky130_fd_sc_hd__o22ai_1) r 0.002491 f 0.002198
+===== NET_END _082_ =====
+===== NET_BEGIN _083_ =====
+Net _083_
+ Pin capacitance: r 0.007220 f 0.006763
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007909 f 0.007452
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _139_/X output (sky130_fd_sc_hd__and4b_1)
+
+Load pins
+ _143_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _144_/C input (sky130_fd_sc_hd__nand4b_1) r 0.002413 f 0.002243
+ _175_/C input (sky130_fd_sc_hd__nand4_1) r 0.002432 f 0.002266
+===== NET_END _083_ =====
+===== NET_BEGIN _084_ =====
+Net _084_
+ Pin capacitance: r 0.002431 f 0.002228
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002761 f 0.002558
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _140_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _200_/A1 input (sky130_fd_sc_hd__o22ai_1) r 0.002431 f 0.002228
+===== NET_END _084_ =====
+===== NET_BEGIN _085_ =====
+Net _085_
+ Pin capacitance: r 0.002463 f 0.002247
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002793 f 0.002577
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _141_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _142_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+===== NET_END _085_ =====
+===== NET_BEGIN _086_ =====
+Net _086_
+ Pin capacitance: r 0.009753 f 0.008814
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.010663 f 0.009724
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _142_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _143_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _144_/D input (sky130_fd_sc_hd__nand4b_1) r 0.002429 f 0.002210
+ _175_/D input (sky130_fd_sc_hd__nand4_1) r 0.002405 f 0.002186
+ _200_/A2 input (sky130_fd_sc_hd__o22ai_1) r 0.002491 f 0.002198
+===== NET_END _086_ =====
+===== NET_BEGIN _087_ =====
+Net _087_
+ Pin capacitance: r 0.002491 f 0.002198
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002821 f 0.002528
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _143_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _158_/A2 input (sky130_fd_sc_hd__o22ai_1) r 0.002491 f 0.002198
+===== NET_END _087_ =====
+===== NET_BEGIN _088_ =====
+Net _088_
+ Pin capacitance: r 0.008077 f 0.007347
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.008987 f 0.008257
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _144_/Y output (sky130_fd_sc_hd__nand4b_1)
+
+Load pins
+ _145_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _150_/A_N input (sky130_fd_sc_hd__nand3b_1) r 0.001427 f 0.001326
+ _151_/A_N input (sky130_fd_sc_hd__and4b_1) r 0.001651 f 0.001520
+ _191_/A input (sky130_fd_sc_hd__nor3b_1) r 0.002498 f 0.002295
+===== NET_END _088_ =====
+===== NET_BEGIN _089_ =====
+Net _089_
+ Pin capacitance: r 0.002490 f 0.002152
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002820 f 0.002482
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _145_/Y output (sky130_fd_sc_hd__nor2_1)
+
+Load pins
+ _154_/B1 input (sky130_fd_sc_hd__a31o_1) r 0.002490 f 0.002152
+===== NET_END _089_ =====
+===== NET_BEGIN _090_ =====
+Net _090_
+ Pin capacitance: r 0.002428 f 0.002220
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.002758 f 0.002550
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _146_/Y output (sky130_fd_sc_hd__nand3_1)
+
+Load pins
+ _148_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+===== NET_END _090_ =====
+===== NET_BEGIN _091_ =====
+Net _091_
+ Pin capacitance: r 0.007940 f 0.007487
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.008850 f 0.008397
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _147_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _152_/B input (sky130_fd_sc_hd__and3b_1) r 0.001550 f 0.001490
+ _153_/B input (sky130_fd_sc_hd__nand3b_1) r 0.002407 f 0.002243
+ _159_/C input (sky130_fd_sc_hd__nand4_1) r 0.002432 f 0.002266
+ _163_/B input (sky130_fd_sc_hd__and3_1) r 0.001551 f 0.001488
+===== NET_END _091_ =====
+===== NET_BEGIN _092_ =====
+Net _092_
+ Pin capacitance: r 0.003421 f 0.003221
+ Wire capacitance: r 0.000456 f 0.000456
+ Total capacitance: r 0.003877 f 0.003677
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _148_/Y output (sky130_fd_sc_hd__nand2_1)
+
+Load pins
+ _151_/B input (sky130_fd_sc_hd__and4b_1) r 0.001603 f 0.001544
+ _160_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+===== NET_END _092_ =====
+===== NET_BEGIN _093_ =====
+Net _093_
+ Pin capacitance: r 0.006500 f 0.005997
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007189 f 0.006686
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _149_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _150_/B input (sky130_fd_sc_hd__nand3b_1) r 0.002407 f 0.002243
+ _151_/C input (sky130_fd_sc_hd__and4b_1) r 0.001577 f 0.001517
+ _191_/B input (sky130_fd_sc_hd__nor3b_1) r 0.002516 f 0.002237
+===== NET_END _093_ =====
+===== NET_BEGIN advance =====
+Net advance
+ Pin capacitance: r 0.001637 f 0.001563
+ Wire capacitance: 0.000330
+ Total capacitance: r 0.001967 f 0.001893
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ advance input port
+
+Load pins
+ _109_/A input (sky130_fd_sc_hd__and2_0) r 0.001637 f 0.001563
+===== NET_END advance =====
+===== NET_BEGIN clk =====
+Net clk
+ Pin capacitance: r 0.007508 f 0.006848
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.008418 f 0.007758
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ clk input port
+
+Load pins
+ _205_/CLK input (sky130_fd_sc_hd__dfxtp_1) r 0.001877 f 0.001712
+ _206_/CLK input (sky130_fd_sc_hd__dfxtp_1) r 0.001877 f 0.001712
+ _207_/CLK input (sky130_fd_sc_hd__dfxtp_1) r 0.001877 f 0.001712
+ _208_/CLK input (sky130_fd_sc_hd__dfxtp_1) r 0.001877 f 0.001712
+===== NET_END clk =====
+===== NET_BEGIN first_any[0] =====
+Net req[0]
+ Pin capacitance: r 0.013673 f 0.012663
+ Wire capacitance: 0.001197
+ Total capacitance: r 0.014870 f 0.013860
+ Number of drivers: 1
+ Number of loads: 6
+ Number of pins: 7
+
+Driver pins
+ req[0] input port
+
+Load pins
+ _094_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _097_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _098_/A input (sky130_fd_sc_hd__nor3_1) r 0.002551 f 0.002331
+ _099_/A input (sky130_fd_sc_hd__or4_1) r 0.001526 f 0.001351
+ _127_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _128_/A1 input (sky130_fd_sc_hd__a31oi_1) r 0.002364 f 0.002234
+===== NET_END first_any[0] =====
+===== NET_BEGIN grant[0] =====
+Net grant[0]
+ Pin capacitance: 0.010000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.010000
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _204_/Y output (sky130_fd_sc_hd__o32ai_1)
+
+Load pins
+ grant[0] output port pin 0.010000
+===== NET_END grant[0] =====
+===== NET_BEGIN grant[10] =====
+Net grant[10]
+ Pin capacitance: r 0.014144 f 0.013626
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.014144 f 0.013626
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _177_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _179_/C input (sky130_fd_sc_hd__or4_1) r 0.001625 f 0.001415
+ _203_/A2 input (sky130_fd_sc_hd__o31a_1) r 0.002519 f 0.002211
+ grant[10] output port pin 0.010000
+===== NET_END grant[10] =====
+===== NET_BEGIN grant[11] =====
+Net grant[11]
+ Pin capacitance: r 0.015483 f 0.014944
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.015483 f 0.014944
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _154_/X output (sky130_fd_sc_hd__a31o_1)
+
+Load pins
+ _162_/A input (sky130_fd_sc_hd__or4_1) r 0.001526 f 0.001351
+ _179_/A input (sky130_fd_sc_hd__or4_1) r 0.001526 f 0.001351
+ _186_/A input (sky130_fd_sc_hd__nor4_1) r 0.002431 f 0.002242
+ grant[11] output port pin 0.010000
+===== NET_END grant[11] =====
+===== NET_BEGIN grant[12] =====
+Net grant[12]
+ Pin capacitance: r 0.011909 f 0.011713
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011909 f 0.011713
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _193_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ _201_/B input (sky130_fd_sc_hd__or4b_1) r 0.001909 f 0.001713
+ grant[12] output port pin 0.010000
+===== NET_END grant[12] =====
+===== NET_BEGIN grant[13] =====
+Net grant[13]
+ Pin capacitance: r 0.013024 f 0.012666
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.013024 f 0.012666
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ _160_/Y output (sky130_fd_sc_hd__o21ai_0)
+
+Load pins
+ _161_/B input (sky130_fd_sc_hd__or2_0) r 0.001573 f 0.001399
+ _162_/D input (sky130_fd_sc_hd__or4_1) r 0.001451 f 0.001267
+ grant[13] output port pin 0.010000
+===== NET_END grant[13] =====
+===== NET_BEGIN grant[14] =====
+Net grant[14]
+ Pin capacitance: r 0.011533 f 0.011356
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011533 f 0.011356
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _183_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ _201_/A input (sky130_fd_sc_hd__or4b_1) r 0.001533 f 0.001356
+ grant[14] output port pin 0.010000
+===== NET_END grant[14] =====
+===== NET_BEGIN grant[15] =====
+Net grant[15]
+ Pin capacitance: r 0.016625 f 0.015855
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.016625 f 0.015855
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ _163_/X output (sky130_fd_sc_hd__and3_1)
+
+Load pins
+ _166_/B1 input (sky130_fd_sc_hd__a311oi_1) r 0.002483 f 0.002179
+ _186_/C input (sky130_fd_sc_hd__nor4_1) r 0.002586 f 0.002239
+ _194_/B_N input (sky130_fd_sc_hd__nand4bb_1) r 0.001556 f 0.001437
+ grant[15] output port pin 0.010000
+===== NET_END grant[15] =====
+===== NET_BEGIN grant[1] =====
+Net grant[1]
+ Pin capacitance: 0.010000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.010000
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _171_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ grant[1] output port pin 0.010000
+===== NET_END grant[1] =====
+===== NET_BEGIN grant[2] =====
+Net grant[2]
+ Pin capacitance: r 0.011451 f 0.011267
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011451 f 0.011267
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _178_/X output (sky130_fd_sc_hd__a32o_1)
+
+Load pins
+ _179_/D input (sky130_fd_sc_hd__or4_1) r 0.001451 f 0.001267
+ grant[2] output port pin 0.010000
+===== NET_END grant[2] =====
+===== NET_BEGIN grant[3] =====
+Net grant[3]
+ Pin capacitance: r 0.012537 f 0.012156
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.012537 f 0.012156
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _165_/X output (sky130_fd_sc_hd__a31o_1)
+
+Load pins
+ _186_/D input (sky130_fd_sc_hd__nor4_1) r 0.002537 f 0.002156
+ grant[3] output port pin 0.010000
+===== NET_END grant[3] =====
+===== NET_BEGIN grant[4] =====
+Net grant[4]
+ Pin capacitance: r 0.011608 f 0.011480
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011608 f 0.011480
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _190_/Y output (sky130_fd_sc_hd__o32ai_1)
+
+Load pins
+ _194_/A_N input (sky130_fd_sc_hd__nand4bb_1) r 0.001608 f 0.001480
+ grant[4] output port pin 0.010000
+===== NET_END grant[4] =====
+===== NET_BEGIN grant[5] =====
+Net grant[5]
+ Pin capacitance: 0.010000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.010000
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _169_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ grant[5] output port pin 0.010000
+===== NET_END grant[5] =====
+===== NET_BEGIN grant[6] =====
+Net grant[6]
+ Pin capacitance: 0.010000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.010000
+ Number of drivers: 1
+ Number of loads: 1
+ Number of pins: 2
+
+Driver pins
+ _181_/Y output (sky130_fd_sc_hd__inv_1)
+
+Load pins
+ grant[6] output port pin 0.010000
+===== NET_END grant[6] =====
+===== NET_BEGIN grant[7] =====
+Net grant[7]
+ Pin capacitance: r 0.017750 f 0.016916
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.017750 f 0.016916
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ _156_/Y output (sky130_fd_sc_hd__o22ai_1)
+
+Load pins
+ _161_/A input (sky130_fd_sc_hd__or2_0) r 0.001615 f 0.001451
+ _162_/B input (sky130_fd_sc_hd__or4_1) r 0.001825 f 0.001630
+ _179_/B input (sky130_fd_sc_hd__or4_1) r 0.001825 f 0.001630
+ _186_/B input (sky130_fd_sc_hd__nor4_1) r 0.002485 f 0.002205
+ grant[7] output port pin 0.010000
+===== NET_END grant[7] =====
+===== NET_BEGIN grant[8] =====
+Net grant[8]
+ Pin capacitance: r 0.011606 f 0.011400
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011606 f 0.011400
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _200_/Y output (sky130_fd_sc_hd__o22ai_1)
+
+Load pins
+ _201_/C input (sky130_fd_sc_hd__or4b_1) r 0.001606 f 0.001400
+ grant[8] output port pin 0.010000
+===== NET_END grant[8] =====
+===== NET_BEGIN grant[9] =====
+Net grant[9]
+ Pin capacitance: r 0.011625 f 0.011415
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011625 f 0.011415
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _158_/Y output (sky130_fd_sc_hd__o22ai_1)
+
+Load pins
+ _162_/C input (sky130_fd_sc_hd__or4_1) r 0.001625 f 0.001415
+ grant[9] output port pin 0.010000
+===== NET_END grant[9] =====
+===== NET_BEGIN grant_valid =====
+Net grant_valid
+ Pin capacitance: r 0.011700 f 0.011572
+ Wire capacitance: 0.000000
+ Total capacitance: r 0.011700 f 0.011572
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ _108_/Y output (sky130_fd_sc_hd__nand2b_1)
+
+Load pins
+ _109_/B input (sky130_fd_sc_hd__and2_0) r 0.001700 f 0.001572
+ grant_valid output port pin 0.010000
+===== NET_END grant_valid =====
+===== NET_BEGIN priority_ptr[0] =====
+Net priority_ptr[0]
+ Pin capacitance: r 0.015953 f 0.014294
+ Wire capacitance: 0.001315
+ Total capacitance: r 0.017268 f 0.015609
+ Number of drivers: 1
+ Number of loads: 7
+ Number of pins: 8
+
+Driver pins
+ _205_/Q output (sky130_fd_sc_hd__dfxtp_1)
+
+Load pins
+ _112_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _116_/A3 input (sky130_fd_sc_hd__a31oi_1) r 0.002433 f 0.002215
+ _119_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _133_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _134_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _141_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _174_/A1 input (sky130_fd_sc_hd__o211a_1) r 0.002472 f 0.002239
+===== NET_END priority_ptr[0] =====
+===== NET_BEGIN priority_ptr[1] =====
+Net priority_ptr[1]
+ Pin capacitance: r 0.027059 f 0.024613
+ Wire capacitance: r 0.001909 f 0.001909
+ Total capacitance: r 0.028968 f 0.026522
+ Number of drivers: 1
+ Number of loads: 12
+ Number of pins: 13
+
+Driver pins
+ _206_/Q output (sky130_fd_sc_hd__dfxtp_1)
+
+Load pins
+ _112_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _114_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _115_/A2 input (sky130_fd_sc_hd__o21ai_0) r 0.001809 f 0.001604
+ _116_/A2 input (sky130_fd_sc_hd__a31oi_1) r 0.002513 f 0.002338
+ _121_/A2 input (sky130_fd_sc_hd__a21oi_1) r 0.002424 f 0.002217
+ _126_/C input (sky130_fd_sc_hd__nor4b_1) r 0.002505 f 0.002186
+ _133_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _134_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _141_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _146_/C input (sky130_fd_sc_hd__nand3_1) r 0.002463 f 0.002247
+ _188_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _204_/A2 input (sky130_fd_sc_hd__o32ai_1) r 0.002548 f 0.002251
+===== NET_END priority_ptr[1] =====
+===== NET_BEGIN priority_ptr[2] =====
+Net priority_ptr[2]
+ Pin capacitance: r 0.022561 f 0.020725
+ Wire capacitance: 0.001672
+ Total capacitance: r 0.024233 f 0.022397
+ Number of drivers: 1
+ Number of loads: 10
+ Number of pins: 11
+
+Driver pins
+ _207_/Q output (sky130_fd_sc_hd__dfxtp_1)
+
+Load pins
+ _110_/B input (sky130_fd_sc_hd__nand2_1) r 0.002428 f 0.002220
+ _114_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _115_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _120_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _121_/A1 input (sky130_fd_sc_hd__a21oi_1) r 0.002426 f 0.002279
+ _126_/B input (sky130_fd_sc_hd__nor4b_1) r 0.002520 f 0.002234
+ _134_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _146_/B input (sky130_fd_sc_hd__nand3_1) r 0.002480 f 0.002311
+ _197_/A1 input (sky130_fd_sc_hd__o21ai_0) r 0.001818 f 0.001677
+ _204_/A1 input (sky130_fd_sc_hd__o32ai_1) r 0.002408 f 0.002220
+===== NET_END priority_ptr[2] =====
+===== NET_BEGIN priority_ptr[3] =====
+Net priority_ptr[3]
+ Pin capacitance: r 0.025728 f 0.023921
+ Wire capacitance: r 0.001909 f 0.001909
+ Total capacitance: r 0.027637 f 0.025830
+ Number of drivers: 1
+ Number of loads: 12
+ Number of pins: 13
+
+Driver pins
+ _208_/Q output (sky130_fd_sc_hd__dfxtp_1)
+
+Load pins
+ _110_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _115_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _116_/A1 input (sky130_fd_sc_hd__a31oi_1) r 0.002364 f 0.002234
+ _118_/A_N input (sky130_fd_sc_hd__nand2b_1) r 0.001445 f 0.001344
+ _119_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _120_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _121_/B1 input (sky130_fd_sc_hd__a21oi_1) r 0.002477 f 0.002169
+ _126_/A input (sky130_fd_sc_hd__nor4b_1) r 0.002499 f 0.002284
+ _135_/A_N input (sky130_fd_sc_hd__nand3b_1) r 0.001427 f 0.001326
+ _141_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _146_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+ _202_/A1 input (sky130_fd_sc_hd__o21a_1) r 0.002467 f 0.002255
+===== NET_END priority_ptr[3] =====
+===== NET_BEGIN req[0] =====
+Net req[0]
+ Pin capacitance: r 0.013673 f 0.012663
+ Wire capacitance: 0.001197
+ Total capacitance: r 0.014870 f 0.013860
+ Number of drivers: 1
+ Number of loads: 6
+ Number of pins: 7
+
+Driver pins
+ req[0] input port
+
+Load pins
+ _094_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _097_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _098_/A input (sky130_fd_sc_hd__nor3_1) r 0.002551 f 0.002331
+ _099_/A input (sky130_fd_sc_hd__or4_1) r 0.001526 f 0.001351
+ _127_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _128_/A1 input (sky130_fd_sc_hd__a31oi_1) r 0.002364 f 0.002234
+===== NET_END req[0] =====
+===== NET_BEGIN req[10] =====
+Net req[10]
+ Pin capacitance: r 0.007211 f 0.006781
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007900 f 0.007470
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ req[10] input port
+
+Load pins
+ _105_/A input (sky130_fd_sc_hd__nor2b_1) r 0.002461 f 0.002273
+ _113_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _176_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+===== NET_END req[10] =====
+===== NET_BEGIN req[11] =====
+Net req[11]
+ Pin capacitance: r 0.009705 f 0.008970
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.010615 f 0.009880
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ req[11] input port
+
+Load pins
+ _096_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _106_/B input (sky130_fd_sc_hd__nor4b_1) r 0.002520 f 0.002234
+ _111_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _154_/A1 input (sky130_fd_sc_hd__a31o_1) r 0.002420 f 0.002268
+===== NET_END req[11] =====
+===== NET_BEGIN req[12] =====
+Net req[12]
+ Pin capacitance: r 0.006481 f 0.006092
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007170 f 0.006781
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ req[12] input port
+
+Load pins
+ _106_/A input (sky130_fd_sc_hd__nor4b_1) r 0.002499 f 0.002284
+ _149_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _192_/A1 input (sky130_fd_sc_hd__a41oi_1) r 0.002287 f 0.002186
+===== NET_END req[12] =====
+===== NET_BEGIN req[13] =====
+Net req[13]
+ Pin capacitance: r 0.007188 f 0.006799
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007877 f 0.007488
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ req[13] input port
+
+Load pins
+ _107_/A input (sky130_fd_sc_hd__nor2b_1) r 0.002461 f 0.002273
+ _148_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _159_/A input (sky130_fd_sc_hd__nand4_1) r 0.002352 f 0.002272
+===== NET_END req[13] =====
+===== NET_BEGIN req[14] =====
+Net req[14]
+ Pin capacitance: r 0.004891 f 0.004664
+ Wire capacitance: 0.000689
+ Total capacitance: r 0.005580 f 0.005353
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ req[14] input port
+
+Load pins
+ _108_/A_N input (sky130_fd_sc_hd__nand2b_1) r 0.001445 f 0.001344
+ _147_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _182_/C1 input (sky130_fd_sc_hd__o311ai_0) r 0.001751 f 0.001698
+===== NET_END req[14] =====
+===== NET_BEGIN req[15] =====
+Net req[15]
+ Pin capacitance: r 0.007009 f 0.006450
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.007919 f 0.007360
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ req[15] input port
+
+Load pins
+ _106_/C input (sky130_fd_sc_hd__nor4b_1) r 0.002505 f 0.002186
+ _152_/A_N input (sky130_fd_sc_hd__and3b_1) r 0.001578 f 0.001485
+ _153_/A_N input (sky130_fd_sc_hd__nand3b_1) r 0.001427 f 0.001326
+ _163_/A input (sky130_fd_sc_hd__and3_1) r 0.001499 f 0.001453
+===== NET_END req[15] =====
+===== NET_BEGIN req[1] =====
+Net req[1]
+ Pin capacitance: r 0.010814 f 0.009734
+ Wire capacitance: 0.001225
+ Total capacitance: r 0.012039 f 0.010959
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ req[1] input port
+
+Load pins
+ _097_/B input (sky130_fd_sc_hd__nor2_1) r 0.002501 f 0.002206
+ _098_/B input (sky130_fd_sc_hd__nor3_1) r 0.002530 f 0.002231
+ _099_/B input (sky130_fd_sc_hd__or4_1) r 0.001825 f 0.001630
+ _126_/D_N input (sky130_fd_sc_hd__nor4b_1) r 0.001517 f 0.001399
+ _170_/A2 input (sky130_fd_sc_hd__a32oi_1) r 0.002441 f 0.002268
+===== NET_END req[1] =====
+===== NET_BEGIN req[2] =====
+Net req[2]
+ Pin capacitance: r 0.010397 f 0.009538
+ Wire capacitance: 0.001225
+ Total capacitance: r 0.011622 f 0.010763
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ req[2] input port
+
+Load pins
+ _098_/C input (sky130_fd_sc_hd__nor3_1) r 0.002495 f 0.002155
+ _099_/C input (sky130_fd_sc_hd__or4_1) r 0.001625 f 0.001415
+ _129_/A input (sky130_fd_sc_hd__and3_1) r 0.001499 f 0.001453
+ _130_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+ _178_/A1 input (sky130_fd_sc_hd__a32o_1) r 0.002428 f 0.002262
+===== NET_END req[2] =====
+===== NET_BEGIN req[3] =====
+Net req[3]
+ Pin capacitance: r 0.008688 f 0.008096
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.009598 f 0.009006
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ req[3] input port
+
+Load pins
+ _099_/D input (sky130_fd_sc_hd__or4_1) r 0.001451 f 0.001267
+ _125_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _165_/A1 input (sky130_fd_sc_hd__a31o_1) r 0.002420 f 0.002268
+ _166_/A1 input (sky130_fd_sc_hd__a311oi_1) r 0.002442 f 0.002307
+===== NET_END req[3] =====
+===== NET_BEGIN req[4] =====
+Net req[4]
+ Pin capacitance: r 0.012246 f 0.011309
+ Wire capacitance: r 0.001225 f 0.001225
+ Total capacitance: r 0.013471 f 0.012534
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ req[4] input port
+
+Load pins
+ _095_/A input (sky130_fd_sc_hd__inv_1) r 0.002390 f 0.002214
+ _100_/A input (sky130_fd_sc_hd__nor2_1) r 0.002467 f 0.002279
+ _101_/A input (sky130_fd_sc_hd__nor3_1) r 0.002551 f 0.002331
+ _102_/A input (sky130_fd_sc_hd__nor4_1) r 0.002431 f 0.002242
+ _135_/B input (sky130_fd_sc_hd__nand3b_1) r 0.002407 f 0.002243
+===== NET_END req[4] =====
+===== NET_BEGIN req[5] =====
+Net req[5]
+ Pin capacitance: r 0.012180 f 0.011203
+ Wire capacitance: r 0.001225 f 0.001225
+ Total capacitance: r 0.013405 f 0.012428
+ Number of drivers: 1
+ Number of loads: 5
+ Number of pins: 6
+
+Driver pins
+ req[5] input port
+
+Load pins
+ _101_/B input (sky130_fd_sc_hd__nor3_1) r 0.002530 f 0.002231
+ _102_/B input (sky130_fd_sc_hd__nor4_1) r 0.002485 f 0.002205
+ _124_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _137_/A1 input (sky130_fd_sc_hd__a21oi_1) r 0.002426 f 0.002279
+ _168_/A1 input (sky130_fd_sc_hd__a31oi_1) r 0.002364 f 0.002234
+===== NET_END req[5] =====
+===== NET_BEGIN req[6] =====
+Net req[6]
+ Pin capacitance: r 0.009097 f 0.008401
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.010007 f 0.009311
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ req[6] input port
+
+Load pins
+ _102_/C input (sky130_fd_sc_hd__nor4_1) r 0.002586 f 0.002239
+ _122_/B1 input (sky130_fd_sc_hd__o21a_1) r 0.002446 f 0.002292
+ _123_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _180_/A1 input (sky130_fd_sc_hd__a32oi_1) r 0.002370 f 0.002248
+===== NET_END req[6] =====
+===== NET_BEGIN req[7] =====
+Net req[7]
+ Pin capacitance: r 0.008807 f 0.008166
+ Wire capacitance: 0.000910
+ Total capacitance: r 0.009717 f 0.009076
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ req[7] input port
+
+Load pins
+ _103_/A input (sky130_fd_sc_hd__nor3b_1) r 0.002498 f 0.002295
+ _118_/B input (sky130_fd_sc_hd__nand2b_1) r 0.002507 f 0.002291
+ _155_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _199_/A_N input (sky130_fd_sc_hd__nand3b_1) r 0.001427 f 0.001326
+===== NET_END req[7] =====
+===== NET_BEGIN req[8] =====
+Net req[8]
+ Pin capacitance: r 0.007273 f 0.006733
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007962 f 0.007422
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ req[8] input port
+
+Load pins
+ _103_/B input (sky130_fd_sc_hd__nor3b_1) r 0.002516 f 0.002237
+ _142_/A input (sky130_fd_sc_hd__nand3_1) r 0.002350 f 0.002253
+ _199_/B input (sky130_fd_sc_hd__nand3b_1) r 0.002407 f 0.002243
+===== NET_END req[8] =====
+===== NET_BEGIN req[9] =====
+Net req[9]
+ Pin capacitance: r 0.007211 f 0.006781
+ Wire capacitance: r 0.000689 f 0.000689
+ Total capacitance: r 0.007900 f 0.007470
+ Number of drivers: 1
+ Number of loads: 3
+ Number of pins: 4
+
+Driver pins
+ req[9] input port
+
+Load pins
+ _104_/A input (sky130_fd_sc_hd__nor2b_1) r 0.002461 f 0.002273
+ _117_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+ _157_/A input (sky130_fd_sc_hd__nand2_1) r 0.002375 f 0.002254
+===== NET_END req[9] =====
+===== NET_BEGIN rst_n =====
+Net rst_n
+ Pin capacitance: r 0.008241 f 0.007824
+ Wire capacitance: r 0.000910 f 0.000910
+ Total capacitance: r 0.009151 f 0.008734
+ Number of drivers: 1
+ Number of loads: 4
+ Number of pins: 5
+
+Driver pins
+ rst_n input port
+
+Load pins
+ _174_/C1 input (sky130_fd_sc_hd__o211a_1) r 0.002405 f 0.002288
+ _188_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _197_/B1 input (sky130_fd_sc_hd__o21ai_0) r 0.001695 f 0.001622
+ _202_/B1 input (sky130_fd_sc_hd__o21a_1) r 0.002446 f 0.002292
+===== NET_END rst_n =====
+NETS_COMPLETED 135
+===== NET INVENTORY COMPLETE =====

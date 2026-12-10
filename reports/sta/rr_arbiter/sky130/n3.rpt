@@ -1,0 +1,110 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+
+=====================================
+RR ARBITER - SKY130 PRE-LAYOUT STA
+=====================================
+Clock: 10 ns, ideal
+Input delay: min=0, max=1 ns
+Output delay: min=0, max=1 ns
+Output load: 0.01 pF
+No extracted interconnect parasitics
+
+===== MAX DELAY / SETUP =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant_valid (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ req[0] (in)
+   0.39    1.39 v _19_/X (sky130_fd_sc_hd__or3b_1)
+   0.13    1.51 ^ _24_/Y (sky130_fd_sc_hd__nand3_1)
+   0.16    1.68 v _27_/Y (sky130_fd_sc_hd__nand4_1)
+   0.00    1.68 v grant_valid (out)
+           1.68   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -1.68   data arrival time
+---------------------------------------------------------
+           7.32   slack (MET)
+
+
+
+===== MIN DELAY / HOLD =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[0] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 v input external delay
+   0.00    0.00 v req[0] (in)
+   0.09    0.09 ^ _36_/Y (sky130_fd_sc_hd__nand3_1)
+   0.09    0.18 v _37_/Y (sky130_fd_sc_hd__nand2_1)
+   0.00    0.18 v grant[0] (out)
+           0.18   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.18   slack (MET)
+
+
+
+===== UNCONSTRAINED PATH CHECK =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant_valid (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ req[0] (in)
+   0.39    1.39 v _19_/X (sky130_fd_sc_hd__or3b_1)
+   0.13    1.51 ^ _24_/Y (sky130_fd_sc_hd__nand3_1)
+   0.16    1.68 v _27_/Y (sky130_fd_sc_hd__nand4_1)
+   0.00    1.68 v grant_valid (out)
+           1.68   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -1.68   data arrival time
+---------------------------------------------------------
+           7.32   slack (MET)
+
+
+
+===== STA COMPLETE =====

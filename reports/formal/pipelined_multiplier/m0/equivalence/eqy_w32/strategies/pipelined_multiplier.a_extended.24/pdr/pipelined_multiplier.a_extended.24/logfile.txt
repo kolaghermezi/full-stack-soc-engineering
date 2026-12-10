@@ -1,0 +1,40 @@
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/strategies/pipelined_multiplier.a_extended.24/pdr/pipelined_multiplier.a_extended.24'.
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: abc pdr
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] base: starting process "cd pipelined_multiplier.a_extended.24/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] base: Warning: Unhandled cell __po_a_extended[24]__assert ($scopeinfo) during maybe-x marking
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] base: Warning: Unhandled cell gate ($scopeinfo) during maybe-x marking
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] base: Warning: Unhandled cell gold ($scopeinfo) during maybe-x marking
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] base: finished (returncode=0)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] prep: starting process "cd pipelined_multiplier.a_extended.24/model; yosys -ql design_prep.log design_prep.ys"
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] prep: finished (returncode=0)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] aig: starting process "cd pipelined_multiplier.a_extended.24/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] aig: finished (returncode=0)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: starting process "cd pipelined_multiplier.a_extended.24; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Warning: The last output is interpreted as a constraint.
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Warning: The network is combinational.
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 119. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Proved output 0 in frame 0 (trivial).
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: 1 : 0 0                                                                 0     0      0.00 sec  T/O =  0  PRV =  1
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: All outputs solved or timed out in frame 1.
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Block =    0  Oblig =     0  Clause =     0  Call =     0 (sat=-nan%)  Cex =   0  Start =   0
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: SAT solving =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: unsat     =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: sat       =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Generalize  =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Push clause =     0.00 sec (  0.01 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Ternary sim =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: CNF compute =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: TOTAL       =     0.01 sec (100.00 %)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Property proved.  Time =     0.01 sec
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Counter-example is not available.
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: finished (returncode=0)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] engine_0: Status returned by engine: PASS
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] summary: engine_0 (abc pdr) returned PASS
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] summary: engine_0 did not produce any traces
+SBY 14:00:07 [pipelined_multiplier.a_extended.24] DONE (PASS, rc=0)

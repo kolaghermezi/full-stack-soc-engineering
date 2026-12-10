@@ -1,0 +1,19 @@
+read_liberty -lib "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib"
+read_liberty -lib "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_sram_macros/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib"
+read_verilog -sv -DSYNTHESIS "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/src/fifo_async_sram.sv" "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/src/fifo_sram_read_ctrl.sv" "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/src/fifo_sram_storage.sv"
+chparam -set DEPTH 16 fifo_async_sram
+hierarchy -check -top fifo_async_sram
+synth -top fifo_async_sram -flatten
+delete t:$scopeinfo
+check -assert
+write_json "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth16/gold_generic.json"
+dfflibmap -liberty "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib"
+abc -liberty "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib"
+clean
+check -assert
+select -assert-count 1 t:sky130_sram_1kbyte_1rw1r_32x256_8
+select -assert-none t:$*
+select -clear
+stat -liberty "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib"
+write_json "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth16/mapped.json"
+write_verilog -noattr "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth16/fifo_async_sram_mapped.v"

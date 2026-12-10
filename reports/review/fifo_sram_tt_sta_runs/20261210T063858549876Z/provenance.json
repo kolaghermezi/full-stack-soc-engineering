@@ -1,0 +1,39 @@
+{
+  "mapping_source": "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z",
+  "expected": {
+    "mapping_run": "20261210T060653473970Z",
+    "files": {
+      "depth4/mapped.json": "27427b37c2d4a575edce74a133254c5a94a4de98d8da5ac230dc36abfd5e46f4",
+      "depth4/fifo_async_sram_mapped.v": "053af46f1ab0a30fb559d69d40b48188ac0eb24b8e684f054e20b8491b201df2",
+      "depth4/equivalence.log": "1ffc00838df4824088c25fad4d3a6c8be76203a0373b6794318cd24288b3846d",
+      "depth16/mapped.json": "86c96f7d522a973c211a1b06efe028f7d93644e619ef651dfd3f576dbf43c971",
+      "depth16/fifo_async_sram_mapped.v": "902a29bb098ed5d27c89f38107896467917ff1e5527fbe9894294a9f4092d65e",
+      "depth16/equivalence.log": "88dfc18d4df31f7aa62f141c9133a634319c57aaf1942a32b9cd6f15caaf8489",
+      "depth256/mapped.json": "6eb3f85856090cc170e38d29cf5256ba7225f73e2130b7968baeab5b91e04fa6",
+      "depth256/fifo_async_sram_mapped.v": "a9ac7d119b0bb3bfd72c460fb3818e0ca73346d671d003fafc4a97041a529639",
+      "depth256/equivalence.log": "4633359f139999bd7548c796df0686e3feb5bb1c61e6e2533c9352cc01d7cd73",
+      "lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib": "f36f91f35700d936c1c82aeaffed0084b938aceed60551588ae9a02cbd706f56",
+      "lib/sky130_hd_tt_filtered.lib": "563f5ee84b75f3d5cb6d8a90e552d86e9e0094bcb3b6c27c4d6c8aa0c2c46f07",
+      "lib/excluded.cells": "3a8065f4880f8aff2653caec7cae4f95532c3da9ca9d6074aa266da745fb7151"
+    },
+    "production": {
+      "fifo_async_sram.sv": "7f89ac04fe07085c3913ea8a5ca1e953415ef78b5d4e44ee47c1fae3851d365d",
+      "fifo_sram_read_ctrl.sv": "5466c4b05e77039b2d95cb0b12ab6bb9f6cbd09571b446d4204b7f66745892d1",
+      "fifo_sram_storage.sv": "713d080e55ce65aa732637be07ded3d64b87be307860dc7a4d7239cffddafaf3"
+    },
+    "clock_source": "constraints/fifo_async/fifo_async_pre_sta.sdc",
+    "clock_source_sha256": "7296fa944ec5e0ea78864833a86c20aa12d19fef834b1b7da93dd0e8a002d1a1"
+  },
+  "clock_reference_periods_ns": {
+    "wr_clk": 10.0,
+    "rd_clk": 14.0
+  },
+  "clock_duty_cycle": 0.5,
+  "wire_parasitics": "explicit library wire-load estimate Small; no extraction",
+  "clock_network": "ideal",
+  "external_io_delays": "unassigned",
+  "external_output_load": "unassigned",
+  "clock_uncertainty": "unassigned; tool default zero used only diagnostically",
+  "clock_root_slew": "tool-default ideal; not qualified",
+  "timing_signoff": false
+}

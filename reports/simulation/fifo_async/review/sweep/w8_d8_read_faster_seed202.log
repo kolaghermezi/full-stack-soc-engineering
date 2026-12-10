@@ -1,0 +1,79 @@
+-Info: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/simulation/fifo_async/review/sweep/w8_d8_read_faster.sv:953: $dumpvar ignored, as Verilated without --trace
+
+============================================================
+ASYNC FIFO RANDOMIZED REGRESSION
+============================================================
+DATA_WIDTH              : 8
+DEPTH                   : 8
+Random write cycles     : 10000
+Write probability       : 90%
+Read-ready probability  : 30%
+Write seed              : 0x1a2b3c4d
+Read seed               : 0xc001d00d
+============================================================
+PASS: reference model drains to zero outstanding entries
+
+============================================================
+FINAL RANDOMIZED CHECKS
+============================================================
+PASS: reference-model scoreboard reports zero data mismatches
+PASS: accepted write count equals accepted read count after drain
+PASS: testbench and reference model agree on accepted writes
+PASS: testbench and reference model agree on accepted reads
+PASS: reference model is logically empty at end of regression
+PASS: DUT reports empty after randomized traffic is drained
+PASS: DUT is not full after randomized traffic is drained
+PASS: randomized run accepted substantially more than one FIFO depth of data
+PASS: randomized run reached the FIFO full boundary
+PASS: randomized run exercised FIFO empty behavior
+Write assertion checks    : 80153
+Write assertion failures  : 0
+Read assertion checks     : 121940
+Read assertion failures   : 0
+Environment checks        : 10466
+Environment failures      : 0
+
+============================================================
+RANDOMIZED REGRESSION STATISTICS
+============================================================
+Write-domain cycles       : 10017
+Read-domain cycles        : 14023
+Producer-valid cycles     : 9511
+Consumer-ready cycles     : 4294
+Accepted writes (model)   : 4278
+Accepted reads (model)    : 4278
+Accepted writes (TB)      : 4278
+Accepted reads (TB)       : 4278
+Blocked writes            : 5233
+Blocked reads             : 16
+Full-state cycles         : 5479
+Empty-state cycles        : 22
+Transitions into FULL     : 2216
+Transitions into EMPTY    : 5
+Simultaneous transfers    : 252
+Data mismatches           : 0
+Final model_count         : 0
+Final DUT full            : 0
+Final DUT empty           : 1
+Last expected read        : 0x94
+Last actual read          : 0x94
+Last read matched         : 1
+============================================================
+PASS: all write-domain assertions pass
+PASS: all read-domain assertions pass
+PASS: all environment ready/valid assertions pass
+
+============================================================
+ASYNC FIFO RANDOMIZED TEST SUMMARY
+============================================================
+Checks executed : 14
+Errors detected : 0
+============================================================
+
+============================================================
+ALL RANDOMIZED ASYNC FIFO CHECKS PASSED
+============================================================
+- /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/simulation/fifo_async/review/sweep/w8_d8_read_faster.sv:2461: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 140us; walltime 0.028 s; speed 4.783 ms/s
+- Verilator: cpu 0.029 s on 1 threads; alloced 121 MB

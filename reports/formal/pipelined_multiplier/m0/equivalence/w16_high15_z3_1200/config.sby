@@ -1,0 +1,26 @@
+[options]
+mode prove
+depth 5
+expect pass
+
+timeout 1200
+
+[engines]
+smtbmc z3
+
+[script]
+verilog_defaults -add -D CHECK_OUTPUTS
+read_verilog -sv partition.sv
+read_rtlil partition.il
+hierarchy -top miter; proc
+
+async2sync
+formalff -clk2ff -ff2anyinit gate.pipelined_multiplier.partial_high_q.15
+setundef -anyseq gate.pipelined_multiplier.partial_high_q.15
+flatten -wb; dffunmap; opt_expr -keepdc -undriven; opt_clean
+xprop -formal -split-ports -assume-def-inputs miter
+
+
+[files]
+partition.sv /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w16_mixed/partitions/pipelined_multiplier.partial_high_q.15.sv
+partition.il /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w16_mixed/partitions/pipelined_multiplier.partial_high_q.15.il

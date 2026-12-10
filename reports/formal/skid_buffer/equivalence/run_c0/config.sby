@@ -1,0 +1,27 @@
+[options]
+mode prove
+depth 40
+
+[engines]
+abc pdr
+
+[script]
+read_verilog -formal -sv skid_buffer.sv
+chparam -set DATA_WIDTH 128 -set CLEAR_DATA_ON_RESET 0 skid_buffer
+rename skid_buffer skid_buffer_gold
+
+read_verilog skid_w128_c0.v
+rename skid_buffer skid_buffer_gate
+
+read_liberty -ignore_miss_func /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+
+read_verilog -formal -sv skid_buffer_equiv.sv
+chparam -set CLEAR 0 skid_buffer_equiv
+
+hierarchy -check -top skid_buffer_equiv
+prep -top skid_buffer_equiv -flatten
+
+[files]
+rtl/common/skid_buffer.sv
+build/skid_buffer/sky130_fanout_repair_v2/skid_w128_c0.v
+formal/skid_buffer/skid_buffer_equiv.sv

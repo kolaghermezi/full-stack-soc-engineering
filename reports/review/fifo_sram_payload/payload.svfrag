@@ -1,0 +1,60 @@
+ // Symbolic address and bit are constant, but otherwise unrestricted within
+ // the logical FIFO storage. The watched write can be selected at any time.
+ (* anyconst *) reg [AW-1:0] f_slot_local;
+ (* anyconst *) reg [4:0] f_bit;
+ (* anyseq *) reg f_choose_write;
+ wire [7:0] f_slot={{(8-AW){1'b0}},f_slot_local};
+ wire f_mem_bit, f_wen_q, f_wbit_q, f_ren_q, f_return_bit;
+ wire [7:0] f_waddr_q, f_raddr_q;
+ reg f_watch_started=0;
+ reg f_watch_done=0;
+ reg [PW-1:0] f_watch_tag;
+ reg f_expected_bit;
+ wire f_watch_pending=f_watch_started && !f_watch_done;
+ wire [PW-1:0] f_watch_write_age=wr_reserve_bin-f_watch_tag;
+ wire [PW-1:0] f_watch_read_rank=f_watch_tag-rd_consume_bin;
+ always @(posedge wr_clk) begin
+  if(!wr_rst_n) begin
+   f_watch_started<=0; f_watch_tag<=0; f_expected_bit<=0;
+  end else if(write_fire && wr_addr==f_slot &&
+              !f_watch_started && f_choose_write) begin
+   f_watch_started<=1;
+   f_watch_tag<=wr_reserve_bin;
+   f_expected_bit<=in_data[f_bit];
+  end
+ end
+ always @(posedge rd_clk) begin
+  if(!rd_rst_n) f_watch_done<=0;
+  else if(consume && f_watch_pending && rd_consume_bin==f_watch_tag) begin
+   assert(out_data[f_bit]==f_expected_bit);
+   f_watch_done<=1;
+  end
+ end
+ always @* begin
+  assert(!f_watch_started || (wr_rst_n && rd_rst_n));
+  assert(!f_watch_done || f_watch_started);
+  if(!wr_rst_n && f_wr_reset_seen) assert(!f_watch_started);
+  if(!rd_rst_n && f_rd_reset_seen) assert(!f_watch_done);
+  if(f_watch_pending) begin
+   assert(f_watch_tag[AW-1:0]==f_slot_local);
+   assert(f_watch_write_age>0 && f_watch_write_age<=DEPTH);
+   assert(f_watch_read_rank<f_occupancy);
+   assert(!write_fire || wr_addr!=f_slot);
+   if(f_wen_q && f_waddr_q==f_slot)
+    assert(f_wbit_q==f_expected_bit);
+   if(f_committed==f_watch_tag) begin
+    assert(f_wen_q);
+    assert(f_waddr_q==f_slot);
+    assert(f_wbit_q==f_expected_bit);
+   end else begin
+    assert(f_mem_bit==f_expected_bit);
+   end
+   if(f_read_state==1 && rd_consume_bin==f_watch_tag) begin
+    assert(f_ren_q && f_raddr_q==f_slot);
+    if(!rd_clk) assert(f_return_bit==f_expected_bit);
+   end
+   if(out_valid && rd_consume_bin==f_watch_tag)
+    assert(out_data[f_bit]==f_expected_bit);
+  end
+ end
+ always @($global_clock) cover(f_watch_started && f_watch_done);

@@ -1,0 +1,30 @@
+[options]
+mode prove
+depth 5
+expect pass
+
+timeout 300
+
+[engines]
+smtbmc z3
+
+[script]
+verilog_defaults -add -D CHECK_OUTPUTS
+read_verilog -sv partition.sv
+read_rtlil partition.il
+hierarchy -top miter; proc
+
+async2sync
+formalff -clk2ff -ff2anyinit gate.pipelined_multiplier.partial_high_q.11
+setundef -anyseq gate.pipelined_multiplier.partial_high_q.11
+flatten -wb; dffunmap; opt_expr -keepdc -undriven; opt_clean
+xprop -formal -split-ports -assume-def-inputs miter
+# Lower logic after explicit X-state handling.
+techmap
+opt_clean
+
+
+
+[files]
+partition.sv /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/partitions/pipelined_multiplier.partial_high_q.11.sv
+partition.il /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/partitions/pipelined_multiplier.partial_high_q.11.il

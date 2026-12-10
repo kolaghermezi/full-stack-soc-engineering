@@ -1,0 +1,21 @@
+[options]
+mode prove
+multiclock on
+timeout 180
+
+[engines]
+abc pdr
+
+[script]
+read -formal -D FORMAL -D FIFO_ORDERING_MONITOR fifo_async.sv
+read -formal wrapper.sv
+chparam -set DATA_WIDTH 32 -set DEPTH 16 fifo_async_order_v2
+prep -top fifo_async_order_v2 -flatten
+opt_clean -purge
+select -assert-count 6 t:$assert
+select -assert-none t:$mem*
+select -clear
+
+[files]
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/ordering_control_32x16_irax1h1t/fifo_async.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/ordering_control_32x16_irax1h1t/wrapper.sv

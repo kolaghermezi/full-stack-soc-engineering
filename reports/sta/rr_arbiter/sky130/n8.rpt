@@ -1,0 +1,121 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+
+=====================================
+RR ARBITER - SKY130 PRE-LAYOUT STA
+=====================================
+Clock: 10 ns, ideal
+Input delay: min=0, max=1 ns
+Output delay: min=0, max=1 ns
+Output load: 0.01 pF
+No extracted interconnect parasitics
+
+===== MAX DELAY / SETUP =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[3] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[0] (in)
+   0.19    1.19 v _061_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.71    1.91 ^ _066_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.22    2.13 v _076_/Y (sky130_fd_sc_hd__nor4_1)
+   0.57    2.70 ^ _081_/Y (sky130_fd_sc_hd__nor4_1)
+   0.26    2.96 v _084_/Y (sky130_fd_sc_hd__nand4b_1)
+   0.66    3.62 ^ _090_/Y (sky130_fd_sc_hd__nor4_1)
+   0.24    3.86 v _105_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.31    4.17 v _108_/X (sky130_fd_sc_hd__a41o_1)
+   0.20    4.37 ^ _114_/Y (sky130_fd_sc_hd__nor2_1)
+   0.00    4.37 ^ grant[3] (out)
+           4.37   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -4.37   data arrival time
+---------------------------------------------------------
+           4.63   slack (MET)
+
+
+
+===== MIN DELAY / HOLD =====
+Startpoint: req[5] (input port clocked by clk)
+Endpoint: grant[5] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ req[5] (in)
+   0.18    0.18 ^ _122_/X (sky130_fd_sc_hd__a22o_1)
+   0.00    0.18 ^ grant[5] (out)
+           0.18   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.18   data arrival time
+---------------------------------------------------------
+           0.18   slack (MET)
+
+
+
+===== UNCONSTRAINED PATH CHECK =====
+Startpoint: req[0] (input port clocked by clk)
+Endpoint: grant[3] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[0] (in)
+   0.19    1.19 v _061_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.71    1.91 ^ _066_/Y (sky130_fd_sc_hd__nor4b_1)
+   0.22    2.13 v _076_/Y (sky130_fd_sc_hd__nor4_1)
+   0.57    2.70 ^ _081_/Y (sky130_fd_sc_hd__nor4_1)
+   0.26    2.96 v _084_/Y (sky130_fd_sc_hd__nand4b_1)
+   0.66    3.62 ^ _090_/Y (sky130_fd_sc_hd__nor4_1)
+   0.24    3.86 v _105_/Y (sky130_fd_sc_hd__a31oi_1)
+   0.31    4.17 v _108_/X (sky130_fd_sc_hd__a41o_1)
+   0.20    4.37 ^ _114_/Y (sky130_fd_sc_hd__nor2_1)
+   0.00    4.37 ^ grant[3] (out)
+           4.37   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -4.37   data arrival time
+---------------------------------------------------------
+           4.63   slack (MET)
+
+
+
+===== STA COMPLETE =====

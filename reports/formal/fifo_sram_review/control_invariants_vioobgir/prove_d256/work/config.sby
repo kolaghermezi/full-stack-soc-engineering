@@ -1,0 +1,23 @@
+[options]
+mode prove
+depth 12
+multiclock on
+timeout 180
+
+[engines]
+smtbmc --unroll z3
+
+[script]
+read -formal -sv fifo_async_sram.sv fifo_sram_read_ctrl.sv storage_formal.sv wrapper.sv
+chparam -set DEPTH 256 fifo_sram_control_formal
+prep -top fifo_sram_control_formal -flatten
+opt_clean -purge
+select -assert-none t:$mem*
+select -clear
+write_json elaborated.json
+
+[files]
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_sram_review/control_invariants_vioobgir/src/fifo_async_sram.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_sram_review/control_invariants_vioobgir/src/fifo_sram_read_ctrl.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_sram_review/control_invariants_vioobgir/src/storage_formal.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_sram_review/control_invariants_vioobgir/src/wrapper.sv

@@ -1,0 +1,65 @@
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/register_slice/register_slice_cover_w1'.
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/register_slice.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/register_slice/register_slice_cover_w1/src/register_slice.sv'.
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/register_slice/register_slice_cover.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/register_slice/register_slice_cover_w1/src/register_slice_cover.sv'.
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: smtbmc z3
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] base: starting process "cd formal/register_slice/register_slice_cover_w1/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] base: finished (returncode=0)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] prep: starting process "cd formal/register_slice/register_slice_cover_w1/model; yosys -ql design_prep.log design_prep.ys"
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] prep: finished (returncode=0)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] smt2: starting process "cd formal/register_slice/register_slice_cover_w1/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] smt2: finished (returncode=0)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: starting process "cd formal/register_slice/register_slice_cover_w1; yosys-smtbmc -s z3 --presat -c --noprogress -t 30  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Solver: z3
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Reached cover statement in step 2 at register_slice_cover: register_slice_cover.sv:65.13-70.14 (_witness_.check_cover_register_slice_cover_sv_65_53)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Reached cover statement in step 3 at register_slice_cover: register_slice_cover.sv:98.13-101.14 (_witness_.check_cover_register_slice_cover_sv_98_74)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Reached cover statement in step 3 at register_slice_cover: register_slice_cover.sv:81.13-87.14 (_witness_.check_cover_register_slice_cover_sv_81_64)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace2.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace2_tb.v
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace2.smtc
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace2.yw
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Reached cover statement in step 4 at register_slice_cover: register_slice_cover.sv:90.13-95.14 (_witness_.check_cover_register_slice_cover_sv_90_69)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace3.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace3_tb.v
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace3.smtc
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace3.yw
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Reached cover statement in step 6 at register_slice_cover: register_slice_cover.sv:73.13-78.14 (_witness_.check_cover_register_slice_cover_sv_73_58)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace4.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace4_tb.v
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace4.smtc
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace4.yw
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: ##   0:00:00  Status: passed
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: finished (returncode=0)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] engine_0: Status returned by engine: pass
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: engine_0 (smtbmc z3) returned pass
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: cover trace: formal/register_slice/register_slice_cover_w1/engine_0/trace0.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary:   reached cover statement register_slice_cover._witness_.check_cover_register_slice_cover_sv_65_53 at register_slice_cover.sv:65.13-70.14 step 2
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: cover trace: formal/register_slice/register_slice_cover_w1/engine_0/trace1.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary:   reached cover statement register_slice_cover._witness_.check_cover_register_slice_cover_sv_98_74 at register_slice_cover.sv:98.13-101.14 step 3
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: cover trace: formal/register_slice/register_slice_cover_w1/engine_0/trace2.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary:   reached cover statement register_slice_cover._witness_.check_cover_register_slice_cover_sv_81_64 at register_slice_cover.sv:81.13-87.14 step 3
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: cover trace: formal/register_slice/register_slice_cover_w1/engine_0/trace3.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary:   reached cover statement register_slice_cover._witness_.check_cover_register_slice_cover_sv_90_69 at register_slice_cover.sv:90.13-95.14 step 4
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary: cover trace: formal/register_slice/register_slice_cover_w1/engine_0/trace4.vcd
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] summary:   reached cover statement register_slice_cover._witness_.check_cover_register_slice_cover_sv_73_58 at register_slice_cover.sv:73.13-78.14 step 6
+SBY 18:53:29 [formal/register_slice/register_slice_cover_w1] DONE (PASS, rc=0)

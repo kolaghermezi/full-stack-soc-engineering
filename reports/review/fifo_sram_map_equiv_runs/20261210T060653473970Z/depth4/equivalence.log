@@ -1,0 +1,1836 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/equiv.ys' --
+
+1. Executing Liberty frontend: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib
+Imported 192 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v
+Parsing Verilog input from `/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v' to AST representation.
+Generating RTLIL representation for module `\fifo_async_sram'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \fifo_async_sram
+
+3.2. Analyzing design hierarchy..
+Top module:  \fifo_async_sram
+Removing unused module `\sky130_fd_sc_hd__xor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xor2_2'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_2'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__or4b_4'.
+Removing unused module `\sky130_fd_sc_hd__or4b_2'.
+Removing unused module `\sky130_fd_sc_hd__or4_4'.
+Removing unused module `\sky130_fd_sc_hd__or4_2'.
+Removing unused module `\sky130_fd_sc_hd__or3b_4'.
+Removing unused module `\sky130_fd_sc_hd__or3b_2'.
+Removing unused module `\sky130_fd_sc_hd__or3_4'.
+Removing unused module `\sky130_fd_sc_hd__or3_2'.
+Removing unused module `\sky130_fd_sc_hd__or2b_4'.
+Removing unused module `\sky130_fd_sc_hd__or2b_2'.
+Removing unused module `\sky130_fd_sc_hd__or2_4'.
+Removing unused module `\sky130_fd_sc_hd__or2_2'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o41a_4'.
+Removing unused module `\sky130_fd_sc_hd__o41a_2'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o32a_4'.
+Removing unused module `\sky130_fd_sc_hd__o32a_2'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o31a_4'.
+Removing unused module `\sky130_fd_sc_hd__o31a_2'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o311a_4'.
+Removing unused module `\sky130_fd_sc_hd__o311a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_2'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o22a_4'.
+Removing unused module `\sky130_fd_sc_hd__o22a_2'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o221a_4'.
+Removing unused module `\sky130_fd_sc_hd__o221a_2'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21a_4'.
+Removing unused module `\sky130_fd_sc_hd__o21a_2'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o211a_4'.
+Removing unused module `\sky130_fd_sc_hd__o211a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2_8'.
+Removing unused module `\sky130_fd_sc_hd__nor2_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2_8'.
+Removing unused module `\sky130_fd_sc_hd__nand2_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2_2'.
+Removing unused module `\sky130_fd_sc_hd__mux4_2'.
+Removing unused module `\sky130_fd_sc_hd__mux4_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2_8'.
+Removing unused module `\sky130_fd_sc_hd__mux2_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2_1'.
+Removing unused module `\sky130_fd_sc_hd__inv_8'.
+Removing unused module `\sky130_fd_sc_hd__inv_6'.
+Removing unused module `\sky130_fd_sc_hd__inv_4'.
+Removing unused module `\sky130_fd_sc_hd__inv_2'.
+Removing unused module `\sky130_fd_sc_hd__inv_16'.
+Removing unused module `\sky130_fd_sc_hd__inv_12'.
+Removing unused module `\sky130_fd_sc_hd__fa_2'.
+Removing unused module `\sky130_fd_sc_hd__fa_1'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_8'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_4'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__conb_1'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_8'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_16'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__buf_8'.
+Removing unused module `\sky130_fd_sc_hd__buf_6'.
+Removing unused module `\sky130_fd_sc_hd__buf_4'.
+Removing unused module `\sky130_fd_sc_hd__buf_2'.
+Removing unused module `\sky130_fd_sc_hd__buf_12'.
+Removing unused module `\sky130_fd_sc_hd__buf_1'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__and4b_4'.
+Removing unused module `\sky130_fd_sc_hd__and4b_2'.
+Removing unused module `\sky130_fd_sc_hd__and4_4'.
+Removing unused module `\sky130_fd_sc_hd__and4_2'.
+Removing unused module `\sky130_fd_sc_hd__and3b_4'.
+Removing unused module `\sky130_fd_sc_hd__and3b_2'.
+Removing unused module `\sky130_fd_sc_hd__and3_4'.
+Removing unused module `\sky130_fd_sc_hd__and3_2'.
+Removing unused module `\sky130_fd_sc_hd__and2b_4'.
+Removing unused module `\sky130_fd_sc_hd__and2b_2'.
+Removing unused module `\sky130_fd_sc_hd__and2_4'.
+Removing unused module `\sky130_fd_sc_hd__and2_2'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a41o_4'.
+Removing unused module `\sky130_fd_sc_hd__a41o_2'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a32o_4'.
+Removing unused module `\sky130_fd_sc_hd__a32o_2'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a31o_4'.
+Removing unused module `\sky130_fd_sc_hd__a31o_2'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a311o_4'.
+Removing unused module `\sky130_fd_sc_hd__a311o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_2'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a22o_4'.
+Removing unused module `\sky130_fd_sc_hd__a22o_2'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a221o_4'.
+Removing unused module `\sky130_fd_sc_hd__a221o_2'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a21o_4'.
+Removing unused module `\sky130_fd_sc_hd__a21o_2'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_2'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_4'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_2'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a211o_4'.
+Removing unused module `\sky130_fd_sc_hd__a211o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_2'.
+Removed 192 unused modules.
+
+4. Executing PROC pass (convert processes to netlists).
+
+4.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:428$2389 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:425$2386 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:422$2383 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:419$2380 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:416$2377 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:413$2374 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:410$2371 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:407$2368 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:404$2365 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:401$2362 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:398$2359 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:395$2356 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:392$2353 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:389$2350 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:386$2347 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:383$2344 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:380$2341 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:377$2338 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:374$2335 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:371$2332 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:368$2329 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:365$2326 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:362$2323 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:359$2320 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:356$2317 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:353$2314 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:350$2311 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:347$2308 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:344$2305 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:341$2302 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:338$2299 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:335$2296 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:332$2294 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:329$2292 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:326$2290 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:323$2288 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:320$2286 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:317$2284 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:314$2282 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:311$2280 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:308$2278 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:305$2276 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:301$2274 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:296$2272 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:291$2270 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:287$2268 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:284$2266 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:281$2264 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:278$2262 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:275$2260 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:272$2258 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:269$2256 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:266$2254 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:263$2252 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:259$2250 in module fifo_async_sram.
+Marked 1 switch rules as full_case in process $proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:254$2248 in module fifo_async_sram.
+Removed a total of 0 dead cases.
+
+4.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 24 redundant assignments.
+Promoted 3 assignments to connections.
+
+4.4. Executing PROC_INIT pass (extract init attributes).
+
+4.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~88 debug messages>
+
+4.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:428$2389'.
+     1/1: $0\out_data[31:31]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:425$2386'.
+     1/1: $0\out_data[30:30]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:422$2383'.
+     1/1: $0\out_data[29:29]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:419$2380'.
+     1/1: $0\out_data[28:28]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:416$2377'.
+     1/1: $0\out_data[27:27]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:413$2374'.
+     1/1: $0\out_data[26:26]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:410$2371'.
+     1/1: $0\out_data[25:25]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:407$2368'.
+     1/1: $0\out_data[24:24]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:404$2365'.
+     1/1: $0\out_data[23:23]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:401$2362'.
+     1/1: $0\out_data[22:22]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:398$2359'.
+     1/1: $0\out_data[21:21]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:395$2356'.
+     1/1: $0\out_data[20:20]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:392$2353'.
+     1/1: $0\out_data[19:19]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:389$2350'.
+     1/1: $0\out_data[18:18]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:386$2347'.
+     1/1: $0\out_data[17:17]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:383$2344'.
+     1/1: $0\out_data[16:16]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:380$2341'.
+     1/1: $0\out_data[15:15]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:377$2338'.
+     1/1: $0\out_data[14:14]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:374$2335'.
+     1/1: $0\out_data[13:13]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:371$2332'.
+     1/1: $0\out_data[12:12]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:368$2329'.
+     1/1: $0\out_data[11:11]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:365$2326'.
+     1/1: $0\out_data[10:10]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:362$2323'.
+     1/1: $0\out_data[9:9]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:359$2320'.
+     1/1: $0\out_data[8:8]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:356$2317'.
+     1/1: $0\out_data[7:7]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:353$2314'.
+     1/1: $0\out_data[6:6]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:350$2311'.
+     1/1: $0\out_data[5:5]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:347$2308'.
+     1/1: $0\out_data[4:4]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:344$2305'.
+     1/1: $0\out_data[3:3]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:341$2302'.
+     1/1: $0\out_data[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:338$2299'.
+     1/1: $0\out_data[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:335$2296'.
+     1/1: $0\out_data[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:332$2294'.
+     1/1: $0\full[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:329$2292'.
+     1/1: $0\rd_gray_sync2[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:326$2290'.
+     1/1: $0\rd_gray_sync2[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:323$2288'.
+     1/1: $0\rd_gray_sync2[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:320$2286'.
+     1/1: $0\rd_gray_sync1[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:317$2284'.
+     1/1: $0\rd_gray_sync1[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:314$2282'.
+     1/1: $0\rd_gray_sync1[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:311$2280'.
+     1/1: $0\wr_publish_gray[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:308$2278'.
+     1/1: $0\wr_publish_gray[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:305$2276'.
+     1/1: $0\wr_publish_gray[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:301$2274'.
+     1/1: $0\wr_reserve_bin_reg[2][0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:296$2272'.
+     1/1: $0\equiv_macro_addr0_reg[1][0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:291$2270'.
+     1/1: $0\equiv_macro_addr0_reg[0][0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:287$2268'.
+     1/1: $0\wr_gray_sync2[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:284$2266'.
+     1/1: $0\wr_gray_sync2[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:281$2264'.
+     1/1: $0\wr_gray_sync2[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:278$2262'.
+     1/1: $0\wr_gray_sync1[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:275$2260'.
+     1/1: $0\wr_gray_sync1[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:272$2258'.
+     1/1: $0\wr_gray_sync1[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:269$2256'.
+     1/1: $0\rd_consume_gray[2:2]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:266$2254'.
+     1/1: $0\rd_consume_gray[1:1]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:263$2252'.
+     1/1: $0\rd_consume_gray[0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:259$2250'.
+     1/1: $0\equiv_macro_addr1_reg[1][0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:254$2248'.
+     1/1: $0\equiv_macro_addr1_reg[0][0:0]
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:251$2247'.
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:249$2246'.
+Creating decoders for process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:247$2245'.
+
+4.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\fifo_async_sram.\out_data [31]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:428$2389'.
+  created $dff cell `$procdff$2624' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [30]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:425$2386'.
+  created $dff cell `$procdff$2625' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [29]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:422$2383'.
+  created $dff cell `$procdff$2626' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [28]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:419$2380'.
+  created $dff cell `$procdff$2627' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [27]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:416$2377'.
+  created $dff cell `$procdff$2628' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [26]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:413$2374'.
+  created $dff cell `$procdff$2629' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [25]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:410$2371'.
+  created $dff cell `$procdff$2630' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [24]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:407$2368'.
+  created $dff cell `$procdff$2631' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [23]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:404$2365'.
+  created $dff cell `$procdff$2632' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [22]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:401$2362'.
+  created $dff cell `$procdff$2633' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [21]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:398$2359'.
+  created $dff cell `$procdff$2634' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [20]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:395$2356'.
+  created $dff cell `$procdff$2635' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [19]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:392$2353'.
+  created $dff cell `$procdff$2636' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [18]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:389$2350'.
+  created $dff cell `$procdff$2637' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [17]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:386$2347'.
+  created $dff cell `$procdff$2638' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [16]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:383$2344'.
+  created $dff cell `$procdff$2639' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [15]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:380$2341'.
+  created $dff cell `$procdff$2640' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [14]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:377$2338'.
+  created $dff cell `$procdff$2641' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [13]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:374$2335'.
+  created $dff cell `$procdff$2642' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [12]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:371$2332'.
+  created $dff cell `$procdff$2643' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [11]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:368$2329'.
+  created $dff cell `$procdff$2644' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [10]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:365$2326'.
+  created $dff cell `$procdff$2645' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [9]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:362$2323'.
+  created $dff cell `$procdff$2646' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [8]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:359$2320'.
+  created $dff cell `$procdff$2647' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [7]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:356$2317'.
+  created $dff cell `$procdff$2648' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [6]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:353$2314'.
+  created $dff cell `$procdff$2649' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [5]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:350$2311'.
+  created $dff cell `$procdff$2650' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [4]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:347$2308'.
+  created $dff cell `$procdff$2651' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [3]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:344$2305'.
+  created $dff cell `$procdff$2652' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:341$2302'.
+  created $dff cell `$procdff$2653' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:338$2299'.
+  created $dff cell `$procdff$2654' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\out_data [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:335$2296'.
+  created $dff cell `$procdff$2655' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\full' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:332$2294'.
+  created $dff cell `$procdff$2656' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_gray_sync2 [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:329$2292'.
+  created $dff cell `$procdff$2657' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_gray_sync2 [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:326$2290'.
+  created $dff cell `$procdff$2658' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_gray_sync2 [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:323$2288'.
+  created $dff cell `$procdff$2659' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_gray_sync1 [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:320$2286'.
+  created $dff cell `$procdff$2660' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_gray_sync1 [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:317$2284'.
+  created $dff cell `$procdff$2661' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_gray_sync1 [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:314$2282'.
+  created $dff cell `$procdff$2662' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_publish_gray [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:311$2280'.
+  created $dff cell `$procdff$2663' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_publish_gray [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:308$2278'.
+  created $dff cell `$procdff$2664' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_publish_gray [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:305$2276'.
+  created $dff cell `$procdff$2665' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_reserve_bin_reg[2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:301$2274'.
+  created $dff cell `$procdff$2666' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\equiv_macro_addr0_reg[1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:296$2272'.
+  created $dff cell `$procdff$2667' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\equiv_macro_addr0_reg[0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:291$2270'.
+  created $dff cell `$procdff$2668' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_gray_sync2 [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:287$2268'.
+  created $dff cell `$procdff$2669' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_gray_sync2 [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:284$2266'.
+  created $dff cell `$procdff$2670' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_gray_sync2 [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:281$2264'.
+  created $dff cell `$procdff$2671' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_gray_sync1 [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:278$2262'.
+  created $dff cell `$procdff$2672' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_gray_sync1 [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:275$2260'.
+  created $dff cell `$procdff$2673' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\wr_gray_sync1 [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:272$2258'.
+  created $dff cell `$procdff$2674' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_consume_gray [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:269$2256'.
+  created $dff cell `$procdff$2675' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_consume_gray [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:266$2254'.
+  created $dff cell `$procdff$2676' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\rd_consume_gray [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:263$2252'.
+  created $dff cell `$procdff$2677' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\equiv_macro_addr1_reg[1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:259$2250'.
+  created $dff cell `$procdff$2678' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\equiv_macro_addr1_reg[0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:254$2248'.
+  created $dff cell `$procdff$2679' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\u_read.state [2]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:251$2247'.
+  created $dff cell `$procdff$2680' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\u_read.state [1]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:249$2246'.
+  created $dff cell `$procdff$2681' with positive edge clock.
+Creating register for signal `\fifo_async_sram.\u_read.state [0]' using process `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:247$2245'.
+  created $dff cell `$procdff$2682' with positive edge clock.
+
+4.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:428$2389'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:428$2389'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:425$2386'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:425$2386'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:422$2383'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:422$2383'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:419$2380'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:419$2380'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:416$2377'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:416$2377'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:413$2374'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:413$2374'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:410$2371'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:410$2371'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:407$2368'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:407$2368'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:404$2365'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:404$2365'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:401$2362'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:401$2362'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:398$2359'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:398$2359'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:395$2356'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:395$2356'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:392$2353'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:392$2353'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:389$2350'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:389$2350'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:386$2347'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:386$2347'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:383$2344'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:383$2344'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:380$2341'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:380$2341'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:377$2338'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:377$2338'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:374$2335'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:374$2335'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:371$2332'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:371$2332'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:368$2329'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:368$2329'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:365$2326'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:365$2326'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:362$2323'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:362$2323'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:359$2320'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:359$2320'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:356$2317'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:356$2317'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:353$2314'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:353$2314'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:350$2311'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:350$2311'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:347$2308'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:347$2308'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:344$2305'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:344$2305'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:341$2302'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:341$2302'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:338$2299'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:338$2299'.
+Found and cleaned up 2 empty switches in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:335$2296'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:335$2296'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:332$2294'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:332$2294'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:329$2292'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:329$2292'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:326$2290'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:326$2290'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:323$2288'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:323$2288'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:320$2286'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:320$2286'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:317$2284'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:317$2284'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:314$2282'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:314$2282'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:311$2280'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:311$2280'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:308$2278'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:308$2278'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:305$2276'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:305$2276'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:301$2274'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:301$2274'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:296$2272'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:296$2272'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:291$2270'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:291$2270'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:287$2268'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:287$2268'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:284$2266'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:284$2266'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:281$2264'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:281$2264'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:278$2262'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:278$2262'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:275$2260'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:275$2260'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:272$2258'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:272$2258'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:269$2256'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:269$2256'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:266$2254'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:266$2254'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:263$2252'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:263$2252'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:259$2250'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:259$2250'.
+Found and cleaned up 1 empty switch in `\fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:254$2248'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:254$2248'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:251$2247'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:249$2246'.
+Removing empty process `fifo_async_sram.$proc$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:247$2245'.
+Cleaned up 88 empty switches.
+
+4.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+<suppressed ~94 debug messages>
+
+5. Executing FLATTEN pass (flatten design).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_async_sram'.
+<suppressed ~255 debug messages>
+Removed a total of 85 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_async_sram..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~56 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_async_sram.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_async_sram'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$2679 ($dff) from module fifo_async_sram (D = $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:238$2234_Y, Q = \equiv_macro_addr1_reg[0], rval = 1'0).
+Adding SRST signal on $procdff$2678 ($dff) from module fifo_async_sram (D = $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:235$2231_Y, Q = \equiv_macro_addr1_reg[1], rval = 1'0).
+Adding SRST signal on $procdff$2677 ($dff) from module fifo_async_sram (D = $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:239$2235_Y, Q = \rd_consume_gray [0], rval = 1'0).
+Adding SRST signal on $procdff$2624 ($dff) from module fifo_async_sram (D = $procmux$2392_Y, Q = \out_data [31], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2686 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:230$2225_Y, Q = \out_data [31]).
+Adding SRST signal on $procdff$2625 ($dff) from module fifo_async_sram (D = $procmux$2397_Y, Q = \out_data [30], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2688 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:229$2224_Y, Q = \out_data [30]).
+Adding SRST signal on $procdff$2626 ($dff) from module fifo_async_sram (D = $procmux$2402_Y, Q = \out_data [29], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2690 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:228$2223_Y, Q = \out_data [29]).
+Adding SRST signal on $procdff$2627 ($dff) from module fifo_async_sram (D = $procmux$2407_Y, Q = \out_data [28], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2692 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:227$2222_Y, Q = \out_data [28]).
+Adding SRST signal on $procdff$2628 ($dff) from module fifo_async_sram (D = $procmux$2412_Y, Q = \out_data [27], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2694 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:226$2221_Y, Q = \out_data [27]).
+Adding SRST signal on $procdff$2629 ($dff) from module fifo_async_sram (D = $procmux$2417_Y, Q = \out_data [26], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2696 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:225$2220_Y, Q = \out_data [26]).
+Adding SRST signal on $procdff$2630 ($dff) from module fifo_async_sram (D = $procmux$2422_Y, Q = \out_data [25], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2698 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:224$2219_Y, Q = \out_data [25]).
+Adding SRST signal on $procdff$2631 ($dff) from module fifo_async_sram (D = $procmux$2427_Y, Q = \out_data [24], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2700 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:223$2218_Y, Q = \out_data [24]).
+Adding SRST signal on $procdff$2632 ($dff) from module fifo_async_sram (D = $procmux$2432_Y, Q = \out_data [23], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2702 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:222$2217_Y, Q = \out_data [23]).
+Adding SRST signal on $procdff$2633 ($dff) from module fifo_async_sram (D = $procmux$2437_Y, Q = \out_data [22], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2704 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:221$2216_Y, Q = \out_data [22]).
+Adding SRST signal on $procdff$2634 ($dff) from module fifo_async_sram (D = $procmux$2442_Y, Q = \out_data [21], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2706 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:220$2215_Y, Q = \out_data [21]).
+Adding SRST signal on $procdff$2635 ($dff) from module fifo_async_sram (D = $procmux$2447_Y, Q = \out_data [20], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2708 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:219$2214_Y, Q = \out_data [20]).
+Adding SRST signal on $procdff$2636 ($dff) from module fifo_async_sram (D = $procmux$2452_Y, Q = \out_data [19], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2710 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:218$2213_Y, Q = \out_data [19]).
+Adding SRST signal on $procdff$2637 ($dff) from module fifo_async_sram (D = $procmux$2457_Y, Q = \out_data [18], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2712 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:217$2212_Y, Q = \out_data [18]).
+Adding SRST signal on $procdff$2638 ($dff) from module fifo_async_sram (D = $procmux$2462_Y, Q = \out_data [17], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2714 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:216$2211_Y, Q = \out_data [17]).
+Adding SRST signal on $procdff$2639 ($dff) from module fifo_async_sram (D = $procmux$2467_Y, Q = \out_data [16], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2716 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:215$2210_Y, Q = \out_data [16]).
+Adding SRST signal on $procdff$2640 ($dff) from module fifo_async_sram (D = $procmux$2472_Y, Q = \out_data [15], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2718 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:214$2209_Y, Q = \out_data [15]).
+Adding SRST signal on $procdff$2641 ($dff) from module fifo_async_sram (D = $procmux$2477_Y, Q = \out_data [14], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2720 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:213$2208_Y, Q = \out_data [14]).
+Adding SRST signal on $procdff$2642 ($dff) from module fifo_async_sram (D = $procmux$2482_Y, Q = \out_data [13], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2722 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:212$2207_Y, Q = \out_data [13]).
+Adding SRST signal on $procdff$2643 ($dff) from module fifo_async_sram (D = $procmux$2487_Y, Q = \out_data [12], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2724 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:211$2206_Y, Q = \out_data [12]).
+Adding SRST signal on $procdff$2644 ($dff) from module fifo_async_sram (D = $procmux$2492_Y, Q = \out_data [11], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2726 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:210$2205_Y, Q = \out_data [11]).
+Adding SRST signal on $procdff$2645 ($dff) from module fifo_async_sram (D = $procmux$2497_Y, Q = \out_data [10], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2728 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:209$2204_Y, Q = \out_data [10]).
+Adding SRST signal on $procdff$2646 ($dff) from module fifo_async_sram (D = $procmux$2502_Y, Q = \out_data [9], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2730 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:208$2203_Y, Q = \out_data [9]).
+Adding SRST signal on $procdff$2647 ($dff) from module fifo_async_sram (D = $procmux$2507_Y, Q = \out_data [8], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2732 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:207$2202_Y, Q = \out_data [8]).
+Adding SRST signal on $procdff$2648 ($dff) from module fifo_async_sram (D = $procmux$2512_Y, Q = \out_data [7], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2734 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:206$2201_Y, Q = \out_data [7]).
+Adding SRST signal on $procdff$2649 ($dff) from module fifo_async_sram (D = $procmux$2517_Y, Q = \out_data [6], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2736 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:205$2200_Y, Q = \out_data [6]).
+Adding SRST signal on $procdff$2650 ($dff) from module fifo_async_sram (D = $procmux$2522_Y, Q = \out_data [5], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2738 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:204$2199_Y, Q = \out_data [5]).
+Adding SRST signal on $procdff$2651 ($dff) from module fifo_async_sram (D = $procmux$2527_Y, Q = \out_data [4], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2740 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:203$2198_Y, Q = \out_data [4]).
+Adding SRST signal on $procdff$2652 ($dff) from module fifo_async_sram (D = $procmux$2532_Y, Q = \out_data [3], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2742 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:202$2197_Y, Q = \out_data [3]).
+Adding SRST signal on $procdff$2653 ($dff) from module fifo_async_sram (D = $procmux$2537_Y, Q = \out_data [2], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2744 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:201$2196_Y, Q = \out_data [2]).
+Adding SRST signal on $procdff$2654 ($dff) from module fifo_async_sram (D = $procmux$2542_Y, Q = \out_data [1], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2746 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:200$2195_Y, Q = \out_data [1]).
+Adding SRST signal on $procdff$2655 ($dff) from module fifo_async_sram (D = $procmux$2547_Y, Q = \out_data [0], rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$2748 ($sdff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:199$2194_Y, Q = \out_data [0]).
+Adding SRST signal on $procdff$2656 ($dff) from module fifo_async_sram (D = $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:197$2192_Y, Q = \full, rval = 1'0).
+Adding SRST signal on $procdff$2657 ($dff) from module fifo_async_sram (D = \rd_gray_sync1 [2], Q = \rd_gray_sync2 [2], rval = 1'0).
+Adding SRST signal on $procdff$2658 ($dff) from module fifo_async_sram (D = \rd_gray_sync1 [1], Q = \rd_gray_sync2 [1], rval = 1'0).
+Adding SRST signal on $procdff$2659 ($dff) from module fifo_async_sram (D = \rd_gray_sync1 [0], Q = \rd_gray_sync2 [0], rval = 1'0).
+Adding SRST signal on $procdff$2660 ($dff) from module fifo_async_sram (D = \rd_consume_gray [2], Q = \rd_gray_sync1 [2], rval = 1'0).
+Adding SRST signal on $procdff$2661 ($dff) from module fifo_async_sram (D = \rd_consume_gray [1], Q = \rd_gray_sync1 [1], rval = 1'0).
+Adding SRST signal on $procdff$2662 ($dff) from module fifo_async_sram (D = \rd_consume_gray [0], Q = \rd_gray_sync1 [0], rval = 1'0).
+Adding SRST signal on $procdff$2663 ($dff) from module fifo_async_sram (D = \wr_reserve_bin_reg[2], Q = \wr_publish_gray [2], rval = 1'0).
+Adding SRST signal on $procdff$2664 ($dff) from module fifo_async_sram (D = $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:244$2241_Y, Q = \wr_publish_gray [1], rval = 1'0).
+Adding SRST signal on $procdff$2665 ($dff) from module fifo_async_sram (D = $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:243$2240_Y, Q = \wr_publish_gray [0], rval = 1'0).
+Adding SRST signal on $procdff$2666 ($dff) from module fifo_async_sram (D = $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:232$2227_Y, Q = \wr_reserve_bin_reg[2], rval = 1'0).
+Adding SRST signal on $procdff$2667 ($dff) from module fifo_async_sram (D = $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:187$2178_Y, Q = \equiv_macro_addr0_reg[1], rval = 1'0).
+Adding SRST signal on $procdff$2668 ($dff) from module fifo_async_sram (D = $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:231$2226_Y, Q = \equiv_macro_addr0_reg[0], rval = 1'0).
+Adding SRST signal on $procdff$2669 ($dff) from module fifo_async_sram (D = \wr_gray_sync1 [2], Q = \wr_gray_sync2 [2], rval = 1'0).
+Adding SRST signal on $procdff$2670 ($dff) from module fifo_async_sram (D = \wr_gray_sync1 [1], Q = \wr_gray_sync2 [1], rval = 1'0).
+Adding SRST signal on $procdff$2671 ($dff) from module fifo_async_sram (D = \wr_gray_sync1 [0], Q = \wr_gray_sync2 [0], rval = 1'0).
+Adding SRST signal on $procdff$2672 ($dff) from module fifo_async_sram (D = \wr_publish_gray [2], Q = \wr_gray_sync1 [2], rval = 1'0).
+Adding SRST signal on $procdff$2673 ($dff) from module fifo_async_sram (D = \wr_publish_gray [1], Q = \wr_gray_sync1 [1], rval = 1'0).
+Adding SRST signal on $procdff$2674 ($dff) from module fifo_async_sram (D = \wr_publish_gray [0], Q = \wr_gray_sync1 [0], rval = 1'0).
+Adding SRST signal on $procdff$2675 ($dff) from module fifo_async_sram (D = $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:241$2238_Y, Q = \rd_consume_gray [2], rval = 1'0).
+Adding SRST signal on $procdff$2676 ($dff) from module fifo_async_sram (D = $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:242$2239_Y, Q = \rd_consume_gray [1], rval = 1'0).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_async_sram..
+Removed 93 unused cells and 419 unused wires.
+<suppressed ~94 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_async_sram..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_async_sram.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_async_sram'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_async_sram..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+
+6.16. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module fifo_async_sram...
+Found and reported 0 problems.
+
+8. Executing Liberty frontend: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib
+Imported 192 cell types from liberty file.
+
+9. Executing Verilog-2005 frontend: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gate_cut.v
+Parsing Verilog input from `/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gate_cut.v' to AST representation.
+Generating RTLIL representation for module `\fifo_async_sram'.
+Successfully finished Verilog frontend.
+
+10. Executing HIERARCHY pass (managing design hierarchy).
+
+10.1. Analyzing design hierarchy..
+Top module:  \fifo_async_sram
+Used module:     \sky130_fd_sc_hd__dfxtp_2
+Used module:     \sky130_fd_sc_hd__o211a_2
+Used module:     \sky130_fd_sc_hd__a21o_2
+Used module:     \sky130_fd_sc_hd__or2_2
+Used module:     \sky130_fd_sc_hd__nor2_2
+Used module:     \sky130_fd_sc_hd__o2111a_2
+Used module:     \sky130_fd_sc_hd__xnor2_2
+Used module:     \sky130_fd_sc_hd__xor2_2
+Used module:     \sky130_fd_sc_hd__a21oi_2
+Used module:     \sky130_fd_sc_hd__and3_2
+Used module:     \sky130_fd_sc_hd__and2_2
+Used module:     \sky130_fd_sc_hd__o21ai_2
+Used module:     \sky130_fd_sc_hd__a21boi_2
+Used module:     \sky130_fd_sc_hd__or3_2
+Used module:     \sky130_fd_sc_hd__nand2_2
+Used module:     \sky130_fd_sc_hd__a31o_2
+Used module:     \sky130_fd_sc_hd__o21a_2
+Used module:     \sky130_fd_sc_hd__and3b_2
+Used module:     \sky130_fd_sc_hd__and4_2
+Used module:     \sky130_fd_sc_hd__inv_2
+Used module:     \sky130_fd_sc_hd__and2b_2
+Used module:     \sky130_fd_sc_hd__a211o_2
+Used module:     \sky130_fd_sc_hd__a2bb2o_2
+Used module:     \sky130_fd_sc_hd__a221o_2
+
+10.2. Analyzing design hierarchy..
+Top module:  \fifo_async_sram
+Used module:     \sky130_fd_sc_hd__dfxtp_2
+Used module:     \sky130_fd_sc_hd__o211a_2
+Used module:     \sky130_fd_sc_hd__a21o_2
+Used module:     \sky130_fd_sc_hd__or2_2
+Used module:     \sky130_fd_sc_hd__nor2_2
+Used module:     \sky130_fd_sc_hd__o2111a_2
+Used module:     \sky130_fd_sc_hd__xnor2_2
+Used module:     \sky130_fd_sc_hd__xor2_2
+Used module:     \sky130_fd_sc_hd__a21oi_2
+Used module:     \sky130_fd_sc_hd__and3_2
+Used module:     \sky130_fd_sc_hd__and2_2
+Used module:     \sky130_fd_sc_hd__o21ai_2
+Used module:     \sky130_fd_sc_hd__a21boi_2
+Used module:     \sky130_fd_sc_hd__or3_2
+Used module:     \sky130_fd_sc_hd__nand2_2
+Used module:     \sky130_fd_sc_hd__a31o_2
+Used module:     \sky130_fd_sc_hd__o21a_2
+Used module:     \sky130_fd_sc_hd__and3b_2
+Used module:     \sky130_fd_sc_hd__and4_2
+Used module:     \sky130_fd_sc_hd__inv_2
+Used module:     \sky130_fd_sc_hd__and2b_2
+Used module:     \sky130_fd_sc_hd__a211o_2
+Used module:     \sky130_fd_sc_hd__a2bb2o_2
+Used module:     \sky130_fd_sc_hd__a221o_2
+Removing unused module `\sky130_fd_sc_hd__xor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_4'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__or4b_4'.
+Removing unused module `\sky130_fd_sc_hd__or4b_2'.
+Removing unused module `\sky130_fd_sc_hd__or4_4'.
+Removing unused module `\sky130_fd_sc_hd__or4_2'.
+Removing unused module `\sky130_fd_sc_hd__or3b_4'.
+Removing unused module `\sky130_fd_sc_hd__or3b_2'.
+Removing unused module `\sky130_fd_sc_hd__or3_4'.
+Removing unused module `\sky130_fd_sc_hd__or2b_4'.
+Removing unused module `\sky130_fd_sc_hd__or2b_2'.
+Removing unused module `\sky130_fd_sc_hd__or2_4'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o41a_4'.
+Removing unused module `\sky130_fd_sc_hd__o41a_2'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o32a_4'.
+Removing unused module `\sky130_fd_sc_hd__o32a_2'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o31a_4'.
+Removing unused module `\sky130_fd_sc_hd__o31a_2'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o311a_4'.
+Removing unused module `\sky130_fd_sc_hd__o311a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_2'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o22a_4'.
+Removing unused module `\sky130_fd_sc_hd__o22a_2'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o221a_4'.
+Removing unused module `\sky130_fd_sc_hd__o221a_2'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_2'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21a_4'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o211a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2_8'.
+Removing unused module `\sky130_fd_sc_hd__nor2_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand2_8'.
+Removing unused module `\sky130_fd_sc_hd__nand2_4'.
+Removing unused module `\sky130_fd_sc_hd__mux4_2'.
+Removing unused module `\sky130_fd_sc_hd__mux4_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2_8'.
+Removing unused module `\sky130_fd_sc_hd__mux2_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2_1'.
+Removing unused module `\sky130_fd_sc_hd__inv_8'.
+Removing unused module `\sky130_fd_sc_hd__inv_6'.
+Removing unused module `\sky130_fd_sc_hd__inv_4'.
+Removing unused module `\sky130_fd_sc_hd__inv_16'.
+Removing unused module `\sky130_fd_sc_hd__inv_12'.
+Removing unused module `\sky130_fd_sc_hd__fa_2'.
+Removing unused module `\sky130_fd_sc_hd__fa_1'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_8'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_4'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__conb_1'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_8'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_16'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__buf_8'.
+Removing unused module `\sky130_fd_sc_hd__buf_6'.
+Removing unused module `\sky130_fd_sc_hd__buf_4'.
+Removing unused module `\sky130_fd_sc_hd__buf_2'.
+Removing unused module `\sky130_fd_sc_hd__buf_12'.
+Removing unused module `\sky130_fd_sc_hd__buf_1'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__and4b_4'.
+Removing unused module `\sky130_fd_sc_hd__and4b_2'.
+Removing unused module `\sky130_fd_sc_hd__and4_4'.
+Removing unused module `\sky130_fd_sc_hd__and3b_4'.
+Removing unused module `\sky130_fd_sc_hd__and3_4'.
+Removing unused module `\sky130_fd_sc_hd__and2b_4'.
+Removing unused module `\sky130_fd_sc_hd__and2_4'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a41o_4'.
+Removing unused module `\sky130_fd_sc_hd__a41o_2'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a32o_4'.
+Removing unused module `\sky130_fd_sc_hd__a32o_2'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a31o_4'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a311o_4'.
+Removing unused module `\sky130_fd_sc_hd__a311o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_4'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a22o_4'.
+Removing unused module `\sky130_fd_sc_hd__a22o_2'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a221o_4'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21o_4'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_4'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_2'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a211o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_2'.
+Removed 168 unused modules.
+
+11. Executing PROC pass (convert processes to netlists).
+
+11.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+11.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+11.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+11.4. Executing PROC_INIT pass (extract init attributes).
+
+11.5. Executing PROC_ARST pass (detect async resets in processes).
+
+11.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+11.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+11.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+11.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+11.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+11.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+11.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sky130_fd_sc_hd__a2bb2o_2.
+Optimizing module sky130_fd_sc_hd__o21a_2.
+Optimizing module sky130_fd_sc_hd__or2_2.
+Optimizing module sky130_fd_sc_hd__or3_2.
+Optimizing module sky130_fd_sc_hd__xor2_2.
+Optimizing module sky130_fd_sc_hd__o211a_2.
+Optimizing module sky130_fd_sc_hd__nor2_2.
+Optimizing module fifo_async_sram.
+Optimizing module sky130_fd_sc_hd__a221o_2.
+Optimizing module sky130_fd_sc_hd__o21ai_2.
+Optimizing module sky130_fd_sc_hd__a21oi_2.
+Optimizing module sky130_fd_sc_hd__xnor2_2.
+Optimizing module sky130_fd_sc_hd__a21o_2.
+Optimizing module sky130_fd_sc_hd__and4_2.
+Optimizing module sky130_fd_sc_hd__a21boi_2.
+Optimizing module sky130_fd_sc_hd__inv_2.
+Optimizing module sky130_fd_sc_hd__a31o_2.
+Optimizing module sky130_fd_sc_hd__and3b_2.
+Optimizing module sky130_fd_sc_hd__dfxtp_2.
+Optimizing module sky130_fd_sc_hd__and3_2.
+Optimizing module sky130_fd_sc_hd__a211o_2.
+Optimizing module sky130_fd_sc_hd__o2111a_2.
+Optimizing module sky130_fd_sc_hd__and2b_2.
+Optimizing module sky130_fd_sc_hd__nand2_2.
+Optimizing module sky130_fd_sc_hd__and2_2.
+
+12. Executing FLATTEN pass (flatten design).
+Deleting now unused module sky130_fd_sc_hd__a2bb2o_2.
+Deleting now unused module sky130_fd_sc_hd__o21a_2.
+Deleting now unused module sky130_fd_sc_hd__or2_2.
+Deleting now unused module sky130_fd_sc_hd__or3_2.
+Deleting now unused module sky130_fd_sc_hd__xor2_2.
+Deleting now unused module sky130_fd_sc_hd__o211a_2.
+Deleting now unused module sky130_fd_sc_hd__nor2_2.
+Deleting now unused module sky130_fd_sc_hd__a221o_2.
+Deleting now unused module sky130_fd_sc_hd__o21ai_2.
+Deleting now unused module sky130_fd_sc_hd__a21oi_2.
+Deleting now unused module sky130_fd_sc_hd__xnor2_2.
+Deleting now unused module sky130_fd_sc_hd__a21o_2.
+Deleting now unused module sky130_fd_sc_hd__and4_2.
+Deleting now unused module sky130_fd_sc_hd__a21boi_2.
+Deleting now unused module sky130_fd_sc_hd__inv_2.
+Deleting now unused module sky130_fd_sc_hd__a31o_2.
+Deleting now unused module sky130_fd_sc_hd__and3b_2.
+Deleting now unused module sky130_fd_sc_hd__dfxtp_2.
+Deleting now unused module sky130_fd_sc_hd__and3_2.
+Deleting now unused module sky130_fd_sc_hd__a211o_2.
+Deleting now unused module sky130_fd_sc_hd__o2111a_2.
+Deleting now unused module sky130_fd_sc_hd__and2b_2.
+Deleting now unused module sky130_fd_sc_hd__nand2_2.
+Deleting now unused module sky130_fd_sc_hd__and2_2.
+<suppressed ~189 debug messages>
+
+13. Executing OPT pass (performing simple optimizations).
+
+13.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+<suppressed ~5 debug messages>
+
+13.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_async_sram'.
+<suppressed ~135 debug messages>
+Removed a total of 45 cells.
+
+13.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_async_sram..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+13.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_async_sram.
+Performed a total of 0 changes.
+
+13.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_async_sram'.
+Removed a total of 0 cells.
+
+13.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_async_sram..
+Removed 43 unused cells and 348 unused wires.
+<suppressed ~87 debug messages>
+
+13.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+
+13.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+13.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_async_sram..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+13.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_async_sram.
+Performed a total of 0 changes.
+
+13.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_async_sram'.
+Removed a total of 0 cells.
+
+13.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+13.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_async_sram..
+
+13.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_async_sram.
+
+13.16. Finished OPT passes. (There is nothing left to do.)
+
+14. Executing CHECK pass (checking for obvious problems).
+Checking module fifo_async_sram...
+Found and reported 0 problems.
+
+15. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: empty_gold (\empty_gold), empty_gate (\_140_.A2_N_gate) -> empty
+Presumably equivalent wires: equiv_macro_addr0_gold ({ 6'000000 \equiv_macro_addr0_reg[1]_gold \equiv_macro_addr0_reg[0]_gold }), equiv_macro_addr0_gate ({ 6'000000 \_272_.IQ_gate \_271_.IQ_gate }) -> equiv_macro_addr0
+Presumably equivalent wires: equiv_macro_addr1_gold ({ 6'000000 \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), equiv_macro_addr1_gate ({ 6'000000 \_261_.IQ_gate \_260_.IQ_gate }) -> equiv_macro_addr1
+Presumably equivalent wires: equiv_macro_clk0_gold (\wr_clk_gold), equiv_macro_clk0_gate (\wr_clk_gate) -> equiv_macro_clk0
+Presumably equivalent wires: equiv_macro_clk1_gold (\rd_clk_gold), equiv_macro_clk1_gate (\rd_clk_gate) -> equiv_macro_clk1
+Presumably equivalent wires: equiv_macro_csb0_gold (\equiv_macro_csb0_gold), equiv_macro_csb0_gate (\_169_.A1_gate) -> equiv_macro_csb0
+Presumably equivalent wires: equiv_macro_csb1_gold (\equiv_macro_csb1_gold), equiv_macro_csb1_gate (\equiv_macro_csb1_gate) -> equiv_macro_csb1
+Presumably equivalent wires: equiv_macro_din0_gold (\in_data_gold), equiv_macro_din0_gate (\in_data_gate) -> equiv_macro_din0
+Presumably equivalent wires: equiv_macro_dout0_gold (\equiv_macro_dout0_gold), equiv_macro_dout0_gate (\equiv_macro_dout0_gate) -> equiv_macro_dout0
+Presumably equivalent wires: equiv_macro_dout1_gold (\equiv_macro_dout1_gold), equiv_macro_dout1_gate (\equiv_macro_dout1_gate) -> equiv_macro_dout1
+Presumably equivalent wires: equiv_macro_web0_gold (1'0), equiv_macro_web0_gate (1'0) -> equiv_macro_web0
+Presumably equivalent wires: equiv_macro_wmask0_gold (4'1111), equiv_macro_wmask0_gate (4'1111) -> equiv_macro_wmask0
+Presumably equivalent wires: full_gold (\full_gold), full_gate (\_283_.IQ_gate) -> full
+Presumably equivalent wires: full_q_gold (\full_gold), full_q_gate (\_283_.IQ_gate) -> full_q
+Presumably equivalent wires: head_addr_gold ({ \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), head_addr_gate ({ \_261_.IQ_gate \_260_.IQ_gate }) -> head_addr
+Presumably equivalent wires: in_data_gold (\in_data_gold), in_data_gate (\in_data_gate) -> in_data
+Presumably equivalent wires: in_ready_gold (\in_ready_gold), in_ready_gate (\in_ready_gate) -> in_ready
+Presumably equivalent wires: in_valid_gold (\in_valid_gold), in_valid_gate (\in_valid_gate) -> in_valid
+Presumably equivalent wires: out_data_gold (\out_data_gold), out_data_gate ({ \_315_.IQ_gate \_314_.IQ_gate \_313_.IQ_gate \_312_.IQ_gate \_311_.IQ_gate \_310_.IQ_gate \_309_.IQ_gate \_308_.IQ_gate \_307_.IQ_gate \_306_.IQ_gate \_305_.IQ_gate \_304_.IQ_gate \_303_.IQ_gate \_302_.IQ_gate \_301_.IQ_gate \_300_.IQ_gate \_299_.IQ_gate \_298_.IQ_gate \_297_.IQ_gate \_296_.IQ_gate \_295_.IQ_gate \_294_.IQ_gate \_293_.IQ_gate \_292_.IQ_gate \_291_.IQ_gate \_290_.IQ_gate \_289_.IQ_gate \_288_.IQ_gate \_287_.IQ_gate \_286_.IQ_gate \_285_.IQ_gate \_284_.IQ_gate }) -> out_data
+Presumably equivalent wires: out_ready_gold (\out_ready_gold), out_ready_gate (\out_ready_gate) -> out_ready
+Presumably equivalent wires: out_valid_gold (\out_valid_gold), out_valid_gate (\out_valid_gate) -> out_valid
+Presumably equivalent wires: rd_addr_gold ({ \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), rd_addr_gate ({ \_261_.IQ_gate \_260_.IQ_gate }) -> rd_addr
+Presumably equivalent wires: rd_clk_gold (\rd_clk_gold), rd_clk_gate (\rd_clk_gate) -> rd_clk
+Presumably equivalent wires: rd_consume_bin_gold ({ \rd_consume_gray_gold [2] \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), rd_consume_bin_gate ({ \_264_.IQ_gate \_261_.IQ_gate \_260_.IQ_gate }) -> rd_consume_bin
+Presumably equivalent wires: rd_consume_gray_gold (\rd_consume_gray_gold), rd_consume_gray_gate ({ \_264_.IQ_gate \_263_.IQ_gate \_262_.IQ_gate }) -> rd_consume_gray
+Presumably equivalent wires: rd_data_gold (\equiv_macro_dout1_gold), rd_data_gate (\equiv_macro_dout1_gate) -> rd_data
+Presumably equivalent wires: rd_gray_sync1_gold (\rd_gray_sync1_gold), rd_gray_sync1_gate ({ \_279_.IQ_gate \_278_.IQ_gate \_277_.IQ_gate }) -> rd_gray_sync1
+Presumably equivalent wires: rd_gray_sync2_gold (\rd_gray_sync2_gold), rd_gray_sync2_gate ({ \_282_.IQ_gate \_281_.IQ_gate \_280_.IQ_gate }) -> rd_gray_sync2
+Presumably equivalent wires: rd_rst_n_gold (\rd_rst_n_gold), rd_rst_n_gate (\rd_rst_n_gate) -> rd_rst_n
+Presumably equivalent wires: u_read.data_q_gold (\out_data_gold), u_read.data_q_gate ({ \_315_.IQ_gate \_314_.IQ_gate \_313_.IQ_gate \_312_.IQ_gate \_311_.IQ_gate \_310_.IQ_gate \_309_.IQ_gate \_308_.IQ_gate \_307_.IQ_gate \_306_.IQ_gate \_305_.IQ_gate \_304_.IQ_gate \_303_.IQ_gate \_302_.IQ_gate \_301_.IQ_gate \_300_.IQ_gate \_299_.IQ_gate \_298_.IQ_gate \_297_.IQ_gate \_296_.IQ_gate \_295_.IQ_gate \_294_.IQ_gate \_293_.IQ_gate \_292_.IQ_gate \_291_.IQ_gate \_290_.IQ_gate \_289_.IQ_gate \_288_.IQ_gate \_287_.IQ_gate \_286_.IQ_gate \_285_.IQ_gate \_284_.IQ_gate }) -> u_read.data_q
+Presumably equivalent wires: u_read.head_addr_gold ({ 6'000000 \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), u_read.head_addr_gate ({ 6'000000 \_261_.IQ_gate \_260_.IQ_gate }) -> u_read.head_addr
+Presumably equivalent wires: u_read.mem_read_addr_gold ({ 6'000000 \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), u_read.mem_read_addr_gate ({ 6'000000 \_261_.IQ_gate \_260_.IQ_gate }) -> u_read.mem_read_addr
+Presumably equivalent wires: u_read.mem_read_data_gold (\equiv_macro_dout1_gold), u_read.mem_read_data_gate (\equiv_macro_dout1_gate) -> u_read.mem_read_data
+Presumably equivalent wires: u_read.out_data_gold (\out_data_gold), u_read.out_data_gate ({ \_315_.IQ_gate \_314_.IQ_gate \_313_.IQ_gate \_312_.IQ_gate \_311_.IQ_gate \_310_.IQ_gate \_309_.IQ_gate \_308_.IQ_gate \_307_.IQ_gate \_306_.IQ_gate \_305_.IQ_gate \_304_.IQ_gate \_303_.IQ_gate \_302_.IQ_gate \_301_.IQ_gate \_300_.IQ_gate \_299_.IQ_gate \_298_.IQ_gate \_297_.IQ_gate \_296_.IQ_gate \_295_.IQ_gate \_294_.IQ_gate \_293_.IQ_gate \_292_.IQ_gate \_291_.IQ_gate \_290_.IQ_gate \_289_.IQ_gate \_288_.IQ_gate \_287_.IQ_gate \_286_.IQ_gate \_285_.IQ_gate \_284_.IQ_gate }) -> u_read.out_data
+Presumably equivalent wires: u_read.out_ready_gold (\out_ready_gold), u_read.out_ready_gate (\out_ready_gate) -> u_read.out_ready
+Presumably equivalent wires: u_read.out_valid_gold (\out_valid_gold), u_read.out_valid_gate (\out_valid_gate) -> u_read.out_valid
+Presumably equivalent wires: u_read.rd_clk_gold (\rd_clk_gold), u_read.rd_clk_gate (\rd_clk_gate) -> u_read.rd_clk
+Presumably equivalent wires: u_read.rd_rst_n_gold (\rd_rst_n_gold), u_read.rd_rst_n_gate (\rd_rst_n_gate) -> u_read.rd_rst_n
+Presumably equivalent wires: u_read.state_gold (\u_read.state_gold), u_read.state_gate ({ \_259_.IQ_gate \_258_.IQ_gate \_257_.IQ_gate }) -> u_read.state
+Presumably equivalent wires: u_storage.rd_addr_gold ({ 6'000000 \equiv_macro_addr1_reg[1]_gold \equiv_macro_addr1_reg[0]_gold }), u_storage.rd_addr_gate ({ 6'000000 \_261_.IQ_gate \_260_.IQ_gate }) -> u_storage.rd_addr
+Presumably equivalent wires: u_storage.rd_clk_gold (\rd_clk_gold), u_storage.rd_clk_gate (\rd_clk_gate) -> u_storage.rd_clk
+Presumably equivalent wires: u_storage.rd_data_gold (\equiv_macro_dout1_gold), u_storage.rd_data_gate (\equiv_macro_dout1_gate) -> u_storage.rd_data
+Presumably equivalent wires: u_storage.unused_dout0_gold (\equiv_macro_dout0_gold), u_storage.unused_dout0_gate (\equiv_macro_dout0_gate) -> u_storage.unused_dout0
+Presumably equivalent wires: u_storage.wr_addr_gold ({ 6'000000 \equiv_macro_addr0_reg[1]_gold \equiv_macro_addr0_reg[0]_gold }), u_storage.wr_addr_gate ({ 6'000000 \_272_.IQ_gate \_271_.IQ_gate }) -> u_storage.wr_addr
+Presumably equivalent wires: u_storage.wr_clk_gold (\wr_clk_gold), u_storage.wr_clk_gate (\wr_clk_gate) -> u_storage.wr_clk
+Presumably equivalent wires: u_storage.wr_data_gold (\in_data_gold), u_storage.wr_data_gate (\in_data_gate) -> u_storage.wr_data
+Presumably equivalent wires: wr_addr_gold ({ \equiv_macro_addr0_reg[1]_gold \equiv_macro_addr0_reg[0]_gold }), wr_addr_gate ({ \_272_.IQ_gate \_271_.IQ_gate }) -> wr_addr
+Presumably equivalent wires: wr_clk_gold (\wr_clk_gold), wr_clk_gate (\wr_clk_gate) -> wr_clk
+Presumably equivalent wires: wr_gray_sync1_gold (\wr_gray_sync1_gold), wr_gray_sync1_gate ({ \_267_.IQ_gate \_266_.IQ_gate \_265_.IQ_gate }) -> wr_gray_sync1
+Presumably equivalent wires: wr_gray_sync2_gold (\wr_gray_sync2_gold), wr_gray_sync2_gate ({ \_270_.IQ_gate \_269_.IQ_gate \_268_.IQ_gate }) -> wr_gray_sync2
+Presumably equivalent wires: wr_publish_gray_gold (\wr_publish_gray_gold), wr_publish_gray_gate ({ \_276_.IQ_gate \_275_.IQ_gate \_274_.IQ_gate }) -> wr_publish_gray
+Presumably equivalent wires: wr_reserve_bin_gold ({ \wr_reserve_bin_reg[2]_gold \equiv_macro_addr0_reg[1]_gold \equiv_macro_addr0_reg[0]_gold }), wr_reserve_bin_gate ({ \_273_.IQ_gate \_272_.IQ_gate \_271_.IQ_gate }) -> wr_reserve_bin
+Presumably equivalent wires: wr_rst_n_gold (\wr_rst_n_gold), wr_rst_n_gate (\wr_rst_n_gate) -> wr_rst_n
+Changing input B of cell $flatten\_140_.$auto$liberty.cc:108:parse_func_reduce$3157_gate ($_AND_): \out_valid_gate -> \out_valid
+Changing input A of cell $flatten\_140_.$auto$liberty.cc:61:parse_func_reduce$3155_gate ($_NOT_): \_140_.A2_N_gate -> \empty
+Changing input A of cell $flatten\_144_.$auto$liberty.cc:108:parse_func_reduce$3563_gate ($_AND_): \in_ready_gate -> \in_ready
+Changing input B of cell $flatten\_146_.$auto$liberty.cc:124:parse_func_reduce$3303_gate ($_OR_): \_260_.IQ_gate -> \equiv_macro_addr1 [0]
+Changing input B of cell $flatten\_147_.$auto$liberty.cc:108:parse_func_reduce$3575_gate ($_AND_): \_260_.IQ_gate -> \equiv_macro_addr1 [0]
+Changing input A of cell $flatten\_150_.$auto$liberty.cc:124:parse_func_reduce$4787_gate ($_OR_): \_261_.IQ_gate -> \equiv_macro_addr1 [1]
+Changing input A of cell $flatten\_153_.$auto$liberty.cc:108:parse_func_reduce$4259_gate ($_AND_): \_261_.IQ_gate -> \equiv_macro_addr1 [1]
+Changing input B of cell $flatten\_156_.$auto$liberty.cc:108:parse_func_reduce$3299_gate ($_AND_): \_261_.IQ_gate -> \equiv_macro_addr1 [1]
+Changing input B of cell $flatten\_164_.$auto$liberty.cc:124:parse_func_reduce$3883_gate ($_OR_): \_169_.A1_gate -> \equiv_macro_csb0
+Changing input A of cell $flatten\_165_.$auto$liberty.cc:124:parse_func_reduce$4787_gate ($_OR_): \_271_.IQ_gate -> \equiv_macro_addr0 [0]
+Changing input A of cell $flatten\_167_.$auto$liberty.cc:108:parse_func_reduce$2935_gate ($_AND_): \_271_.IQ_gate -> \equiv_macro_addr0 [0]
+Changing input B of cell $flatten\_167_.$auto$liberty.cc:124:parse_func_reduce$2937_gate ($_OR_): \_272_.IQ_gate -> \equiv_macro_addr0 [1]
+Changing input A of cell $flatten\_169_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_169_.A1_gate -> \equiv_macro_csb0
+Changing input B of cell $flatten\_171_.$auto$liberty.cc:124:parse_func_reduce$4799_gate ($_OR_): \_169_.A1_gate -> \equiv_macro_csb0
+Changing input A of cell $flatten\_173_.$auto$liberty.cc:124:parse_func_reduce$4787_gate ($_OR_): \_271_.IQ_gate -> \equiv_macro_addr0 [0]
+Changing input B of cell $flatten\_173_.$auto$liberty.cc:124:parse_func_reduce$4787_gate ($_OR_): \_272_.IQ_gate -> \equiv_macro_addr0 [1]
+Changing input A of cell $flatten\_188_.$auto$liberty.cc:108:parse_func_reduce$4889_gate ($_AND_): \_272_.IQ_gate -> \equiv_macro_addr0 [1]
+Changing input A of cell $flatten\_188_.$auto$liberty.cc:61:parse_func_reduce$4891_gate ($_NOT_): \_272_.IQ_gate -> \equiv_macro_addr0 [1]
+Changing input A of cell $flatten\_194_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_284_.IQ_gate -> \out_data [0]
+Changing input A of cell $flatten\_196_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_285_.IQ_gate -> \out_data [1]
+Changing input A of cell $flatten\_198_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_286_.IQ_gate -> \out_data [2]
+Changing input A of cell $flatten\_200_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_287_.IQ_gate -> \out_data [3]
+Changing input A of cell $flatten\_202_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_288_.IQ_gate -> \out_data [4]
+Changing input A of cell $flatten\_204_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_289_.IQ_gate -> \out_data [5]
+Changing input A of cell $flatten\_206_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_290_.IQ_gate -> \out_data [6]
+Changing input A of cell $flatten\_208_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_291_.IQ_gate -> \out_data [7]
+Changing input A of cell $flatten\_210_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_292_.IQ_gate -> \out_data [8]
+Changing input A of cell $flatten\_212_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_293_.IQ_gate -> \out_data [9]
+Changing input A of cell $flatten\_214_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_294_.IQ_gate -> \out_data [10]
+Changing input A of cell $flatten\_216_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_295_.IQ_gate -> \out_data [11]
+Changing input A of cell $flatten\_218_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_296_.IQ_gate -> \out_data [12]
+Changing input A of cell $flatten\_220_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_297_.IQ_gate -> \out_data [13]
+Changing input A of cell $flatten\_222_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_298_.IQ_gate -> \out_data [14]
+Changing input A of cell $flatten\_224_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_299_.IQ_gate -> \out_data [15]
+Changing input A of cell $flatten\_226_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_300_.IQ_gate -> \out_data [16]
+Changing input A of cell $flatten\_228_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_301_.IQ_gate -> \out_data [17]
+Changing input A of cell $flatten\_230_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_302_.IQ_gate -> \out_data [18]
+Changing input A of cell $flatten\_232_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_303_.IQ_gate -> \out_data [19]
+Changing input A of cell $flatten\_234_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_304_.IQ_gate -> \out_data [20]
+Changing input A of cell $flatten\_236_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_305_.IQ_gate -> \out_data [21]
+Changing input A of cell $flatten\_238_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_306_.IQ_gate -> \out_data [22]
+Changing input A of cell $flatten\_240_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_307_.IQ_gate -> \out_data [23]
+Changing input A of cell $flatten\_242_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_308_.IQ_gate -> \out_data [24]
+Changing input A of cell $flatten\_244_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_309_.IQ_gate -> \out_data [25]
+Changing input A of cell $flatten\_246_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_310_.IQ_gate -> \out_data [26]
+Changing input A of cell $flatten\_248_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_311_.IQ_gate -> \out_data [27]
+Changing input A of cell $flatten\_250_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_312_.IQ_gate -> \out_data [28]
+Changing input A of cell $flatten\_252_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_313_.IQ_gate -> \out_data [29]
+Changing input A of cell $flatten\_254_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_314_.IQ_gate -> \out_data [30]
+Changing input A of cell $flatten\_256_.$auto$liberty.cc:108:parse_func_reduce$4211_gate ($_AND_): \_315_.IQ_gate -> \out_data [31]
+Changing input A of cell $flatten\_261_.$auto$liberty.cc:239:create_ff$3657_gate ($_NOT_): \_261_.IQ_gate -> \equiv_macro_addr1 [1]
+Changing input A of cell $flatten\_271_.$auto$liberty.cc:239:create_ff$3657_gate ($_NOT_): \_271_.IQ_gate -> \equiv_macro_addr0 [0]
+Changing input A of cell $flatten\_283_.$auto$liberty.cc:239:create_ff$3657_gate ($_NOT_): \_283_.IQ_gate -> \full
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:168$2148_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:170$2150_gold ($and): \u_read.state_gold [1] -> \u_read.state [1]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:171$2153_gold ($and): \out_valid_gold -> \out_valid
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:173$2156_gold ($and): \u_read.state_gold [1] -> \u_read.state [1]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:175$2158_gold ($and): \equiv_macro_csb1_gold -> \equiv_macro_csb1
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:176$2161_gold ($and): \u_read.state_gold [0] -> \u_read.state [0]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:179$2166_gold ($and): \u_read.state_gold [1] -> \u_read.state [1]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:191$2183_gold ($and): \equiv_macro_addr0_reg[1]_gold -> \equiv_macro_addr0 [1]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:199$2194_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:200$2195_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:201$2196_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:202$2197_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:203$2198_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:204$2199_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:205$2200_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:206$2201_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:207$2202_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:208$2203_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:209$2204_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:210$2205_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:211$2206_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:212$2207_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:213$2208_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:214$2209_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:215$2210_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:216$2211_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:217$2212_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:218$2213_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:219$2214_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:220$2215_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:221$2216_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:222$2217_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:223$2218_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:224$2219_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:225$2220_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:226$2221_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:227$2222_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:228$2223_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:229$2224_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:230$2225_gold ($and): \u_read.state_gold [2] -> \u_read.state [2]
+Changing input B of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:233$2228_gold ($and): \equiv_macro_addr1_reg[0]_gold -> \equiv_macro_addr1 [0]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:240$2237_gold ($and): \equiv_macro_addr1_reg[1]_gold -> \equiv_macro_addr1 [1]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:246$2244_gold ($and): \u_read.state_gold [0] -> \u_read.state [0]
+Changing input D of cell $auto$ff.cc:266:slice$2751_gold ($sdff): \rd_gray_sync1_gold [2] -> \rd_gray_sync1 [2]
+Changing input D of cell $auto$ff.cc:266:slice$2752_gold ($sdff): \rd_gray_sync1_gold [1] -> \rd_gray_sync1 [1]
+Changing input D of cell $auto$ff.cc:266:slice$2753_gold ($sdff): \rd_gray_sync1_gold [0] -> \rd_gray_sync1 [0]
+Changing input D of cell $auto$ff.cc:266:slice$2754_gold ($sdff): \rd_consume_gray_gold [2] -> \rd_consume_gray [2]
+Changing input D of cell $auto$ff.cc:266:slice$2755_gold ($sdff): \rd_consume_gray_gold [1] -> \rd_consume_gray [1]
+Changing input D of cell $auto$ff.cc:266:slice$2756_gold ($sdff): \rd_consume_gray_gold [0] -> \rd_consume_gray [0]
+Changing input D of cell $auto$ff.cc:266:slice$2763_gold ($sdff): \wr_gray_sync1_gold [2] -> \wr_gray_sync1 [2]
+Changing input D of cell $auto$ff.cc:266:slice$2764_gold ($sdff): \wr_gray_sync1_gold [1] -> \wr_gray_sync1 [1]
+Changing input D of cell $auto$ff.cc:266:slice$2765_gold ($sdff): \wr_gray_sync1_gold [0] -> \wr_gray_sync1 [0]
+Changing input D of cell $auto$ff.cc:266:slice$2766_gold ($sdff): \wr_publish_gray_gold [2] -> \wr_publish_gray [2]
+Changing input D of cell $auto$ff.cc:266:slice$2767_gold ($sdff): \wr_publish_gray_gold [1] -> \wr_publish_gray [1]
+Changing input D of cell $auto$ff.cc:266:slice$2768_gold ($sdff): \wr_publish_gray_gold [0] -> \wr_publish_gray [0]
+Changing input A of cell $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:170$2151_gold ($not): \out_valid_gold -> \out_valid
+Changing input A of cell $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:186$2175_gold ($not): \equiv_macro_addr0_reg[0]_gold -> \equiv_macro_addr0 [0]
+Changing input A of cell $not$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:236$2232_gold ($not): \equiv_macro_addr1_reg[0]_gold -> \equiv_macro_addr1 [0]
+Changing input A of cell $or$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:181$2168_gold ($or): \u_read.state_gold [1] -> \u_read.state [1]
+Changing input B of cell $or$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:181$2168_gold ($or): \u_read.state_gold [0] -> \u_read.state [0]
+Changing input A of cell $or$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:184$2173_gold ($or): \full_gold -> \full
+Changing input A of cell $or$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:186$2176_gold ($or): \equiv_macro_csb0_gold -> \equiv_macro_csb0
+Changing input A of cell $or$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:245$2242_gold ($or): \equiv_macro_csb1_gold -> \equiv_macro_csb1
+Changing input A of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:162$2139_gold ($xor): \wr_gray_sync2_gold [0] -> \wr_gray_sync2 [0]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:162$2139_gold ($xor): \rd_consume_gray_gold [0] -> \rd_consume_gray [0]
+Changing input A of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:163$2141_gold ($xor): \wr_gray_sync2_gold [1] -> \wr_gray_sync2 [1]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:163$2141_gold ($xor): \rd_consume_gray_gold [1] -> \rd_consume_gray [1]
+Changing input A of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:165$2144_gold ($xor): \wr_gray_sync2_gold [2] -> \wr_gray_sync2 [2]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:165$2144_gold ($xor): \rd_consume_gray_gold [2] -> \rd_consume_gray [2]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:187$2177_gold ($xor): \equiv_macro_addr0_reg[1]_gold -> \equiv_macro_addr0 [1]
+Changing input A of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:188$2179_gold ($xor): \equiv_macro_csb0_gold -> \equiv_macro_csb0
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:188$2179_gold ($xor): \equiv_macro_addr0_reg[0]_gold -> \equiv_macro_addr0 [0]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:190$2181_gold ($xor): \rd_gray_sync2_gold [0] -> \rd_gray_sync2 [0]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:194$2187_gold ($xor): \rd_gray_sync2_gold [1] -> \rd_gray_sync2 [1]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:196$2190_gold ($xor): \rd_gray_sync2_gold [2] -> \rd_gray_sync2 [2]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:234$2230_gold ($xor): \equiv_macro_addr1_reg[1]_gold -> \equiv_macro_addr1 [1]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:241$2238_gold ($xor): \rd_consume_gray_gold [2] -> \rd_consume_gray [2]
+Changing input A of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:243$2240_gold ($xor): \equiv_macro_addr0_reg[0]_gold -> \equiv_macro_addr0 [0]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:243$2240_gold ($xor): \equiv_macro_addr0_reg[1]_gold -> \equiv_macro_addr0 [1]
+Changing input B of cell $xor$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:244$2241_gold ($xor): \equiv_macro_addr0_reg[1]_gold -> \equiv_macro_addr0 [1]
+Changing input A of cell $and$/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v:161$2137_gold ($and): \u_read.state_gold [0] -> \u_read.state [0]
+Setting undriven nets to undef: \wr_next_gray_gold [1:0]
+
+16. Executing HIERARCHY pass (managing design hierarchy).
+
+16.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+16.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+17. Executing EQUIV_SIMPLE pass.
+Found 389 unproven $equiv cells (44 groups) in equiv:
+  Trying to prove $equiv for \empty: failed.
+ Grouping SAT models for \equiv_macro_addr0:
+  Trying to prove $equiv for \equiv_macro_addr0 [0]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [1]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [2]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [3]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [4]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [5]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [6]: success!
+  Trying to prove $equiv for \equiv_macro_addr0 [7]: success!
+ Grouping SAT models for \equiv_macro_addr1:
+  Trying to prove $equiv for \equiv_macro_addr1 [0]: failed.
+  Trying to prove $equiv for \equiv_macro_addr1 [1]: failed.
+  Trying to prove $equiv for \equiv_macro_addr1 [2]: success!
+  Trying to prove $equiv for \equiv_macro_addr1 [3]: success!
+  Trying to prove $equiv for \equiv_macro_addr1 [4]: success!
+  Trying to prove $equiv for \equiv_macro_addr1 [5]: success!
+  Trying to prove $equiv for \equiv_macro_addr1 [6]: success!
+  Trying to prove $equiv for \equiv_macro_addr1 [7]: success!
+  Trying to prove $equiv for \equiv_macro_clk0: success!
+  Trying to prove $equiv for \equiv_macro_clk1: success!
+  Trying to prove $equiv for \equiv_macro_csb0: success!
+  Trying to prove $equiv for \equiv_macro_csb1: failed.
+ Grouping SAT models for \equiv_macro_din0:
+  Trying to prove $equiv for \equiv_macro_din0 [0]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [1]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [2]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [3]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [4]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [5]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [6]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [7]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [8]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [9]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [10]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [11]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [12]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [13]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [14]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [15]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [16]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [17]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [18]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [19]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [20]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [21]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [22]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [23]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [24]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [25]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [26]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [27]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [28]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [29]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [30]: success!
+  Trying to prove $equiv for \equiv_macro_din0 [31]: success!
+  Trying to prove $equiv for \equiv_macro_web0: success!
+ Grouping SAT models for \equiv_macro_wmask0:
+  Trying to prove $equiv for \equiv_macro_wmask0 [0]: success!
+  Trying to prove $equiv for \equiv_macro_wmask0 [1]: success!
+  Trying to prove $equiv for \equiv_macro_wmask0 [2]: success!
+  Trying to prove $equiv for \equiv_macro_wmask0 [3]: success!
+  Trying to prove $equiv for \full: failed.
+  Trying to prove $equiv for \full_q: failed.
+ Grouping SAT models for \head_addr:
+  Trying to prove $equiv for \head_addr [0]: failed.
+  Trying to prove $equiv for \head_addr [1]: failed.
+  Trying to prove $equiv for \in_ready: success!
+ Grouping SAT models for \out_data:
+  Trying to prove $equiv for \out_data [0]: failed.
+  Trying to prove $equiv for \out_data [1]: failed.
+  Trying to prove $equiv for \out_data [2]: failed.
+  Trying to prove $equiv for \out_data [3]: failed.
+  Trying to prove $equiv for \out_data [4]: failed.
+  Trying to prove $equiv for \out_data [5]: failed.
+  Trying to prove $equiv for \out_data [6]: failed.
+  Trying to prove $equiv for \out_data [7]: failed.
+  Trying to prove $equiv for \out_data [8]: failed.
+  Trying to prove $equiv for \out_data [9]: failed.
+  Trying to prove $equiv for \out_data [10]: failed.
+  Trying to prove $equiv for \out_data [11]: failed.
+  Trying to prove $equiv for \out_data [12]: failed.
+  Trying to prove $equiv for \out_data [13]: failed.
+  Trying to prove $equiv for \out_data [14]: failed.
+  Trying to prove $equiv for \out_data [15]: failed.
+  Trying to prove $equiv for \out_data [16]: failed.
+  Trying to prove $equiv for \out_data [17]: failed.
+  Trying to prove $equiv for \out_data [18]: failed.
+  Trying to prove $equiv for \out_data [19]: failed.
+  Trying to prove $equiv for \out_data [20]: failed.
+  Trying to prove $equiv for \out_data [21]: failed.
+  Trying to prove $equiv for \out_data [22]: failed.
+  Trying to prove $equiv for \out_data [23]: failed.
+  Trying to prove $equiv for \out_data [24]: failed.
+  Trying to prove $equiv for \out_data [25]: failed.
+  Trying to prove $equiv for \out_data [26]: failed.
+  Trying to prove $equiv for \out_data [27]: failed.
+  Trying to prove $equiv for \out_data [28]: failed.
+  Trying to prove $equiv for \out_data [29]: failed.
+  Trying to prove $equiv for \out_data [30]: failed.
+  Trying to prove $equiv for \out_data [31]: failed.
+  Trying to prove $equiv for \out_valid: success!
+ Grouping SAT models for \rd_addr:
+  Trying to prove $equiv for \rd_addr [0]: failed.
+  Trying to prove $equiv for \rd_addr [1]: failed.
+ Grouping SAT models for \rd_consume_bin:
+  Trying to prove $equiv for \rd_consume_bin [0]: failed.
+  Trying to prove $equiv for \rd_consume_bin [1]: failed.
+  Trying to prove $equiv for \rd_consume_bin [2]: failed.
+ Grouping SAT models for \rd_consume_gray:
+  Trying to prove $equiv for \rd_consume_gray [0]: failed.
+  Trying to prove $equiv for \rd_consume_gray [1]: failed.
+  Trying to prove $equiv for \rd_consume_gray [2]: failed.
+ Grouping SAT models for \rd_data:
+  Trying to prove $equiv for \rd_data [0]: success!
+  Trying to prove $equiv for \rd_data [1]: success!
+  Trying to prove $equiv for \rd_data [2]: success!
+  Trying to prove $equiv for \rd_data [3]: success!
+  Trying to prove $equiv for \rd_data [4]: success!
+  Trying to prove $equiv for \rd_data [5]: success!
+  Trying to prove $equiv for \rd_data [6]: success!
+  Trying to prove $equiv for \rd_data [7]: success!
+  Trying to prove $equiv for \rd_data [8]: success!
+  Trying to prove $equiv for \rd_data [9]: success!
+  Trying to prove $equiv for \rd_data [10]: success!
+  Trying to prove $equiv for \rd_data [11]: success!
+  Trying to prove $equiv for \rd_data [12]: success!
+  Trying to prove $equiv for \rd_data [13]: success!
+  Trying to prove $equiv for \rd_data [14]: success!
+  Trying to prove $equiv for \rd_data [15]: success!
+  Trying to prove $equiv for \rd_data [16]: success!
+  Trying to prove $equiv for \rd_data [17]: success!
+  Trying to prove $equiv for \rd_data [18]: success!
+  Trying to prove $equiv for \rd_data [19]: success!
+  Trying to prove $equiv for \rd_data [20]: success!
+  Trying to prove $equiv for \rd_data [21]: success!
+  Trying to prove $equiv for \rd_data [22]: success!
+  Trying to prove $equiv for \rd_data [23]: success!
+  Trying to prove $equiv for \rd_data [24]: success!
+  Trying to prove $equiv for \rd_data [25]: success!
+  Trying to prove $equiv for \rd_data [26]: success!
+  Trying to prove $equiv for \rd_data [27]: success!
+  Trying to prove $equiv for \rd_data [28]: success!
+  Trying to prove $equiv for \rd_data [29]: success!
+  Trying to prove $equiv for \rd_data [30]: success!
+  Trying to prove $equiv for \rd_data [31]: success!
+ Grouping SAT models for \rd_gray_sync1:
+  Trying to prove $equiv for \rd_gray_sync1 [0]: failed.
+  Trying to prove $equiv for \rd_gray_sync1 [1]: failed.
+  Trying to prove $equiv for \rd_gray_sync1 [2]: failed.
+ Grouping SAT models for \rd_gray_sync2:
+  Trying to prove $equiv for \rd_gray_sync2 [0]: failed.
+  Trying to prove $equiv for \rd_gray_sync2 [1]: failed.
+  Trying to prove $equiv for \rd_gray_sync2 [2]: failed.
+ Grouping SAT models for \u_read.data_q:
+  Trying to prove $equiv for \u_read.data_q [0]: failed.
+  Trying to prove $equiv for \u_read.data_q [1]: failed.
+  Trying to prove $equiv for \u_read.data_q [2]: failed.
+  Trying to prove $equiv for \u_read.data_q [3]: failed.
+  Trying to prove $equiv for \u_read.data_q [4]: failed.
+  Trying to prove $equiv for \u_read.data_q [5]: failed.
+  Trying to prove $equiv for \u_read.data_q [6]: failed.
+  Trying to prove $equiv for \u_read.data_q [7]: failed.
+  Trying to prove $equiv for \u_read.data_q [8]: failed.
+  Trying to prove $equiv for \u_read.data_q [9]: failed.
+  Trying to prove $equiv for \u_read.data_q [10]: failed.
+  Trying to prove $equiv for \u_read.data_q [11]: failed.
+  Trying to prove $equiv for \u_read.data_q [12]: failed.
+  Trying to prove $equiv for \u_read.data_q [13]: failed.
+  Trying to prove $equiv for \u_read.data_q [14]: failed.
+  Trying to prove $equiv for \u_read.data_q [15]: failed.
+  Trying to prove $equiv for \u_read.data_q [16]: failed.
+  Trying to prove $equiv for \u_read.data_q [17]: failed.
+  Trying to prove $equiv for \u_read.data_q [18]: failed.
+  Trying to prove $equiv for \u_read.data_q [19]: failed.
+  Trying to prove $equiv for \u_read.data_q [20]: failed.
+  Trying to prove $equiv for \u_read.data_q [21]: failed.
+  Trying to prove $equiv for \u_read.data_q [22]: failed.
+  Trying to prove $equiv for \u_read.data_q [23]: failed.
+  Trying to prove $equiv for \u_read.data_q [24]: failed.
+  Trying to prove $equiv for \u_read.data_q [25]: failed.
+  Trying to prove $equiv for \u_read.data_q [26]: failed.
+  Trying to prove $equiv for \u_read.data_q [27]: failed.
+  Trying to prove $equiv for \u_read.data_q [28]: failed.
+  Trying to prove $equiv for \u_read.data_q [29]: failed.
+  Trying to prove $equiv for \u_read.data_q [30]: failed.
+  Trying to prove $equiv for \u_read.data_q [31]: failed.
+ Grouping SAT models for \u_read.head_addr:
+  Trying to prove $equiv for \u_read.head_addr [0]: failed.
+  Trying to prove $equiv for \u_read.head_addr [1]: failed.
+  Trying to prove $equiv for \u_read.head_addr [2]: success!
+  Trying to prove $equiv for \u_read.head_addr [3]: success!
+  Trying to prove $equiv for \u_read.head_addr [4]: success!
+  Trying to prove $equiv for \u_read.head_addr [5]: success!
+  Trying to prove $equiv for \u_read.head_addr [6]: success!
+  Trying to prove $equiv for \u_read.head_addr [7]: success!
+ Grouping SAT models for \u_read.mem_read_addr:
+  Trying to prove $equiv for \u_read.mem_read_addr [0]: failed.
+  Trying to prove $equiv for \u_read.mem_read_addr [1]: failed.
+  Trying to prove $equiv for \u_read.mem_read_addr [2]: success!
+  Trying to prove $equiv for \u_read.mem_read_addr [3]: success!
+  Trying to prove $equiv for \u_read.mem_read_addr [4]: success!
+  Trying to prove $equiv for \u_read.mem_read_addr [5]: success!
+  Trying to prove $equiv for \u_read.mem_read_addr [6]: success!
+  Trying to prove $equiv for \u_read.mem_read_addr [7]: success!
+ Grouping SAT models for \u_read.mem_read_data:
+  Trying to prove $equiv for \u_read.mem_read_data [0]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [1]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [2]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [3]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [4]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [5]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [6]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [7]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [8]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [9]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [10]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [11]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [12]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [13]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [14]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [15]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [16]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [17]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [18]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [19]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [20]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [21]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [22]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [23]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [24]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [25]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [26]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [27]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [28]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [29]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [30]: success!
+  Trying to prove $equiv for \u_read.mem_read_data [31]: success!
+ Grouping SAT models for \u_read.out_data:
+  Trying to prove $equiv for \u_read.out_data [0]: failed.
+  Trying to prove $equiv for \u_read.out_data [1]: failed.
+  Trying to prove $equiv for \u_read.out_data [2]: failed.
+  Trying to prove $equiv for \u_read.out_data [3]: failed.
+  Trying to prove $equiv for \u_read.out_data [4]: failed.
+  Trying to prove $equiv for \u_read.out_data [5]: failed.
+  Trying to prove $equiv for \u_read.out_data [6]: failed.
+  Trying to prove $equiv for \u_read.out_data [7]: failed.
+  Trying to prove $equiv for \u_read.out_data [8]: failed.
+  Trying to prove $equiv for \u_read.out_data [9]: failed.
+  Trying to prove $equiv for \u_read.out_data [10]: failed.
+  Trying to prove $equiv for \u_read.out_data [11]: failed.
+  Trying to prove $equiv for \u_read.out_data [12]: failed.
+  Trying to prove $equiv for \u_read.out_data [13]: failed.
+  Trying to prove $equiv for \u_read.out_data [14]: failed.
+  Trying to prove $equiv for \u_read.out_data [15]: failed.
+  Trying to prove $equiv for \u_read.out_data [16]: failed.
+  Trying to prove $equiv for \u_read.out_data [17]: failed.
+  Trying to prove $equiv for \u_read.out_data [18]: failed.
+  Trying to prove $equiv for \u_read.out_data [19]: failed.
+  Trying to prove $equiv for \u_read.out_data [20]: failed.
+  Trying to prove $equiv for \u_read.out_data [21]: failed.
+  Trying to prove $equiv for \u_read.out_data [22]: failed.
+  Trying to prove $equiv for \u_read.out_data [23]: failed.
+  Trying to prove $equiv for \u_read.out_data [24]: failed.
+  Trying to prove $equiv for \u_read.out_data [25]: failed.
+  Trying to prove $equiv for \u_read.out_data [26]: failed.
+  Trying to prove $equiv for \u_read.out_data [27]: failed.
+  Trying to prove $equiv for \u_read.out_data [28]: failed.
+  Trying to prove $equiv for \u_read.out_data [29]: failed.
+  Trying to prove $equiv for \u_read.out_data [30]: failed.
+  Trying to prove $equiv for \u_read.out_data [31]: failed.
+  Trying to prove $equiv for \u_read.out_ready: success!
+  Trying to prove $equiv for \u_read.out_valid: success!
+  Trying to prove $equiv for \u_read.rd_clk: success!
+  Trying to prove $equiv for \u_read.rd_rst_n: success!
+ Grouping SAT models for \u_read.state:
+  Trying to prove $equiv for \u_read.state [0]: failed.
+  Trying to prove $equiv for \u_read.state [1]: failed.
+  Trying to prove $equiv for \u_read.state [2]: failed.
+ Grouping SAT models for \u_storage.rd_addr:
+  Trying to prove $equiv for \u_storage.rd_addr [0]: failed.
+  Trying to prove $equiv for \u_storage.rd_addr [1]: failed.
+  Trying to prove $equiv for \u_storage.rd_addr [2]: success!
+  Trying to prove $equiv for \u_storage.rd_addr [3]: success!
+  Trying to prove $equiv for \u_storage.rd_addr [4]: success!
+  Trying to prove $equiv for \u_storage.rd_addr [5]: success!
+  Trying to prove $equiv for \u_storage.rd_addr [6]: success!
+  Trying to prove $equiv for \u_storage.rd_addr [7]: success!
+  Trying to prove $equiv for \u_storage.rd_clk: success!
+ Grouping SAT models for \u_storage.rd_data:
+  Trying to prove $equiv for \u_storage.rd_data [0]: success!
+  Trying to prove $equiv for \u_storage.rd_data [1]: success!
+  Trying to prove $equiv for \u_storage.rd_data [2]: success!
+  Trying to prove $equiv for \u_storage.rd_data [3]: success!
+  Trying to prove $equiv for \u_storage.rd_data [4]: success!
+  Trying to prove $equiv for \u_storage.rd_data [5]: success!
+  Trying to prove $equiv for \u_storage.rd_data [6]: success!
+  Trying to prove $equiv for \u_storage.rd_data [7]: success!
+  Trying to prove $equiv for \u_storage.rd_data [8]: success!
+  Trying to prove $equiv for \u_storage.rd_data [9]: success!
+  Trying to prove $equiv for \u_storage.rd_data [10]: success!
+  Trying to prove $equiv for \u_storage.rd_data [11]: success!
+  Trying to prove $equiv for \u_storage.rd_data [12]: success!
+  Trying to prove $equiv for \u_storage.rd_data [13]: success!
+  Trying to prove $equiv for \u_storage.rd_data [14]: success!
+  Trying to prove $equiv for \u_storage.rd_data [15]: success!
+  Trying to prove $equiv for \u_storage.rd_data [16]: success!
+  Trying to prove $equiv for \u_storage.rd_data [17]: success!
+  Trying to prove $equiv for \u_storage.rd_data [18]: success!
+  Trying to prove $equiv for \u_storage.rd_data [19]: success!
+  Trying to prove $equiv for \u_storage.rd_data [20]: success!
+  Trying to prove $equiv for \u_storage.rd_data [21]: success!
+  Trying to prove $equiv for \u_storage.rd_data [22]: success!
+  Trying to prove $equiv for \u_storage.rd_data [23]: success!
+  Trying to prove $equiv for \u_storage.rd_data [24]: success!
+  Trying to prove $equiv for \u_storage.rd_data [25]: success!
+  Trying to prove $equiv for \u_storage.rd_data [26]: success!
+  Trying to prove $equiv for \u_storage.rd_data [27]: success!
+  Trying to prove $equiv for \u_storage.rd_data [28]: success!
+  Trying to prove $equiv for \u_storage.rd_data [29]: success!
+  Trying to prove $equiv for \u_storage.rd_data [30]: success!
+  Trying to prove $equiv for \u_storage.rd_data [31]: success!
+ Grouping SAT models for \u_storage.unused_dout0:
+  Trying to prove $equiv for \u_storage.unused_dout0 [0]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [1]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [2]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [3]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [4]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [5]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [6]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [7]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [8]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [9]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [10]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [11]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [12]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [13]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [14]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [15]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [16]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [17]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [18]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [19]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [20]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [21]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [22]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [23]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [24]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [25]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [26]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [27]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [28]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [29]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [30]: success!
+  Trying to prove $equiv for \u_storage.unused_dout0 [31]: success!
+ Grouping SAT models for \u_storage.wr_addr:
+  Trying to prove $equiv for \u_storage.wr_addr [0]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [1]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [2]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [3]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [4]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [5]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [6]: success!
+  Trying to prove $equiv for \u_storage.wr_addr [7]: success!
+  Trying to prove $equiv for \u_storage.wr_clk: success!
+ Grouping SAT models for \u_storage.wr_data:
+  Trying to prove $equiv for \u_storage.wr_data [0]: success!
+  Trying to prove $equiv for \u_storage.wr_data [1]: success!
+  Trying to prove $equiv for \u_storage.wr_data [2]: success!
+  Trying to prove $equiv for \u_storage.wr_data [3]: success!
+  Trying to prove $equiv for \u_storage.wr_data [4]: success!
+  Trying to prove $equiv for \u_storage.wr_data [5]: success!
+  Trying to prove $equiv for \u_storage.wr_data [6]: success!
+  Trying to prove $equiv for \u_storage.wr_data [7]: success!
+  Trying to prove $equiv for \u_storage.wr_data [8]: success!
+  Trying to prove $equiv for \u_storage.wr_data [9]: success!
+  Trying to prove $equiv for \u_storage.wr_data [10]: success!
+  Trying to prove $equiv for \u_storage.wr_data [11]: success!
+  Trying to prove $equiv for \u_storage.wr_data [12]: success!
+  Trying to prove $equiv for \u_storage.wr_data [13]: success!
+  Trying to prove $equiv for \u_storage.wr_data [14]: success!
+  Trying to prove $equiv for \u_storage.wr_data [15]: success!
+  Trying to prove $equiv for \u_storage.wr_data [16]: success!
+  Trying to prove $equiv for \u_storage.wr_data [17]: success!
+  Trying to prove $equiv for \u_storage.wr_data [18]: success!
+  Trying to prove $equiv for \u_storage.wr_data [19]: success!
+  Trying to prove $equiv for \u_storage.wr_data [20]: success!
+  Trying to prove $equiv for \u_storage.wr_data [21]: success!
+  Trying to prove $equiv for \u_storage.wr_data [22]: success!
+  Trying to prove $equiv for \u_storage.wr_data [23]: success!
+  Trying to prove $equiv for \u_storage.wr_data [24]: success!
+  Trying to prove $equiv for \u_storage.wr_data [25]: success!
+  Trying to prove $equiv for \u_storage.wr_data [26]: success!
+  Trying to prove $equiv for \u_storage.wr_data [27]: success!
+  Trying to prove $equiv for \u_storage.wr_data [28]: success!
+  Trying to prove $equiv for \u_storage.wr_data [29]: success!
+  Trying to prove $equiv for \u_storage.wr_data [30]: success!
+  Trying to prove $equiv for \u_storage.wr_data [31]: success!
+ Grouping SAT models for \wr_addr:
+  Trying to prove $equiv for \wr_addr [0]: success!
+  Trying to prove $equiv for \wr_addr [1]: success!
+ Grouping SAT models for \wr_gray_sync1:
+  Trying to prove $equiv for \wr_gray_sync1 [0]: failed.
+  Trying to prove $equiv for \wr_gray_sync1 [1]: failed.
+  Trying to prove $equiv for \wr_gray_sync1 [2]: failed.
+ Grouping SAT models for \wr_gray_sync2:
+  Trying to prove $equiv for \wr_gray_sync2 [0]: failed.
+  Trying to prove $equiv for \wr_gray_sync2 [1]: failed.
+  Trying to prove $equiv for \wr_gray_sync2 [2]: failed.
+ Grouping SAT models for \wr_publish_gray:
+  Trying to prove $equiv for \wr_publish_gray [0]: success!
+  Trying to prove $equiv for \wr_publish_gray [1]: failed.
+  Trying to prove $equiv for \wr_publish_gray [2]: failed.
+ Grouping SAT models for \wr_reserve_bin:
+  Trying to prove $equiv for \wr_reserve_bin [0]: success!
+  Trying to prove $equiv for \wr_reserve_bin [1]: success!
+  Trying to prove $equiv for \wr_reserve_bin [2]: failed.
+Proved 253 previously unproven $equiv cells.
+
+18. Executing EQUIV_INDUCT pass.
+Found 136 unproven $equiv cells in module equiv:
+  Proving existence of base case for step 1. (10481 clauses over 4271 variables)
+  Proving induction step 1. (22771 clauses over 9107 variables)
+  Proof for induction step failed. Extending to next time step.
+  Proving existence of base case for step 2. (22772 clauses over 9107 variables)
+  Proving induction step 2. (35062 clauses over 13943 variables)
+  Proof for induction step holds. Entire workset of 136 cells proven!
+Proved 136 previously unproven $equiv cells.
+
+19. Executing EQUIV_STATUS pass.
+Found 389 $equiv cells in equiv:
+  Of those cells 389 are proven and 0 are unproven.
+  Equivalence successfully proven!
+
+End of script. Logfile hash: 7ef9fc38fd, CPU: user 0.35s system 0.02s, MEM: 141.59 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 22% 4x read_liberty (0 sec), 20% 1x equiv_simple (0 sec), ...

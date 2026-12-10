@@ -1,0 +1,3226 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `scripts/pipelined_multiplier/equiv_common_gates_w16.ys' --
+
+1. Executing Verilog-2005 frontend: rtl/common/pipelined_multiplier.sv
+Parsing SystemVerilog input from `rtl/common/pipelined_multiplier.sv' to AST representation.
+Generating RTLIL representation for module `\pipelined_multiplier'.
+Successfully finished Verilog frontend.
+Parameter \DATA_WIDTH = 16
+
+2. Executing AST frontend in derive mode using pre-parsed AST for module `\pipelined_multiplier'.
+Parameter \DATA_WIDTH = 16
+Generating RTLIL representation for module `$paramod\pipelined_multiplier\DATA_WIDTH=32'00000000000000000000000000010000'.
+
+3. Executing SYNTH pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1.1. Analyzing design hierarchy..
+Top module:  \pipelined_multiplier
+
+3.1.2. Analyzing design hierarchy..
+Top module:  \pipelined_multiplier
+Removed 0 unused modules.
+
+3.2. Executing PROC pass (convert processes to netlists).
+
+3.2.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.2.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$rtl/common/pipelined_multiplier.sv:38$9 in module pipelined_multiplier.
+Removed a total of 0 dead cases.
+
+3.2.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 2 redundant assignments.
+Promoted 0 assignments to connections.
+
+3.2.4. Executing PROC_INIT pass (extract init attributes).
+
+3.2.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.2.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~3 debug messages>
+
+3.2.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+     1/5: $0\out_valid[0:0]
+     2/5: $0\partial_valid_q[0:0]
+     3/5: $0\partial_high_q[31:0]
+     4/5: $0\partial_low_q[31:0]
+     5/5: $0\product[31:0]
+
+3.2.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.2.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `\pipelined_multiplier.\out_valid' using process `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+  created $dff cell `$procdff$36' with positive edge clock.
+Creating register for signal `\pipelined_multiplier.\product' using process `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+  created $dff cell `$procdff$37' with positive edge clock.
+Creating register for signal `\pipelined_multiplier.\partial_low_q' using process `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+  created $dff cell `$procdff$38' with positive edge clock.
+Creating register for signal `\pipelined_multiplier.\partial_high_q' using process `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+  created $dff cell `$procdff$39' with positive edge clock.
+Creating register for signal `\pipelined_multiplier.\partial_valid_q' using process `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+  created $dff cell `$procdff$40' with positive edge clock.
+
+3.2.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.2.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `\pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+Removing empty process `pipelined_multiplier.$proc$rtl/common/pipelined_multiplier.sv:38$9'.
+Cleaned up 3 empty switches.
+
+3.2.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+<suppressed ~7 debug messages>
+
+3.3. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 1 unused cells and 16 unused wires.
+<suppressed ~2 debug messages>
+
+3.5. Executing CHECK pass (checking for obvious problems).
+Checking module pipelined_multiplier...
+Found and reported 0 problems.
+
+3.6. Executing OPT pass (performing simple optimizations).
+
+3.6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~5 debug messages>
+
+3.6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+3.6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.6.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.6.9. Finished OPT passes. (There is nothing left to do.)
+
+3.7. Executing FSM pass (extract and optimize FSM).
+
+3.7.1. Executing FSM_DETECT pass (finding FSMs in design).
+
+3.7.2. Executing FSM_EXTRACT pass (extracting FSM from design).
+
+3.7.3. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.7.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.7.5. Executing FSM_OPT pass (simple optimizations of FSMs).
+
+3.7.6. Executing FSM_RECODE pass (re-assigning FSM state encoding).
+
+3.7.7. Executing FSM_INFO pass (dumping all available information on FSM cells).
+
+3.7.8. Executing FSM_MAP pass (mapping FSMs to basic logic).
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~5 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.8.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $procdff$40 ($dff) from module pipelined_multiplier (D = \in_valid, Q = \partial_valid_q, rval = 1'0).
+Adding EN signal on $procdff$39 ($dff) from module pipelined_multiplier (D = $mul$rtl/common/pipelined_multiplier.sv:47$12_Y, Q = \partial_high_q).
+Adding EN signal on $procdff$38 ($dff) from module pipelined_multiplier (D = $mul$rtl/common/pipelined_multiplier.sv:46$11_Y, Q = \partial_low_q).
+Adding EN signal on $procdff$37 ($dff) from module pipelined_multiplier (D = $add$rtl/common/pipelined_multiplier.sv:53$14_Y, Q = \product).
+Adding SRST signal on $procdff$36 ($dff) from module pipelined_multiplier (D = \partial_valid_q, Q = \out_valid, rval = 1'0).
+
+3.8.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 8 unused cells and 8 unused wires.
+<suppressed ~9 debug messages>
+
+3.8.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.8.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.8.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+3.8.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+3.8.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+3.8.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.8.16. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.17. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.8.18. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+3.8.19. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.8.20. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.8.21. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.8.22. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.8.23. Finished OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 16 bits (of 32) from port A of cell pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:46$11 ($mul).
+Removed top 24 bits (of 32) from port B of cell pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:46$11 ($mul).
+Removed top 8 bits (of 32) from port Y of cell pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:46$11 ($mul).
+Removed top 16 bits (of 32) from port A of cell pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:47$12 ($mul).
+Removed top 24 bits (of 32) from port B of cell pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:47$12 ($mul).
+Removed top 8 bits (of 32) from port Y of cell pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:47$12 ($mul).
+Removed top 8 bits (of 32) from FF cell pipelined_multiplier.$auto$ff.cc:266:slice$45 ($dffe).
+Removed top 8 bits (of 32) from FF cell pipelined_multiplier.$auto$ff.cc:266:slice$42 ($dffe).
+Removed top 8 bits (of 32) from port A of cell pipelined_multiplier.$add$rtl/common/pipelined_multiplier.sv:53$14 ($add).
+Removed top 8 bits (of 32) from wire pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:46$11_Y.
+Removed top 8 bits (of 32) from wire pipelined_multiplier.$mul$rtl/common/pipelined_multiplier.sv:47$12_Y.
+Removed top 24 bits (of 32) from wire pipelined_multiplier.b_high_extended.
+Removed top 24 bits (of 32) from wire pipelined_multiplier.b_low_extended.
+Removed top 8 bits (of 32) from wire pipelined_multiplier.partial_high_q.
+Removed top 8 bits (of 32) from wire pipelined_multiplier.partial_low_q.
+
+3.10. Executing PEEPOPT pass (run peephole optimizers).
+
+3.11. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 0 unused cells and 6 unused wires.
+<suppressed ~1 debug messages>
+
+3.12. Executing ALUMACC pass (create $alu and $macc cells).
+Extracting $alu and $macc cells in module pipelined_multiplier:
+  creating $macc model for $add$rtl/common/pipelined_multiplier.sv:53$14 ($add).
+  creating $macc model for $mul$rtl/common/pipelined_multiplier.sv:46$11 ($mul).
+  creating $macc model for $mul$rtl/common/pipelined_multiplier.sv:47$12 ($mul).
+  creating $alu model for $macc $add$rtl/common/pipelined_multiplier.sv:53$14.
+  creating $macc cell for $mul$rtl/common/pipelined_multiplier.sv:46$11: $auto$alumacc.cc:365:replace_macc$58
+  creating $macc cell for $mul$rtl/common/pipelined_multiplier.sv:47$12: $auto$alumacc.cc:365:replace_macc$59
+  creating $alu cell for $add$rtl/common/pipelined_multiplier.sv:53$14: $auto$alumacc.cc:495:replace_alu$60
+  created 1 $alu and 2 $macc cells.
+
+3.13. Executing SHARE pass (SAT-based resource sharing).
+
+3.14. Executing OPT pass (performing simple optimizations).
+
+3.14.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.14.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.14.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.14.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+3.14.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.14.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.14.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.14.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.14.9. Finished OPT passes. (There is nothing left to do.)
+
+3.15. Executing MEMORY pass.
+
+3.15.1. Executing OPT_MEM pass (optimize memories).
+Performed a total of 0 transformations.
+
+3.15.2. Executing OPT_MEM_PRIORITY pass (removing unnecessary memory write priority relations).
+Performed a total of 0 transformations.
+
+3.15.3. Executing OPT_MEM_FEEDBACK pass (finding memory read-to-write feedback paths).
+
+3.15.4. Executing MEMORY_BMUX2ROM pass (converting muxes to ROMs).
+
+3.15.5. Executing MEMORY_DFF pass (merging $dff cells to $memrd).
+
+3.15.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.15.7. Executing MEMORY_SHARE pass (consolidating $memrd/$memwr cells).
+
+3.15.8. Executing OPT_MEM_WIDEN pass (optimize memories where all ports are wide).
+Performed a total of 0 transformations.
+
+3.15.9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.15.10. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.17. Executing OPT pass (performing simple optimizations).
+
+3.17.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+<suppressed ~1 debug messages>
+
+3.17.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.17.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.17.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.17.5. Finished fast OPT passes.
+
+3.18. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+3.19. Executing OPT pass (performing simple optimizations).
+
+3.19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+3.19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+3.19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.19.6. Executing OPT_SHARE pass.
+
+3.19.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.19.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+3.19.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.19.10. Finished OPT passes. (There is nothing left to do.)
+
+3.20. Executing TECHMAP pass (map to technology primitives).
+
+3.20.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+3.20.2. Continuing TECHMAP pass.
+Using extmapper maccmap for cells of type $macc_v2.
+  add \a * \b [7:0] (16x8 bits, unsigned)
+Using extmapper simplemap for cells of type $reduce_and.
+  add \a * \b [15:8] (16x8 bits, unsigned)
+Using template $paramod$96a374a77d27fe2a5f65189ccd5c4d82c02f3e0c\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $sdff.
+Using extmapper simplemap for cells of type $dffe.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_fa\WIDTH=32'00000000000000000000000000011000 for cells of type $fa.
+Using template $paramod$e82d3fc1811c5751348a3964470632b35a435fc7\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000011000 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~683 debug messages>
+
+3.21. Executing OPT pass (performing simple optimizations).
+
+3.21.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+<suppressed ~848 debug messages>
+
+3.21.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.21.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.21.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 92 unused cells and 272 unused wires.
+<suppressed ~93 debug messages>
+
+3.21.5. Finished fast OPT passes.
+
+3.22. Executing ABC pass (technology mapping using ABC).
+
+3.22.1. Extracting gate netlist of module `\pipelined_multiplier' to `<abc-temp-dir>/input.blif'..
+Extracted 1555 gates and 1630 wires to a netlist network with 75 inputs and 74 outputs.
+
+3.22.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + dretime 
+ABC: + map 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+3.22.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      236
+ABC RESULTS:            ANDNOT cells:      414
+ABC RESULTS:              NAND cells:       99
+ABC RESULTS:               NOR cells:       98
+ABC RESULTS:               NOT cells:       20
+ABC RESULTS:                OR cells:      179
+ABC RESULTS:             ORNOT cells:       44
+ABC RESULTS:              XNOR cells:      136
+ABC RESULTS:               XOR cells:      349
+ABC RESULTS:        internal signals:     1481
+ABC RESULTS:           input signals:       75
+ABC RESULTS:          output signals:       74
+Removing temp directory.
+
+3.23. Executing OPT pass (performing simple optimizations).
+
+3.23.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+3.23.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+3.23.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+3.23.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 0 unused cells and 379 unused wires.
+<suppressed ~1 debug messages>
+
+3.23.5. Finished fast OPT passes.
+
+3.24. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `pipelined_multiplier'. Setting top module to pipelined_multiplier.
+
+3.24.1. Analyzing design hierarchy..
+Top module:  \pipelined_multiplier
+
+3.24.2. Analyzing design hierarchy..
+Top module:  \pipelined_multiplier
+Removed 0 unused modules.
+
+3.25. Printing statistics.
+
+=== pipelined_multiplier ===
+
+   Number of wires:               1532
+   Number of wire bits:           2052
+   Number of public wires:          13
+   Number of public wire bits:     165
+   Number of ports:                  7
+   Number of port bits:             68
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1657
+     $_ANDNOT_                     414
+     $_AND_                        236
+     $_DFFE_PP_                     80
+     $_NAND_                        99
+     $_NOR_                         98
+     $_NOT_                         20
+     $_ORNOT_                       44
+     $_OR_                         179
+     $_SDFF_PN0_                     2
+     $_XNOR_                       136
+     $_XOR_                        349
+
+3.26. Executing CHECK pass (checking for obvious problems).
+Checking module pipelined_multiplier...
+Found and reported 0 problems.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Executing TECHMAP pass (map to technology primitives).
+
+5.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+5.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~75 debug messages>
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_DFF pass (perform DFF optimizations).
+Adding SRST signal on $auto$ff.cc:266:slice$225 ($_DFF_P_) from module pipelined_multiplier (D = \in_valid, Q = \partial_valid_q, rval = 1'0).
+Adding SRST signal on $auto$ff.cc:266:slice$226 ($_DFF_P_) from module pipelined_multiplier (D = \partial_valid_q, Q = \out_valid, rval = 1'0).
+Adding EN signal on $auto$ff.cc:266:slice$227 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [0], Q = \product [0]).
+Adding EN signal on $auto$ff.cc:266:slice$228 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [1], Q = \product [1]).
+Adding EN signal on $auto$ff.cc:266:slice$229 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [2], Q = \product [2]).
+Adding EN signal on $auto$ff.cc:266:slice$230 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [3], Q = \product [3]).
+Adding EN signal on $auto$ff.cc:266:slice$231 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [4], Q = \product [4]).
+Adding EN signal on $auto$ff.cc:266:slice$232 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [5], Q = \product [5]).
+Adding EN signal on $auto$ff.cc:266:slice$233 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [6], Q = \product [6]).
+Adding EN signal on $auto$ff.cc:266:slice$234 ($_DFF_P_) from module pipelined_multiplier (D = \partial_low_q [7], Q = \product [7]).
+Adding EN signal on $auto$ff.cc:266:slice$235 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.X [0], Q = \product [8]).
+Adding EN signal on $auto$ff.cc:266:slice$236 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [1], Q = \product [9]).
+Adding EN signal on $auto$ff.cc:266:slice$237 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [2], Q = \product [10]).
+Adding EN signal on $auto$ff.cc:266:slice$238 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [3], Q = \product [11]).
+Adding EN signal on $auto$ff.cc:266:slice$239 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [4], Q = \product [12]).
+Adding EN signal on $auto$ff.cc:266:slice$240 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [5], Q = \product [13]).
+Adding EN signal on $auto$ff.cc:266:slice$241 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [6], Q = \product [14]).
+Adding EN signal on $auto$ff.cc:266:slice$242 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [7], Q = \product [15]).
+Adding EN signal on $auto$ff.cc:266:slice$243 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [8], Q = \product [16]).
+Adding EN signal on $auto$ff.cc:266:slice$244 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [9], Q = \product [17]).
+Adding EN signal on $auto$ff.cc:266:slice$245 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [10], Q = \product [18]).
+Adding EN signal on $auto$ff.cc:266:slice$246 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [11], Q = \product [19]).
+Adding EN signal on $auto$ff.cc:266:slice$247 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [12], Q = \product [20]).
+Adding EN signal on $auto$ff.cc:266:slice$248 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [13], Q = \product [21]).
+Adding EN signal on $auto$ff.cc:266:slice$249 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [14], Q = \product [22]).
+Adding EN signal on $auto$ff.cc:266:slice$250 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [15], Q = \product [23]).
+Adding EN signal on $auto$ff.cc:266:slice$251 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [16], Q = \product [24]).
+Adding EN signal on $auto$ff.cc:266:slice$252 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [17], Q = \product [25]).
+Adding EN signal on $auto$ff.cc:266:slice$253 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [18], Q = \product [26]).
+Adding EN signal on $auto$ff.cc:266:slice$254 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [19], Q = \product [27]).
+Adding EN signal on $auto$ff.cc:266:slice$255 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [20], Q = \product [28]).
+Adding EN signal on $auto$ff.cc:266:slice$256 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [21], Q = \product [29]).
+Adding EN signal on $auto$ff.cc:266:slice$257 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [22], Q = \product [30]).
+Adding EN signal on $auto$ff.cc:266:slice$258 ($_DFF_P_) from module pipelined_multiplier (D = $auto$alumacc.cc:495:replace_alu$60.Y [23], Q = \product [31]).
+Adding EN signal on $auto$ff.cc:266:slice$259 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$158.A [0], Q = \partial_low_q [0]).
+Adding EN signal on $auto$ff.cc:266:slice$260 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$158.Y [1], Q = \partial_low_q [1]).
+Adding EN signal on $auto$ff.cc:266:slice$261 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$164.Y [2], Q = \partial_low_q [2]).
+Adding EN signal on $auto$ff.cc:266:slice$262 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$170.Y [3], Q = \partial_low_q [3]).
+Adding EN signal on $auto$ff.cc:266:slice$263 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$173.Y [4], Q = \partial_low_q [4]).
+Adding EN signal on $auto$ff.cc:266:slice$264 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.X [5], Q = \partial_low_q [5]).
+Adding EN signal on $auto$ff.cc:266:slice$265 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [6], Q = \partial_low_q [6]).
+Adding EN signal on $auto$ff.cc:266:slice$266 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [7], Q = \partial_low_q [7]).
+Adding EN signal on $auto$ff.cc:266:slice$267 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [8], Q = \partial_low_q [8]).
+Adding EN signal on $auto$ff.cc:266:slice$268 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [9], Q = \partial_low_q [9]).
+Adding EN signal on $auto$ff.cc:266:slice$269 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [10], Q = \partial_low_q [10]).
+Adding EN signal on $auto$ff.cc:266:slice$270 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [11], Q = \partial_low_q [11]).
+Adding EN signal on $auto$ff.cc:266:slice$271 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [12], Q = \partial_low_q [12]).
+Adding EN signal on $auto$ff.cc:266:slice$272 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [13], Q = \partial_low_q [13]).
+Adding EN signal on $auto$ff.cc:266:slice$273 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [14], Q = \partial_low_q [14]).
+Adding EN signal on $auto$ff.cc:266:slice$274 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [15], Q = \partial_low_q [15]).
+Adding EN signal on $auto$ff.cc:266:slice$275 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [16], Q = \partial_low_q [16]).
+Adding EN signal on $auto$ff.cc:266:slice$276 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [17], Q = \partial_low_q [17]).
+Adding EN signal on $auto$ff.cc:266:slice$277 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [18], Q = \partial_low_q [18]).
+Adding EN signal on $auto$ff.cc:266:slice$278 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [19], Q = \partial_low_q [19]).
+Adding EN signal on $auto$ff.cc:266:slice$279 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [20], Q = \partial_low_q [20]).
+Adding EN signal on $auto$ff.cc:266:slice$280 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [21], Q = \partial_low_q [21]).
+Adding EN signal on $auto$ff.cc:266:slice$281 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [22], Q = \partial_low_q [22]).
+Adding EN signal on $auto$ff.cc:266:slice$282 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$174.Y [23], Q = \partial_low_q [23]).
+Adding EN signal on $auto$ff.cc:266:slice$283 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$198.A [0], Q = \partial_high_q [0]).
+Adding EN signal on $auto$ff.cc:266:slice$284 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$198.Y [1], Q = \partial_high_q [1]).
+Adding EN signal on $auto$ff.cc:266:slice$285 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$204.Y [2], Q = \partial_high_q [2]).
+Adding EN signal on $auto$ff.cc:266:slice$286 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$210.Y [3], Q = \partial_high_q [3]).
+Adding EN signal on $auto$ff.cc:266:slice$287 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:114:fulladd$213.Y [4], Q = \partial_high_q [4]).
+Adding EN signal on $auto$ff.cc:266:slice$288 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.X [5], Q = \partial_high_q [5]).
+Adding EN signal on $auto$ff.cc:266:slice$289 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [6], Q = \partial_high_q [6]).
+Adding EN signal on $auto$ff.cc:266:slice$290 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [7], Q = \partial_high_q [7]).
+Adding EN signal on $auto$ff.cc:266:slice$291 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [8], Q = \partial_high_q [8]).
+Adding EN signal on $auto$ff.cc:266:slice$292 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [9], Q = \partial_high_q [9]).
+Adding EN signal on $auto$ff.cc:266:slice$293 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [10], Q = \partial_high_q [10]).
+Adding EN signal on $auto$ff.cc:266:slice$294 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [11], Q = \partial_high_q [11]).
+Adding EN signal on $auto$ff.cc:266:slice$295 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [12], Q = \partial_high_q [12]).
+Adding EN signal on $auto$ff.cc:266:slice$296 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [13], Q = \partial_high_q [13]).
+Adding EN signal on $auto$ff.cc:266:slice$297 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [14], Q = \partial_high_q [14]).
+Adding EN signal on $auto$ff.cc:266:slice$298 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [15], Q = \partial_high_q [15]).
+Adding EN signal on $auto$ff.cc:266:slice$299 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [16], Q = \partial_high_q [16]).
+Adding EN signal on $auto$ff.cc:266:slice$300 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [17], Q = \partial_high_q [17]).
+Adding EN signal on $auto$ff.cc:266:slice$301 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [18], Q = \partial_high_q [18]).
+Adding EN signal on $auto$ff.cc:266:slice$302 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [19], Q = \partial_high_q [19]).
+Adding EN signal on $auto$ff.cc:266:slice$303 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [20], Q = \partial_high_q [20]).
+Adding EN signal on $auto$ff.cc:266:slice$304 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [21], Q = \partial_high_q [21]).
+Adding EN signal on $auto$ff.cc:266:slice$305 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [22], Q = \partial_high_q [22]).
+Adding EN signal on $auto$ff.cc:266:slice$306 ($_DFF_P_) from module pipelined_multiplier (D = $auto$maccmap.cc:240:synth$214.Y [23], Q = \partial_high_q [23]).
+
+6.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 82 unused cells and 82 unused wires.
+<suppressed ~83 debug messages>
+
+6.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+6.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+6.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+6.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+6.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+6.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+6.16. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing CHECK pass (checking for obvious problems).
+Checking module pipelined_multiplier...
+Found and reported 0 problems.
+
+8. Executing ABC pass (technology mapping using ABC).
+
+8.1. Extracting gate netlist of module `\pipelined_multiplier' to `<abc-temp-dir>/input.blif'..
+Extracted 1575 gates and 1650 wires to a netlist network with 75 inputs and 74 outputs.
+
+8.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+8.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      740
+ABC RESULTS:               MUX cells:        2
+ABC RESULTS:               NOT cells:        6
+ABC RESULTS:                OR cells:      241
+ABC RESULTS:               XOR cells:      477
+ABC RESULTS:        internal signals:     1501
+ABC RESULTS:           input signals:       75
+ABC RESULTS:          output signals:       74
+Removing temp directory.
+
+9. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 0 unused cells and 1650 unused wires.
+<suppressed ~1 debug messages>
+
+10. Executing CHECK pass (checking for obvious problems).
+Checking module pipelined_multiplier...
+Found and reported 0 problems.
+
+11. Executing Liberty frontend: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Ignoring cell sky130_fd_sc_hd__dlclkp_1 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__dlclkp_2 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__dlclkp_4 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_1 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_2 with missing function on output GCLK.
+Ignoring cell sky130_fd_sc_hd__sdlclkp_4 with missing function on output GCLK.
+Imported 422 cell types from liberty file.
+
+12. Executing Verilog-2005 frontend: build/pipelined_multiplier/m0/sky130_restricted/w16.v
+Parsing Verilog input from `build/pipelined_multiplier/m0/sky130_restricted/w16.v' to AST representation.
+Generating RTLIL representation for module `\pipelined_multiplier'.
+Successfully finished Verilog frontend.
+
+13. Executing HIERARCHY pass (managing design hierarchy).
+
+13.1. Analyzing design hierarchy..
+Top module:  \pipelined_multiplier
+Used module:     \sky130_fd_sc_hd__dfxtp_2
+Used module:     \sky130_fd_sc_hd__a31oi_2
+Used module:     \sky130_fd_sc_hd__o21bai_2
+Used module:     \sky130_fd_sc_hd__nor2_2
+Used module:     \sky130_fd_sc_hd__a31o_2
+Used module:     \sky130_fd_sc_hd__a21o_2
+Used module:     \sky130_fd_sc_hd__or3b_2
+Used module:     \sky130_fd_sc_hd__xnor2_2
+Used module:     \sky130_fd_sc_hd__and2_2
+Used module:     \sky130_fd_sc_hd__a2bb2o_2
+Used module:     \sky130_fd_sc_hd__a21oi_2
+Used module:     \sky130_fd_sc_hd__inv_2
+Used module:     \sky130_fd_sc_hd__and2b_2
+Used module:     \sky130_fd_sc_hd__nand2_2
+Used module:     \sky130_fd_sc_hd__a22o_2
+Used module:     \sky130_fd_sc_hd__or2_2
+Used module:     \sky130_fd_sc_hd__o2bb2a_2
+Used module:     \sky130_fd_sc_hd__o21ai_2
+Used module:     \sky130_fd_sc_hd__or3_2
+Used module:     \sky130_fd_sc_hd__and3_2
+Used module:     \sky130_fd_sc_hd__xor2_2
+Used module:     \sky130_fd_sc_hd__mux2_1
+Used module:     \sky130_fd_sc_hd__o21ba_2
+Used module:     \sky130_fd_sc_hd__a22oi_2
+Used module:     \sky130_fd_sc_hd__and4_2
+Used module:     \sky130_fd_sc_hd__o2111ai_2
+Used module:     \sky130_fd_sc_hd__a211o_2
+Used module:     \sky130_fd_sc_hd__and3b_2
+Used module:     \sky130_fd_sc_hd__o211ai_2
+Used module:     \sky130_fd_sc_hd__nand3_2
+Used module:     \sky130_fd_sc_hd__o31ai_2
+Used module:     \sky130_fd_sc_hd__o21a_2
+Used module:     \sky130_fd_sc_hd__nor3_2
+Used module:     \sky130_fd_sc_hd__and4b_2
+Used module:     \sky130_fd_sc_hd__o211a_2
+Used module:     \sky130_fd_sc_hd__a211oi_2
+Used module:     \sky130_fd_sc_hd__nand4_2
+Used module:     \sky130_fd_sc_hd__a21bo_2
+Used module:     \sky130_fd_sc_hd__o22a_2
+Used module:     \sky130_fd_sc_hd__a21boi_2
+Used module:     \sky130_fd_sc_hd__nand2b_2
+Used module:     \sky130_fd_sc_hd__and4bb_2
+
+13.2. Analyzing design hierarchy..
+Top module:  \pipelined_multiplier
+Used module:     \sky130_fd_sc_hd__dfxtp_2
+Used module:     \sky130_fd_sc_hd__a31oi_2
+Used module:     \sky130_fd_sc_hd__o21bai_2
+Used module:     \sky130_fd_sc_hd__nor2_2
+Used module:     \sky130_fd_sc_hd__a31o_2
+Used module:     \sky130_fd_sc_hd__a21o_2
+Used module:     \sky130_fd_sc_hd__or3b_2
+Used module:     \sky130_fd_sc_hd__xnor2_2
+Used module:     \sky130_fd_sc_hd__and2_2
+Used module:     \sky130_fd_sc_hd__a2bb2o_2
+Used module:     \sky130_fd_sc_hd__a21oi_2
+Used module:     \sky130_fd_sc_hd__inv_2
+Used module:     \sky130_fd_sc_hd__and2b_2
+Used module:     \sky130_fd_sc_hd__nand2_2
+Used module:     \sky130_fd_sc_hd__a22o_2
+Used module:     \sky130_fd_sc_hd__or2_2
+Used module:     \sky130_fd_sc_hd__o2bb2a_2
+Used module:     \sky130_fd_sc_hd__o21ai_2
+Used module:     \sky130_fd_sc_hd__or3_2
+Used module:     \sky130_fd_sc_hd__and3_2
+Used module:     \sky130_fd_sc_hd__xor2_2
+Used module:     \sky130_fd_sc_hd__mux2_1
+Used module:     \sky130_fd_sc_hd__o21ba_2
+Used module:     \sky130_fd_sc_hd__a22oi_2
+Used module:     \sky130_fd_sc_hd__and4_2
+Used module:     \sky130_fd_sc_hd__o2111ai_2
+Used module:     \sky130_fd_sc_hd__a211o_2
+Used module:     \sky130_fd_sc_hd__and3b_2
+Used module:     \sky130_fd_sc_hd__o211ai_2
+Used module:     \sky130_fd_sc_hd__nand3_2
+Used module:     \sky130_fd_sc_hd__o31ai_2
+Used module:     \sky130_fd_sc_hd__o21a_2
+Used module:     \sky130_fd_sc_hd__nor3_2
+Used module:     \sky130_fd_sc_hd__and4b_2
+Used module:     \sky130_fd_sc_hd__o211a_2
+Used module:     \sky130_fd_sc_hd__a211oi_2
+Used module:     \sky130_fd_sc_hd__nand4_2
+Used module:     \sky130_fd_sc_hd__a21bo_2
+Used module:     \sky130_fd_sc_hd__o22a_2
+Used module:     \sky130_fd_sc_hd__a21boi_2
+Used module:     \sky130_fd_sc_hd__nand2b_2
+Used module:     \sky130_fd_sc_hd__and4bb_2
+Removing unused module `\sky130_fd_sc_hd__xor3_4'.
+Removing unused module `\sky130_fd_sc_hd__xor3_2'.
+Removing unused module `\sky130_fd_sc_hd__xor3_1'.
+Removing unused module `\sky130_fd_sc_hd__xor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xor2_1'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_2'.
+Removing unused module `\sky130_fd_sc_hd__xnor3_1'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_4'.
+Removing unused module `\sky130_fd_sc_hd__xnor2_1'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sedfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sedfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfstp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfsbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbp_1'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__sdfbbn_1'.
+Removing unused module `\sky130_fd_sc_hd__probec_p_8'.
+Removing unused module `\sky130_fd_sc_hd__probe_p_8'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__or4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__or4b_4'.
+Removing unused module `\sky130_fd_sc_hd__or4b_2'.
+Removing unused module `\sky130_fd_sc_hd__or4b_1'.
+Removing unused module `\sky130_fd_sc_hd__or4_4'.
+Removing unused module `\sky130_fd_sc_hd__or4_2'.
+Removing unused module `\sky130_fd_sc_hd__or4_1'.
+Removing unused module `\sky130_fd_sc_hd__or3b_4'.
+Removing unused module `\sky130_fd_sc_hd__or3b_1'.
+Removing unused module `\sky130_fd_sc_hd__or3_4'.
+Removing unused module `\sky130_fd_sc_hd__or3_1'.
+Removing unused module `\sky130_fd_sc_hd__or2b_4'.
+Removing unused module `\sky130_fd_sc_hd__or2b_2'.
+Removing unused module `\sky130_fd_sc_hd__or2b_1'.
+Removing unused module `\sky130_fd_sc_hd__or2_4'.
+Removing unused module `\sky130_fd_sc_hd__or2_1'.
+Removing unused module `\sky130_fd_sc_hd__or2_0'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o41ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o41a_4'.
+Removing unused module `\sky130_fd_sc_hd__o41a_2'.
+Removing unused module `\sky130_fd_sc_hd__o41a_1'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o32ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o32a_4'.
+Removing unused module `\sky130_fd_sc_hd__o32a_2'.
+Removing unused module `\sky130_fd_sc_hd__o32a_1'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o31ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o31a_4'.
+Removing unused module `\sky130_fd_sc_hd__o31a_2'.
+Removing unused module `\sky130_fd_sc_hd__o31a_1'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o311ai_0'.
+Removing unused module `\sky130_fd_sc_hd__o311a_4'.
+Removing unused module `\sky130_fd_sc_hd__o311a_2'.
+Removing unused module `\sky130_fd_sc_hd__o311a_1'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2bb2a_1'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o22ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o22a_4'.
+Removing unused module `\sky130_fd_sc_hd__o22a_1'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_2'.
+Removing unused module `\sky130_fd_sc_hd__o221ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o221a_4'.
+Removing unused module `\sky130_fd_sc_hd__o221a_2'.
+Removing unused module `\sky130_fd_sc_hd__o221a_1'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21bai_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ba_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o21ai_0'.
+Removing unused module `\sky130_fd_sc_hd__o21a_4'.
+Removing unused module `\sky130_fd_sc_hd__o21a_1'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o211ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o211a_4'.
+Removing unused module `\sky130_fd_sc_hd__o211a_1'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111ai_1'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_4'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_2'.
+Removing unused module `\sky130_fd_sc_hd__o2111a_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor4_4'.
+Removing unused module `\sky130_fd_sc_hd__nor4_2'.
+Removing unused module `\sky130_fd_sc_hd__nor4_1'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor3b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor3_4'.
+Removing unused module `\sky130_fd_sc_hd__nor3_1'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_2'.
+Removing unused module `\sky130_fd_sc_hd__nor2b_1'.
+Removing unused module `\sky130_fd_sc_hd__nor2_8'.
+Removing unused module `\sky130_fd_sc_hd__nor2_4'.
+Removing unused module `\sky130_fd_sc_hd__nor2_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand4b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand4_4'.
+Removing unused module `\sky130_fd_sc_hd__nand4_1'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_2'.
+Removing unused module `\sky130_fd_sc_hd__nand3b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand3_4'.
+Removing unused module `\sky130_fd_sc_hd__nand3_1'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2b_1'.
+Removing unused module `\sky130_fd_sc_hd__nand2_8'.
+Removing unused module `\sky130_fd_sc_hd__nand2_4'.
+Removing unused module `\sky130_fd_sc_hd__nand2_1'.
+Removing unused module `\sky130_fd_sc_hd__mux4_4'.
+Removing unused module `\sky130_fd_sc_hd__mux4_2'.
+Removing unused module `\sky130_fd_sc_hd__mux4_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_2'.
+Removing unused module `\sky130_fd_sc_hd__mux2i_1'.
+Removing unused module `\sky130_fd_sc_hd__mux2_8'.
+Removing unused module `\sky130_fd_sc_hd__mux2_4'.
+Removing unused module `\sky130_fd_sc_hd__mux2_2'.
+Removing unused module `\sky130_fd_sc_hd__maj3_4'.
+Removing unused module `\sky130_fd_sc_hd__maj3_2'.
+Removing unused module `\sky130_fd_sc_hd__maj3_1'.
+Removing unused module `\sky130_fd_sc_hd__macro_sparecell'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrckapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_isobufsrc_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputisolatch_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1p_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso1n_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0p_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_inputiso0n_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_6'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_3'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_decapkapwr_12'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkinvkapwr_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_8'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_4'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_2'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_16'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_clkbufkapwr_1'.
+Removing unused module `\sky130_fd_sc_hd__lpflow_bleeder_1'.
+Removing unused module `\sky130_fd_sc_hd__inv_8'.
+Removing unused module `\sky130_fd_sc_hd__inv_6'.
+Removing unused module `\sky130_fd_sc_hd__inv_4'.
+Removing unused module `\sky130_fd_sc_hd__inv_16'.
+Removing unused module `\sky130_fd_sc_hd__inv_12'.
+Removing unused module `\sky130_fd_sc_hd__inv_1'.
+Removing unused module `\sky130_fd_sc_hd__ha_4'.
+Removing unused module `\sky130_fd_sc_hd__ha_2'.
+Removing unused module `\sky130_fd_sc_hd__ha_1'.
+Removing unused module `\sky130_fd_sc_hd__fahcon_1'.
+Removing unused module `\sky130_fd_sc_hd__fahcin_1'.
+Removing unused module `\sky130_fd_sc_hd__fah_1'.
+Removing unused module `\sky130_fd_sc_hd__fa_4'.
+Removing unused module `\sky130_fd_sc_hd__fa_2'.
+Removing unused module `\sky130_fd_sc_hd__fa_1'.
+Removing unused module `\sky130_fd_sc_hd__einvp_8'.
+Removing unused module `\sky130_fd_sc_hd__einvp_4'.
+Removing unused module `\sky130_fd_sc_hd__einvp_2'.
+Removing unused module `\sky130_fd_sc_hd__einvp_1'.
+Removing unused module `\sky130_fd_sc_hd__einvn_8'.
+Removing unused module `\sky130_fd_sc_hd__einvn_4'.
+Removing unused module `\sky130_fd_sc_hd__einvn_2'.
+Removing unused module `\sky130_fd_sc_hd__einvn_1'.
+Removing unused module `\sky130_fd_sc_hd__einvn_0'.
+Removing unused module `\sky130_fd_sc_hd__edfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__edfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_8'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_4'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_2'.
+Removing unused module `\sky130_fd_sc_hd__ebufn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s6s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s4s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlymetal6s2s_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd3_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd2_1'.
+Removing unused module `\sky130_fd_sc_hd__dlygate4sd1_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlxbn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_4'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dlrbn_1'.
+Removing unused module `\sky130_fd_sc_hd__diode_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfxtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfxbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfstp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfsbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_4'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrtp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrtn_1'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_2'.
+Removing unused module `\sky130_fd_sc_hd__dfrbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfbbp_1'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_2'.
+Removing unused module `\sky130_fd_sc_hd__dfbbn_1'.
+Removing unused module `\sky130_fd_sc_hd__decap_8'.
+Removing unused module `\sky130_fd_sc_hd__decap_6'.
+Removing unused module `\sky130_fd_sc_hd__decap_4'.
+Removing unused module `\sky130_fd_sc_hd__decap_3'.
+Removing unused module `\sky130_fd_sc_hd__decap_12'.
+Removing unused module `\sky130_fd_sc_hd__conb_1'.
+Removing unused module `\sky130_fd_sc_hd__clkinvlp_4'.
+Removing unused module `\sky130_fd_sc_hd__clkinvlp_2'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_8'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_4'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_2'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_16'.
+Removing unused module `\sky130_fd_sc_hd__clkinv_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s50_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s50_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s25_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s18_1'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15_2'.
+Removing unused module `\sky130_fd_sc_hd__clkdlybuf4s15_1'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_4'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_2'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__clkbuf_1'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_8'.
+Removing unused module `\sky130_fd_sc_hd__bufinv_16'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_8'.
+Removing unused module `\sky130_fd_sc_hd__bufbuf_16'.
+Removing unused module `\sky130_fd_sc_hd__buf_8'.
+Removing unused module `\sky130_fd_sc_hd__buf_6'.
+Removing unused module `\sky130_fd_sc_hd__buf_4'.
+Removing unused module `\sky130_fd_sc_hd__buf_2'.
+Removing unused module `\sky130_fd_sc_hd__buf_16'.
+Removing unused module `\sky130_fd_sc_hd__buf_12'.
+Removing unused module `\sky130_fd_sc_hd__buf_1'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_4'.
+Removing unused module `\sky130_fd_sc_hd__and4bb_1'.
+Removing unused module `\sky130_fd_sc_hd__and4b_4'.
+Removing unused module `\sky130_fd_sc_hd__and4b_1'.
+Removing unused module `\sky130_fd_sc_hd__and4_4'.
+Removing unused module `\sky130_fd_sc_hd__and4_1'.
+Removing unused module `\sky130_fd_sc_hd__and3b_4'.
+Removing unused module `\sky130_fd_sc_hd__and3b_1'.
+Removing unused module `\sky130_fd_sc_hd__and3_4'.
+Removing unused module `\sky130_fd_sc_hd__and3_1'.
+Removing unused module `\sky130_fd_sc_hd__and2b_4'.
+Removing unused module `\sky130_fd_sc_hd__and2b_1'.
+Removing unused module `\sky130_fd_sc_hd__and2_4'.
+Removing unused module `\sky130_fd_sc_hd__and2_1'.
+Removing unused module `\sky130_fd_sc_hd__and2_0'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a41oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a41o_4'.
+Removing unused module `\sky130_fd_sc_hd__a41o_2'.
+Removing unused module `\sky130_fd_sc_hd__a41o_1'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a32oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a32o_4'.
+Removing unused module `\sky130_fd_sc_hd__a32o_2'.
+Removing unused module `\sky130_fd_sc_hd__a32o_1'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a31oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a31o_4'.
+Removing unused module `\sky130_fd_sc_hd__a31o_1'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a311oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a311o_4'.
+Removing unused module `\sky130_fd_sc_hd__a311o_2'.
+Removing unused module `\sky130_fd_sc_hd__a311o_1'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2bb2o_1'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a22oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a22o_4'.
+Removing unused module `\sky130_fd_sc_hd__a22o_1'.
+Removing unused module `\sky130_fd_sc_hd__a222oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a221oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a221o_4'.
+Removing unused module `\sky130_fd_sc_hd__a221o_2'.
+Removing unused module `\sky130_fd_sc_hd__a221o_1'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a21o_4'.
+Removing unused module `\sky130_fd_sc_hd__a21o_1'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_4'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_1'.
+Removing unused module `\sky130_fd_sc_hd__a21boi_0'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_4'.
+Removing unused module `\sky130_fd_sc_hd__a21bo_1'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a211oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a211o_4'.
+Removing unused module `\sky130_fd_sc_hd__a211o_1'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_1'.
+Removing unused module `\sky130_fd_sc_hd__a2111oi_0'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_4'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_2'.
+Removing unused module `\sky130_fd_sc_hd__a2111o_1'.
+Removed 380 unused modules.
+
+14. Executing PROC pass (convert processes to netlists).
+
+14.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed a total of 0 dead cases.
+
+14.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 0 assignments to connections.
+
+14.4. Executing PROC_INIT pass (extract init attributes).
+
+14.5. Executing PROC_ARST pass (detect async resets in processes).
+
+14.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+
+14.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+
+14.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+14.9. Executing PROC_DFF pass (convert process syncs to FFs).
+
+14.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+14.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+14.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module sky130_fd_sc_hd__or3b_2.
+Optimizing module pipelined_multiplier.
+Optimizing module sky130_fd_sc_hd__a2bb2o_2.
+Optimizing module sky130_fd_sc_hd__and2b_2.
+Optimizing module sky130_fd_sc_hd__o211ai_2.
+Optimizing module sky130_fd_sc_hd__a22oi_2.
+Optimizing module sky130_fd_sc_hd__o21bai_2.
+Optimizing module sky130_fd_sc_hd__and2_2.
+Optimizing module sky130_fd_sc_hd__a22o_2.
+Optimizing module sky130_fd_sc_hd__o22a_2.
+Optimizing module sky130_fd_sc_hd__o211a_2.
+Optimizing module sky130_fd_sc_hd__inv_2.
+Optimizing module sky130_fd_sc_hd__o31ai_2.
+Optimizing module sky130_fd_sc_hd__o21ba_2.
+Optimizing module sky130_fd_sc_hd__nand4_2.
+Optimizing module sky130_fd_sc_hd__o2111ai_2.
+Optimizing module sky130_fd_sc_hd__dfxtp_2.
+Optimizing module sky130_fd_sc_hd__mux2_1.
+Optimizing module sky130_fd_sc_hd__a21oi_2.
+Optimizing module sky130_fd_sc_hd__xnor2_2.
+Optimizing module sky130_fd_sc_hd__nor3_2.
+Optimizing module sky130_fd_sc_hd__a21o_2.
+Optimizing module sky130_fd_sc_hd__o2bb2a_2.
+Optimizing module sky130_fd_sc_hd__o21ai_2.
+Optimizing module sky130_fd_sc_hd__a21boi_2.
+Optimizing module sky130_fd_sc_hd__and4bb_2.
+Optimizing module sky130_fd_sc_hd__nand3_2.
+Optimizing module sky130_fd_sc_hd__a31oi_2.
+Optimizing module sky130_fd_sc_hd__a21bo_2.
+Optimizing module sky130_fd_sc_hd__or3_2.
+Optimizing module sky130_fd_sc_hd__and4b_2.
+Optimizing module sky130_fd_sc_hd__a211oi_2.
+Optimizing module sky130_fd_sc_hd__a31o_2.
+Optimizing module sky130_fd_sc_hd__or2_2.
+Optimizing module sky130_fd_sc_hd__a211o_2.
+Optimizing module sky130_fd_sc_hd__nand2b_2.
+Optimizing module sky130_fd_sc_hd__and4_2.
+Optimizing module sky130_fd_sc_hd__xor2_2.
+Optimizing module sky130_fd_sc_hd__o21a_2.
+Optimizing module sky130_fd_sc_hd__and3b_2.
+Optimizing module sky130_fd_sc_hd__nor2_2.
+Optimizing module sky130_fd_sc_hd__nand2_2.
+Optimizing module sky130_fd_sc_hd__and3_2.
+
+15. Executing FLATTEN pass (flatten design).
+Deleting now unused module sky130_fd_sc_hd__or3b_2.
+Deleting now unused module sky130_fd_sc_hd__a2bb2o_2.
+Deleting now unused module sky130_fd_sc_hd__and2b_2.
+Deleting now unused module sky130_fd_sc_hd__o211ai_2.
+Deleting now unused module sky130_fd_sc_hd__a22oi_2.
+Deleting now unused module sky130_fd_sc_hd__o21bai_2.
+Deleting now unused module sky130_fd_sc_hd__and2_2.
+Deleting now unused module sky130_fd_sc_hd__a22o_2.
+Deleting now unused module sky130_fd_sc_hd__o22a_2.
+Deleting now unused module sky130_fd_sc_hd__o211a_2.
+Deleting now unused module sky130_fd_sc_hd__inv_2.
+Deleting now unused module sky130_fd_sc_hd__o31ai_2.
+Deleting now unused module sky130_fd_sc_hd__o21ba_2.
+Deleting now unused module sky130_fd_sc_hd__nand4_2.
+Deleting now unused module sky130_fd_sc_hd__o2111ai_2.
+Deleting now unused module sky130_fd_sc_hd__dfxtp_2.
+Deleting now unused module sky130_fd_sc_hd__mux2_1.
+Deleting now unused module sky130_fd_sc_hd__a21oi_2.
+Deleting now unused module sky130_fd_sc_hd__xnor2_2.
+Deleting now unused module sky130_fd_sc_hd__nor3_2.
+Deleting now unused module sky130_fd_sc_hd__a21o_2.
+Deleting now unused module sky130_fd_sc_hd__o2bb2a_2.
+Deleting now unused module sky130_fd_sc_hd__o21ai_2.
+Deleting now unused module sky130_fd_sc_hd__a21boi_2.
+Deleting now unused module sky130_fd_sc_hd__and4bb_2.
+Deleting now unused module sky130_fd_sc_hd__nand3_2.
+Deleting now unused module sky130_fd_sc_hd__a31oi_2.
+Deleting now unused module sky130_fd_sc_hd__a21bo_2.
+Deleting now unused module sky130_fd_sc_hd__or3_2.
+Deleting now unused module sky130_fd_sc_hd__and4b_2.
+Deleting now unused module sky130_fd_sc_hd__a211oi_2.
+Deleting now unused module sky130_fd_sc_hd__a31o_2.
+Deleting now unused module sky130_fd_sc_hd__or2_2.
+Deleting now unused module sky130_fd_sc_hd__a211o_2.
+Deleting now unused module sky130_fd_sc_hd__nand2b_2.
+Deleting now unused module sky130_fd_sc_hd__and4_2.
+Deleting now unused module sky130_fd_sc_hd__xor2_2.
+Deleting now unused module sky130_fd_sc_hd__o21a_2.
+Deleting now unused module sky130_fd_sc_hd__and3b_2.
+Deleting now unused module sky130_fd_sc_hd__nor2_2.
+Deleting now unused module sky130_fd_sc_hd__nand2_2.
+Deleting now unused module sky130_fd_sc_hd__and3_2.
+<suppressed ~1494 debug messages>
+
+16. Executing OPT pass (performing simple optimizations).
+
+16.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+<suppressed ~71 debug messages>
+
+16.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+<suppressed ~2973 debug messages>
+Removed a total of 991 cells.
+
+16.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+16.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+16.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+16.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+16.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 46 unused cells and 3930 unused wires.
+<suppressed ~91 debug messages>
+
+16.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+16.9. Rerunning OPT passes. (Maybe there is more to do..)
+
+16.10. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+16.11. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+16.12. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+16.13. Executing OPT_DFF pass (perform DFF optimizations).
+
+16.14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+16.15. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+16.16. Finished OPT passes. (There is nothing left to do.)
+
+17. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+18. Executing TECHMAP pass (map to technology primitives).
+
+18.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+18.2. Continuing TECHMAP pass.
+No more expansions possible.
+<suppressed ~75 debug messages>
+
+19. Executing OPT pass (performing simple optimizations).
+
+19.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+19.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+19.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \pipelined_multiplier..
+  Creating internal representation of mux trees.
+  No muxes found in this module.
+Removed 0 multiplexer ports.
+
+19.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \pipelined_multiplier.
+Performed a total of 0 changes.
+
+19.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\pipelined_multiplier'.
+Removed a total of 0 cells.
+
+19.6. Executing OPT_DFF pass (perform DFF optimizations).
+
+19.7. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+
+19.8. Executing OPT_EXPR pass (perform const folding).
+Optimizing module pipelined_multiplier.
+
+19.9. Finished OPT passes. (There is nothing left to do.)
+
+20. Executing CHECK pass (checking for obvious problems).
+Checking module pipelined_multiplier...
+Found and reported 0 problems.
+
+21. Executing ABC pass (technology mapping using ABC).
+
+21.1. Extracting gate netlist of module `\pipelined_multiplier' to `<abc-temp-dir>/input.blif'..
+Extracted 4261 gates and 4376 wires to a netlist network with 115 inputs and 82 outputs.
+
+21.1.1. Executing ABC.
+Running ABC command: "<yosys-exe-dir>/yosys-abc" -s -f <abc-temp-dir>/abc.script 2>&1
+ABC: ABC command line: "source <abc-temp-dir>/abc.script".
+ABC: 
+ABC: + read_blif <abc-temp-dir>/input.blif 
+ABC: + read_library <abc-temp-dir>/stdcells.genlib 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &fraig -x 
+ABC: + &put 
+ABC: + scorr 
+ABC: Warning: The network is combinational (run "fraig" or "fraig_sweep").
+ABC: + dc2 
+ABC: + dretime 
+ABC: + strash 
+ABC: + &get -n 
+ABC: + &dch -f 
+ABC: + &nf 
+ABC: + &put 
+ABC: + write_blif <abc-temp-dir>/output.blif 
+
+21.1.2. Re-integrating ABC results.
+ABC RESULTS:               AND cells:      751
+ABC RESULTS:               MUX cells:       77
+ABC RESULTS:               NOT cells:       58
+ABC RESULTS:                OR cells:      341
+ABC RESULTS:               XOR cells:      471
+ABC RESULTS:        internal signals:     4179
+ABC RESULTS:           input signals:      115
+ABC RESULTS:          output signals:       82
+Removing temp directory.
+
+22. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \pipelined_multiplier..
+Removed 0 unused cells and 3048 unused wires.
+<suppressed ~39 debug messages>
+
+23. Executing CHECK pass (checking for obvious problems).
+Checking module pipelined_multiplier...
+Found and reported 0 problems.
+
+24. Executing EQUIV_MAKE pass (creating equiv checking module).
+Presumably equivalent wires: a_gold (\a_gold), a_gate (\a_gate) -> a
+Presumably equivalent wires: a_extended_gold ({ 16'0000000000000000 \a_gold }), a_extended_gate ({ 16'0000000000000000 \a_gate }) -> a_extended
+Presumably equivalent wires: b_gold (\b_gold), b_gate (\b_gate) -> b
+Presumably equivalent wires: b_high_extended_gold (\b_gold [15:8]), b_high_extended_gate (\b_gate [15:8]) -> b_high_extended
+Presumably equivalent wires: b_low_extended_gold (\b_gold [7:0]), b_low_extended_gate (\b_gate [7:0]) -> b_low_extended
+Presumably equivalent wires: clk_gold (\clk_gold), clk_gate (\clk_gate) -> clk
+Presumably equivalent wires: in_valid_gold (\in_valid_gold), in_valid_gate (\in_valid_gate) -> in_valid
+Presumably equivalent wires: out_valid_gold (\out_valid_gold), out_valid_gate (\_2825_.IQ_gate) -> out_valid
+Presumably equivalent wires: partial_high_q_gold (\partial_high_q_gold), partial_high_q_gate ({ \_2905_.IQ_gate \_2904_.IQ_gate \_2903_.IQ_gate \_2902_.IQ_gate \_2901_.IQ_gate \_2900_.IQ_gate \_2899_.IQ_gate \_2898_.IQ_gate \_2897_.IQ_gate \_2896_.IQ_gate \_2895_.IQ_gate \_2894_.IQ_gate \_2893_.IQ_gate \_2892_.IQ_gate \_2891_.IQ_gate \_2890_.IQ_gate \_2889_.IQ_gate \_2888_.IQ_gate \_2887_.IQ_gate \_2886_.IQ_gate \_2885_.IQ_gate \_2884_.IQ_gate \_2883_.IQ_gate \_2882_.IQ_gate }) -> partial_high_q
+Presumably equivalent wires: partial_low_q_gold (\partial_low_q_gold), partial_low_q_gate ({ \_2881_.IQ_gate \_2880_.IQ_gate \_2879_.IQ_gate \_2878_.IQ_gate \_2877_.IQ_gate \_2876_.IQ_gate \_2875_.IQ_gate \_2874_.IQ_gate \_2873_.IQ_gate \_2872_.IQ_gate \_2871_.IQ_gate \_2870_.IQ_gate \_2869_.IQ_gate \_2868_.IQ_gate \_2867_.IQ_gate \_2866_.IQ_gate \_2865_.IQ_gate \_2864_.IQ_gate \_2863_.IQ_gate \_2862_.IQ_gate \_2861_.IQ_gate \_2860_.IQ_gate \_2859_.IQ_gate \_2858_.IQ_gate }) -> partial_low_q
+Presumably equivalent wires: partial_valid_q_gold (\partial_valid_q_gold), partial_valid_q_gate (\_2824_.IQ_gate) -> partial_valid_q
+Presumably equivalent wires: product_gold (\product_gold), product_gate ({ \_2857_.IQ_gate \_2856_.IQ_gate \_2855_.IQ_gate \_2854_.IQ_gate \_2853_.IQ_gate \_2852_.IQ_gate \_2851_.IQ_gate \_2850_.IQ_gate \_2849_.IQ_gate \_2848_.IQ_gate \_2847_.IQ_gate \_2846_.IQ_gate \_2845_.IQ_gate \_2844_.IQ_gate \_2843_.IQ_gate \_2842_.IQ_gate \_2841_.IQ_gate \_2840_.IQ_gate \_2839_.IQ_gate \_2838_.IQ_gate \_2837_.IQ_gate \_2836_.IQ_gate \_2835_.IQ_gate \_2834_.IQ_gate \_2833_.IQ_gate \_2832_.IQ_gate \_2831_.IQ_gate \_2830_.IQ_gate \_2829_.IQ_gate \_2828_.IQ_gate \_2827_.IQ_gate \_2826_.IQ_gate }) -> product
+Presumably equivalent wires: rst_n_gold (\rst_n_gold), rst_n_gate (\rst_n_gate) -> rst_n
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12281_gate ($_MUX_): \_2826_.IQ_gate -> \product [0]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12282_gate ($_MUX_): \_2827_.IQ_gate -> \product [1]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12283_gate ($_MUX_): \_2828_.IQ_gate -> \product [2]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12284_gate ($_MUX_): \_2829_.IQ_gate -> \product [3]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12285_gate ($_MUX_): \_2830_.IQ_gate -> \product [4]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12286_gate ($_MUX_): \_2831_.IQ_gate -> \product [5]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12287_gate ($_MUX_): \_2832_.IQ_gate -> \product [6]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12288_gate ($_MUX_): \_2833_.IQ_gate -> \product [7]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12291_gate ($_MUX_): \_2834_.IQ_gate -> \product [8]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12296_gate ($_MUX_): \_2835_.IQ_gate -> \product [9]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12302_gate ($_MUX_): \_2836_.IQ_gate -> \product [10]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12308_gate ($_MUX_): \_2837_.IQ_gate -> \product [11]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12315_gate ($_MUX_): \_2838_.IQ_gate -> \product [12]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12321_gate ($_MUX_): \_2839_.IQ_gate -> \product [13]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12327_gate ($_MUX_): \_2840_.IQ_gate -> \product [14]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12334_gate ($_MUX_): \_2841_.IQ_gate -> \product [15]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12341_gate ($_MUX_): \_2842_.IQ_gate -> \product [16]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12348_gate ($_MUX_): \_2843_.IQ_gate -> \product [17]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12355_gate ($_MUX_): \_2844_.IQ_gate -> \product [18]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12362_gate ($_MUX_): \_2845_.IQ_gate -> \product [19]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12369_gate ($_MUX_): \_2846_.IQ_gate -> \product [20]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12376_gate ($_MUX_): \_2847_.IQ_gate -> \product [21]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12383_gate ($_MUX_): \_2848_.IQ_gate -> \product [22]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12390_gate ($_MUX_): \_2849_.IQ_gate -> \product [23]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12395_gate ($_MUX_): \_2850_.IQ_gate -> \product [24]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12398_gate ($_MUX_): \_2851_.IQ_gate -> \product [25]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12401_gate ($_MUX_): \_2852_.IQ_gate -> \product [26]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12404_gate ($_MUX_): \_2853_.IQ_gate -> \product [27]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12407_gate ($_MUX_): \_2854_.IQ_gate -> \product [28]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12410_gate ($_MUX_): \_2855_.IQ_gate -> \product [29]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12413_gate ($_MUX_): \_2856_.IQ_gate -> \product [30]
+Changing input A of cell $abc$12275$auto$blifparse.cc:396:parse_blif$12415_gate ($_MUX_): \_2857_.IQ_gate -> \product [31]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$4838_gold ($_AND_): \partial_valid_q_gold -> \partial_valid_q
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6204_gold ($_AND_): \partial_high_q_gold [0] -> \partial_high_q [0]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6204_gold ($_AND_): \partial_low_q_gold [8] -> \partial_low_q [8]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6205_gold ($_AND_): \partial_high_q_gold [1] -> \partial_high_q [1]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6205_gold ($_AND_): \partial_low_q_gold [9] -> \partial_low_q [9]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6206_gold ($_XOR_): \partial_high_q_gold [1] -> \partial_high_q [1]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6206_gold ($_XOR_): \partial_low_q_gold [9] -> \partial_low_q [9]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6210_gold ($_AND_): \partial_high_q_gold [2] -> \partial_high_q [2]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6210_gold ($_AND_): \partial_low_q_gold [10] -> \partial_low_q [10]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6211_gold ($_XOR_): \partial_high_q_gold [2] -> \partial_high_q [2]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6211_gold ($_XOR_): \partial_low_q_gold [10] -> \partial_low_q [10]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6215_gold ($_AND_): \partial_high_q_gold [3] -> \partial_high_q [3]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6215_gold ($_AND_): \partial_low_q_gold [11] -> \partial_low_q [11]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6216_gold ($_OR_): \partial_high_q_gold [3] -> \partial_high_q [3]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6216_gold ($_OR_): \partial_low_q_gold [11] -> \partial_low_q [11]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6217_gold ($_XOR_): \partial_high_q_gold [3] -> \partial_high_q [3]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6217_gold ($_XOR_): \partial_low_q_gold [11] -> \partial_low_q [11]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6219_gold ($_AND_): \partial_high_q_gold [4] -> \partial_high_q [4]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6219_gold ($_AND_): \partial_low_q_gold [12] -> \partial_low_q [12]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6220_gold ($_XOR_): \partial_high_q_gold [4] -> \partial_high_q [4]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6220_gold ($_XOR_): \partial_low_q_gold [12] -> \partial_low_q [12]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6226_gold ($_AND_): \partial_high_q_gold [5] -> \partial_high_q [5]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6226_gold ($_AND_): \partial_low_q_gold [13] -> \partial_low_q [13]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6227_gold ($_XOR_): \partial_high_q_gold [5] -> \partial_high_q [5]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6227_gold ($_XOR_): \partial_low_q_gold [13] -> \partial_low_q [13]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6231_gold ($_AND_): \partial_high_q_gold [6] -> \partial_high_q [6]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6231_gold ($_AND_): \partial_low_q_gold [14] -> \partial_low_q [14]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6232_gold ($_XOR_): \partial_high_q_gold [6] -> \partial_high_q [6]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6232_gold ($_XOR_): \partial_low_q_gold [14] -> \partial_low_q [14]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6236_gold ($_AND_): \partial_high_q_gold [7] -> \partial_high_q [7]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6236_gold ($_AND_): \partial_low_q_gold [15] -> \partial_low_q [15]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6237_gold ($_OR_): \partial_high_q_gold [7] -> \partial_high_q [7]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6237_gold ($_OR_): \partial_low_q_gold [15] -> \partial_low_q [15]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6238_gold ($_XOR_): \partial_high_q_gold [7] -> \partial_high_q [7]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6238_gold ($_XOR_): \partial_low_q_gold [15] -> \partial_low_q [15]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6240_gold ($_AND_): \partial_high_q_gold [8] -> \partial_high_q [8]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6240_gold ($_AND_): \partial_low_q_gold [16] -> \partial_low_q [16]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6241_gold ($_XOR_): \partial_high_q_gold [8] -> \partial_high_q [8]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6241_gold ($_XOR_): \partial_low_q_gold [16] -> \partial_low_q [16]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6247_gold ($_AND_): \partial_high_q_gold [9] -> \partial_high_q [9]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6247_gold ($_AND_): \partial_low_q_gold [17] -> \partial_low_q [17]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6248_gold ($_OR_): \partial_high_q_gold [9] -> \partial_high_q [9]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6248_gold ($_OR_): \partial_low_q_gold [17] -> \partial_low_q [17]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6249_gold ($_XOR_): \partial_high_q_gold [9] -> \partial_high_q [9]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6249_gold ($_XOR_): \partial_low_q_gold [17] -> \partial_low_q [17]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6251_gold ($_AND_): \partial_high_q_gold [10] -> \partial_high_q [10]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6251_gold ($_AND_): \partial_low_q_gold [18] -> \partial_low_q [18]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6252_gold ($_XOR_): \partial_high_q_gold [10] -> \partial_high_q [10]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6252_gold ($_XOR_): \partial_low_q_gold [18] -> \partial_low_q [18]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6258_gold ($_AND_): \partial_high_q_gold [11] -> \partial_high_q [11]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6258_gold ($_AND_): \partial_low_q_gold [19] -> \partial_low_q [19]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6259_gold ($_OR_): \partial_high_q_gold [11] -> \partial_high_q [11]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6259_gold ($_OR_): \partial_low_q_gold [19] -> \partial_low_q [19]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6260_gold ($_XOR_): \partial_high_q_gold [11] -> \partial_high_q [11]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6260_gold ($_XOR_): \partial_low_q_gold [19] -> \partial_low_q [19]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6262_gold ($_AND_): \partial_high_q_gold [12] -> \partial_high_q [12]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6262_gold ($_AND_): \partial_low_q_gold [20] -> \partial_low_q [20]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6263_gold ($_XOR_): \partial_high_q_gold [12] -> \partial_high_q [12]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6263_gold ($_XOR_): \partial_low_q_gold [20] -> \partial_low_q [20]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6269_gold ($_AND_): \partial_high_q_gold [13] -> \partial_high_q [13]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6269_gold ($_AND_): \partial_low_q_gold [21] -> \partial_low_q [21]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6270_gold ($_OR_): \partial_high_q_gold [13] -> \partial_high_q [13]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6270_gold ($_OR_): \partial_low_q_gold [21] -> \partial_low_q [21]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6271_gold ($_XOR_): \partial_high_q_gold [13] -> \partial_high_q [13]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6271_gold ($_XOR_): \partial_low_q_gold [21] -> \partial_low_q [21]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6273_gold ($_AND_): \partial_high_q_gold [14] -> \partial_high_q [14]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6273_gold ($_AND_): \partial_low_q_gold [22] -> \partial_low_q [22]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6274_gold ($_XOR_): \partial_high_q_gold [14] -> \partial_high_q [14]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6274_gold ($_XOR_): \partial_low_q_gold [22] -> \partial_low_q [22]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6280_gold ($_AND_): \partial_high_q_gold [15] -> \partial_high_q [15]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6280_gold ($_AND_): \partial_low_q_gold [23] -> \partial_low_q [23]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6281_gold ($_OR_): \partial_high_q_gold [15] -> \partial_high_q [15]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6281_gold ($_OR_): \partial_low_q_gold [23] -> \partial_low_q [23]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6282_gold ($_XOR_): \partial_high_q_gold [15] -> \partial_high_q [15]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6282_gold ($_XOR_): \partial_low_q_gold [23] -> \partial_low_q [23]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6286_gold ($_AND_): \partial_high_q_gold [16] -> \partial_high_q [16]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6287_gold ($_XOR_): \partial_high_q_gold [16] -> \partial_high_q [16]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6288_gold ($_AND_): \partial_high_q_gold [17] -> \partial_high_q [17]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6289_gold ($_XOR_): \partial_high_q_gold [17] -> \partial_high_q [17]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6290_gold ($_AND_): \partial_high_q_gold [18] -> \partial_high_q [18]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6291_gold ($_XOR_): \partial_high_q_gold [18] -> \partial_high_q [18]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6292_gold ($_AND_): \partial_high_q_gold [19] -> \partial_high_q [19]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6293_gold ($_XOR_): \partial_high_q_gold [19] -> \partial_high_q [19]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6294_gold ($_AND_): \partial_high_q_gold [20] -> \partial_high_q [20]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6295_gold ($_XOR_): \partial_high_q_gold [20] -> \partial_high_q [20]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6296_gold ($_AND_): \partial_high_q_gold [21] -> \partial_high_q [21]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6297_gold ($_XOR_): \partial_high_q_gold [21] -> \partial_high_q [21]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6298_gold ($_AND_): \partial_high_q_gold [22] -> \partial_high_q [22]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6299_gold ($_XOR_): \partial_high_q_gold [22] -> \partial_high_q [22]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6300_gold ($_XOR_): \partial_high_q_gold [23] -> \partial_high_q [23]
+Changing input A of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6301_gold ($_XOR_): \partial_high_q_gold [0] -> \partial_high_q [0]
+Changing input B of cell $abc$4835$auto$blifparse.cc:396:parse_blif$6301_gold ($_XOR_): \partial_low_q_gold [8] -> \partial_low_q [8]
+Changing input D of cell $auto$ff.cc:266:slice$4754_gold ($_SDFF_PN0_): \partial_valid_q_gold -> \partial_valid_q
+Changing input D of cell $auto$ff.cc:266:slice$4755_gold ($_DFFE_PP_): \partial_low_q_gold [0] -> \partial_low_q [0]
+Changing input D of cell $auto$ff.cc:266:slice$4756_gold ($_DFFE_PP_): \partial_low_q_gold [1] -> \partial_low_q [1]
+Changing input D of cell $auto$ff.cc:266:slice$4757_gold ($_DFFE_PP_): \partial_low_q_gold [2] -> \partial_low_q [2]
+Changing input D of cell $auto$ff.cc:266:slice$4758_gold ($_DFFE_PP_): \partial_low_q_gold [3] -> \partial_low_q [3]
+Changing input D of cell $auto$ff.cc:266:slice$4759_gold ($_DFFE_PP_): \partial_low_q_gold [4] -> \partial_low_q [4]
+Changing input D of cell $auto$ff.cc:266:slice$4760_gold ($_DFFE_PP_): \partial_low_q_gold [5] -> \partial_low_q [5]
+Changing input D of cell $auto$ff.cc:266:slice$4761_gold ($_DFFE_PP_): \partial_low_q_gold [6] -> \partial_low_q [6]
+Changing input D of cell $auto$ff.cc:266:slice$4762_gold ($_DFFE_PP_): \partial_low_q_gold [7] -> \partial_low_q [7]
+Setting undriven nets to undef: \_2395_.C_gate
+Setting undriven nets to undef: \_2395_.B_gate
+Setting undriven nets to undef: \_2396_.A_gate
+Setting undriven nets to undef: \_1617_.A_N_gate
+Setting undriven nets to undef: \_1492_.B1_gate
+Setting undriven nets to undef: \_2403_.A_gate
+Setting undriven nets to undef: \_1626_.A_gate
+Setting undriven nets to undef: \_2393_.B1_gate
+Setting undriven nets to undef: \_2393_.A2_gate
+Setting undriven nets to undef: \_1492_.A1_gate
+Setting undriven nets to undef: \_1617_.B_gate
+Setting undriven nets to undef: \_2388_.A_gate
+Setting undriven nets to undef: \_1514_.A1_gate
+Setting undriven nets to undef: \_1642_.A_gate
+Setting undriven nets to undef: \_2395_.A_gate
+Setting undriven nets to undef: \_2405_.B1_gate
+Setting undriven nets to undef: \_2389_.A_gate
+Setting undriven nets to undef: \_1508_.A1_gate
+Setting undriven nets to undef: \_1506_.B_gate
+Setting undriven nets to undef: \_1507_.B_gate
+Setting undriven nets to undef: \_1507_.A_gate
+Setting undriven nets to undef: \_1642_.B_gate
+Setting undriven nets to undef: \_1642_.C_gate
+Setting undriven nets to undef: \_1506_.A_gate
+Setting undriven nets to undef: \_1644_.C_gate
+Setting undriven nets to undef: \_2407_.B_gate
+Setting undriven nets to undef: \_1495_.A2_gate
+Setting undriven nets to undef: \_2408_.A1_N_gate
+Setting undriven nets to undef: \_2400_.C_gate
+Setting undriven nets to undef: \_1495_.A3_gate
+Setting undriven nets to undef: \_2389_.B_gate
+Setting undriven nets to undef: \_2405_.A2_gate
+Setting undriven nets to undef: \_2387_.B2_gate
+Setting undriven nets to undef: \_1644_.B_gate
+Setting undriven nets to undef: \_2391_.B_gate
+Setting undriven nets to undef: \_1492_.A2_gate
+Setting undriven nets to undef: \_2391_.A_gate
+Setting undriven nets to undef: \_2400_.A_gate
+Setting undriven nets to undef: \_2402_.C_gate
+Setting undriven nets to undef: \_2400_.B_gate
+Setting undriven nets to undef: \_2398_.C1_gate
+Setting undriven nets to undef: \_2402_.A_gate
+Setting undriven nets to undef: \_2402_.B_gate
+Setting undriven nets to undef: \_1626_.B_gate
+Setting undriven nets to undef: \_1619_.B_gate
+Setting undriven nets to undef: \_2393_.A1_gate
+Setting undriven nets to undef: \_1638_.A_gate
+Setting undriven nets to undef: \_1513_.A_gate
+Setting undriven nets to undef: \_1638_.B_gate
+Setting undriven nets to undef: \_1640_.A_gate
+Setting undriven nets to undef: \_1640_.B_gate
+Setting undriven nets to undef: \_1513_.B_gate
+Setting undriven nets to undef: \_1640_.C_gate
+Setting undriven nets to undef: \_1632_.A_N_gate
+Setting undriven nets to undef: \_1632_.B_gate
+Setting undriven nets to undef: \_1511_.A_gate
+Setting undriven nets to undef: \_1511_.B_gate
+Setting undriven nets to undef: \_1633_.A_gate
+Setting undriven nets to undef: \_1633_.B_gate
+Setting undriven nets to undef: \_1638_.C_gate
+Setting undriven nets to undef: \_2386_.A_N_gate
+Setting undriven nets to undef: \_2388_.B_gate
+Setting undriven nets to undef: \_1615_.B_gate
+Setting undriven nets to undef: \_1495_.B1_gate
+Setting undriven nets to undef: \_1608_.A_N_gate
+Setting undriven nets to undef: \_1482_.A2_gate
+Setting undriven nets to undef: \_1621_.A2_gate
+Setting undriven nets to undef: \_1482_.A3_gate
+Setting undriven nets to undef: \_1608_.B_gate
+Setting undriven nets to undef: \_1482_.B1_gate
+Setting undriven nets to undef: \_1609_.B_gate
+Setting undriven nets to undef: \_2365_.A1_gate
+Setting undriven nets to undef: \_1609_.A_gate
+Setting undriven nets to undef: \_2365_.C1_gate
+Setting undriven nets to undef: \_1485_.A_gate
+Setting undriven nets to undef: \_1498_.A_gate
+Setting undriven nets to undef: \_2365_.B1_gate
+Setting undriven nets to undef: \_1498_.B_gate
+Setting undriven nets to undef: \_1622_.A1_N_gate
+Setting undriven nets to undef: \_1485_.B_gate
+Setting undriven nets to undef: \_2367_.B_gate
+Setting undriven nets to undef: \_1610_.A_gate
+Setting undriven nets to undef: \_1622_.A2_N_gate
+Setting undriven nets to undef: \_1610_.B_gate
+Setting undriven nets to undef: \_2368_.B1_gate
+Setting undriven nets to undef: \_1610_.C_gate
+Setting undriven nets to undef: \_2368_.B2_gate
+Setting undriven nets to undef: \_2370_.B1_gate
+Setting undriven nets to undef: \_1487_.A_gate
+Setting undriven nets to undef: \_2374_.C_gate
+Setting undriven nets to undef: \_1487_.B_gate
+Setting undriven nets to undef: \_2375_.A_gate
+Setting undriven nets to undef: \_2376_.A_gate
+Setting undriven nets to undef: \_2376_.B_gate
+Setting undriven nets to undef: \_1500_.B_gate
+Setting undriven nets to undef: \_1501_.A_gate
+Setting undriven nets to undef: \_1488_.A1_gate
+Setting undriven nets to undef: \_1612_.A1_gate
+Setting undriven nets to undef: \_1612_.A2_gate
+Setting undriven nets to undef: \_1612_.B1_gate
+Setting undriven nets to undef: \_1501_.B_gate
+Setting undriven nets to undef: \_1644_.A_gate
+Setting undriven nets to undef: \_2380_.B_gate
+Setting undriven nets to undef: \_2380_.A_N_gate
+Setting undriven nets to undef: \_2381_.A_gate
+Setting undriven nets to undef: \_1502_.A1_gate
+Setting undriven nets to undef: \_2381_.B_gate
+Setting undriven nets to undef: \_1614_.A_gate
+Setting undriven nets to undef: \_2385_.A_gate
+Setting undriven nets to undef: \_2362_.A1_gate
+Setting undriven nets to undef: \_2362_.A2_gate
+Setting undriven nets to undef: \_2360_.C_gate
+Setting undriven nets to undef: \_2360_.A_gate
+Setting undriven nets to undef: \_2360_.B_gate
+Setting undriven nets to undef: \_2358_.A1_gate
+Setting undriven nets to undef: \_2358_.B1_gate
+Setting undriven nets to undef: \_2358_.C1_gate
+Setting undriven nets to undef: \_2356_.B_gate
+Setting undriven nets to undef: \_2356_.C_gate
+Setting undriven nets to undef: \_1658_.A_gate
+Setting undriven nets to undef: \_1658_.B_gate
+Setting undriven nets to undef: \_1659_.C_gate
+Setting undriven nets to undef: \_1661_.A_gate
+Setting undriven nets to undef: \_1661_.B_gate
+Setting undriven nets to undef: \_1666_.A_N_gate
+Setting undriven nets to undef: \_1666_.B_gate
+Setting undriven nets to undef: \_1667_.A_gate
+Setting undriven nets to undef: \_1667_.B_gate
+Setting undriven nets to undef: \_1671_.C_gate
+Setting undriven nets to undef: \_1671_.D_gate
+Setting undriven nets to undef: \_1673_.A_gate
+Setting undriven nets to undef: \_1673_.B_gate
+Setting undriven nets to undef: \_1673_.C_gate
+Setting undriven nets to undef: \_1675_.A_gate
+Setting undriven nets to undef: \_1675_.B_gate
+Setting undriven nets to undef: \_1675_.C_gate
+Setting undriven nets to undef: \_1677_.A_gate
+Setting undriven nets to undef: \_1677_.B_gate
+Setting undriven nets to undef: \_1677_.C_gate
+Setting undriven nets to undef: \_1678_.A_gate
+Setting undriven nets to undef: \_1680_.A_gate
+Setting undriven nets to undef: \_1680_.C_gate
+Setting undriven nets to undef: \_1682_.A1_gate
+Setting undriven nets to undef: \_1682_.B1_gate
+Setting undriven nets to undef: \_1682_.C1_gate
+Setting undriven nets to undef: \_1684_.A_gate
+Setting undriven nets to undef: \_1684_.B_gate
+Setting undriven nets to undef: \_1684_.C_gate
+Setting undriven nets to undef: \_1686_.A1_gate
+Setting undriven nets to undef: \_1686_.A2_gate
+Setting undriven nets to undef: \_1688_.A_gate
+Setting undriven nets to undef: \_1689_.B1_gate
+Setting undriven nets to undef: \_1691_.B_gate
+Setting undriven nets to undef: \_1692_.B1_gate
+Setting undriven nets to undef: \_1692_.B2_gate
+Setting undriven nets to undef: \_1697_.C_gate
+Setting undriven nets to undef: \_1698_.A_gate
+Setting undriven nets to undef: \_1699_.A_gate
+Setting undriven nets to undef: \_1699_.B_gate
+Setting undriven nets to undef: \_1703_.A_N_gate
+Setting undriven nets to undef: \_1703_.B_gate
+Setting undriven nets to undef: \_1704_.A_gate
+Setting undriven nets to undef: \_1704_.B_gate
+Setting undriven nets to undef: \_1709_.A_N_gate
+Setting undriven nets to undef: \_1709_.B_gate
+Setting undriven nets to undef: \_1710_.A_gate
+Setting undriven nets to undef: \_1710_.B_gate
+Setting undriven nets to undef: \_1711_.A_gate
+Setting undriven nets to undef: \_1711_.B_gate
+Setting undriven nets to undef: \_1713_.A_gate
+Setting undriven nets to undef: \_1713_.B_gate
+Setting undriven nets to undef: \_1715_.B1_gate
+Setting undriven nets to undef: \_1717_.A_gate
+Setting undriven nets to undef: \_1717_.B_gate
+Setting undriven nets to undef: \_1717_.C_gate
+Setting undriven nets to undef: \_1719_.A1_gate
+Setting undriven nets to undef: \_1719_.B1_gate
+Setting undriven nets to undef: \_1719_.C1_gate
+Setting undriven nets to undef: \_1721_.A_gate
+Setting undriven nets to undef: \_1721_.B_gate
+Setting undriven nets to undef: \_1721_.C_gate
+Setting undriven nets to undef: \_1723_.A1_gate
+Setting undriven nets to undef: \_1723_.A2_gate
+Setting undriven nets to undef: \_1726_.A1_gate
+Setting undriven nets to undef: \_1726_.B1_gate
+Setting undriven nets to undef: \_1726_.C1_gate
+Setting undriven nets to undef: \_1728_.B_gate
+Setting undriven nets to undef: \_1729_.B1_gate
+Setting undriven nets to undef: \_1729_.B2_gate
+Setting undriven nets to undef: \_1731_.B1_gate
+Setting undriven nets to undef: \_1735_.C_gate
+Setting undriven nets to undef: \_1736_.A_gate
+Setting undriven nets to undef: \_1737_.A_gate
+Setting undriven nets to undef: \_1737_.B_gate
+Setting undriven nets to undef: \_1741_.A_N_gate
+Setting undriven nets to undef: \_1741_.B_gate
+Setting undriven nets to undef: \_1742_.A_gate
+Setting undriven nets to undef: \_1742_.B_gate
+Setting undriven nets to undef: \_1746_.A_gate
+Setting undriven nets to undef: \_1747_.A_N_gate
+Setting undriven nets to undef: \_1748_.B2_gate
+Setting undriven nets to undef: \_1749_.A_gate
+Setting undriven nets to undef: \_1749_.B_gate
+Setting undriven nets to undef: \_1750_.A_gate
+Setting undriven nets to undef: \_1750_.B_gate
+Setting undriven nets to undef: \_1752_.A_gate
+Setting undriven nets to undef: \_1752_.B_gate
+Setting undriven nets to undef: \_1754_.A1_gate
+Setting undriven nets to undef: \_1754_.A2_gate
+Setting undriven nets to undef: \_1754_.B1_gate
+Setting undriven nets to undef: \_1756_.A_gate
+Setting undriven nets to undef: \_1756_.B_gate
+Setting undriven nets to undef: \_1756_.C_gate
+Setting undriven nets to undef: \_1757_.A_gate
+Setting undriven nets to undef: \_1759_.C1_gate
+Setting undriven nets to undef: \_1761_.A_gate
+Setting undriven nets to undef: \_1761_.B_gate
+Setting undriven nets to undef: \_1761_.C_gate
+Setting undriven nets to undef: \_1763_.A_gate
+Setting undriven nets to undef: \_1763_.B_gate
+Setting undriven nets to undef: \_1763_.C_gate
+Setting undriven nets to undef: \_1764_.A_gate
+Setting undriven nets to undef: \_1766_.A2_gate
+Setting undriven nets to undef: \_1766_.B1_gate
+Setting undriven nets to undef: \_1768_.B_gate
+Setting undriven nets to undef: \_1769_.A1_N_gate
+Setting undriven nets to undef: \_1769_.A2_N_gate
+Setting undriven nets to undef: \_1771_.B1_gate
+Setting undriven nets to undef: \_1775_.C_gate
+Setting undriven nets to undef: \_1776_.A_gate
+Setting undriven nets to undef: \_1777_.A_gate
+Setting undriven nets to undef: \_1777_.B_gate
+Setting undriven nets to undef: \_1780_.A_gate
+Setting undriven nets to undef: \_1780_.B_gate
+Setting undriven nets to undef: \_1781_.C_gate
+Setting undriven nets to undef: \_1783_.A_gate
+Setting undriven nets to undef: \_1783_.B_gate
+Setting undriven nets to undef: \_1787_.A_gate
+Setting undriven nets to undef: \_1788_.A_N_gate
+Setting undriven nets to undef: \_1789_.B2_gate
+Setting undriven nets to undef: \_1790_.A_gate
+Setting undriven nets to undef: \_1790_.B_gate
+Setting undriven nets to undef: \_1791_.A_gate
+Setting undriven nets to undef: \_1792_.B_gate
+Setting undriven nets to undef: \_1793_.A_gate
+Setting undriven nets to undef: \_1793_.B_gate
+Setting undriven nets to undef: \_1795_.A1_gate
+Setting undriven nets to undef: \_1795_.A2_gate
+Setting undriven nets to undef: \_1795_.B1_gate
+Setting undriven nets to undef: \_1797_.A_gate
+Setting undriven nets to undef: \_1797_.B_gate
+Setting undriven nets to undef: \_1797_.C_gate
+Setting undriven nets to undef: \_1799_.A_gate
+Setting undriven nets to undef: \_1799_.B_gate
+Setting undriven nets to undef: \_1800_.A2_gate
+Setting undriven nets to undef: \_1800_.B1_gate
+Setting undriven nets to undef: \_1802_.A_gate
+Setting undriven nets to undef: \_1802_.B_gate
+Setting undriven nets to undef: \_1802_.C_gate
+Setting undriven nets to undef: \_1804_.A1_gate
+Setting undriven nets to undef: \_1804_.A2_gate
+Setting undriven nets to undef: \_1804_.B1_gate
+Setting undriven nets to undef: \_1806_.A_gate
+Setting undriven nets to undef: \_1807_.A1_gate
+Setting undriven nets to undef: \_1807_.B1_gate
+Setting undriven nets to undef: \_1809_.B_gate
+Setting undriven nets to undef: \_1810_.B1_gate
+Setting undriven nets to undef: \_1810_.B2_gate
+Setting undriven nets to undef: \_1811_.B1_gate
+Setting undriven nets to undef: \_1815_.A_gate
+Setting undriven nets to undef: \_1815_.B_gate
+Setting undriven nets to undef: \_1816_.A_gate
+Setting undriven nets to undef: \_1816_.B_gate
+Setting undriven nets to undef: \_1819_.A_gate
+Setting undriven nets to undef: \_1819_.B_gate
+Setting undriven nets to undef: \_1820_.C_gate
+Setting undriven nets to undef: \_1822_.A_gate
+Setting undriven nets to undef: \_1822_.B_gate
+Setting undriven nets to undef: \_1826_.A_gate
+Setting undriven nets to undef: \_1827_.A_N_gate
+Setting undriven nets to undef: \_1828_.B2_gate
+Setting undriven nets to undef: \_1829_.A_gate
+Setting undriven nets to undef: \_1829_.B_gate
+Setting undriven nets to undef: \_1830_.A_gate
+Setting undriven nets to undef: \_1831_.B_gate
+Setting undriven nets to undef: \_1832_.A_gate
+Setting undriven nets to undef: \_1832_.B_gate
+Setting undriven nets to undef: \_1834_.A_gate
+Setting undriven nets to undef: \_1834_.B_gate
+Setting undriven nets to undef: \_1835_.A1_gate
+Setting undriven nets to undef: \_1835_.A2_gate
+Setting undriven nets to undef: \_1835_.B1_gate
+Setting undriven nets to undef: \_1836_.A_gate
+Setting undriven nets to undef: \_1838_.A_gate
+Setting undriven nets to undef: \_1838_.C_gate
+Setting undriven nets to undef: \_1840_.B1_gate
+Setting undriven nets to undef: \_1840_.C1_gate
+Setting undriven nets to undef: \_1842_.A_gate
+Setting undriven nets to undef: \_1842_.B_gate
+Setting undriven nets to undef: \_1842_.C_gate
+Setting undriven nets to undef: \_1844_.A_gate
+Setting undriven nets to undef: \_1844_.B_gate
+Setting undriven nets to undef: \_1845_.B1_gate
+Setting undriven nets to undef: \_1846_.A_gate
+Setting undriven nets to undef: \_1848_.A2_gate
+Setting undriven nets to undef: \_1848_.B1_gate
+Setting undriven nets to undef: \_1850_.B_gate
+Setting undriven nets to undef: \_1851_.A1_N_gate
+Setting undriven nets to undef: \_1851_.A2_N_gate
+Setting undriven nets to undef: \_1853_.A_gate
+Setting undriven nets to undef: \_1857_.A_gate
+Setting undriven nets to undef: \_1857_.B_gate
+Setting undriven nets to undef: \_1858_.A_gate
+Setting undriven nets to undef: \_1858_.B_gate
+Setting undriven nets to undef: \_1861_.A_gate
+Setting undriven nets to undef: \_1861_.B_gate
+Setting undriven nets to undef: \_1862_.C_gate
+Setting undriven nets to undef: \_1864_.A_gate
+Setting undriven nets to undef: \_1864_.B_gate
+Setting undriven nets to undef: \_1868_.A_gate
+Setting undriven nets to undef: \_1869_.A_N_gate
+Setting undriven nets to undef: \_1870_.B2_gate
+Setting undriven nets to undef: \_1871_.A_gate
+Setting undriven nets to undef: \_1871_.B_gate
+Setting undriven nets to undef: \_1872_.A_gate
+Setting undriven nets to undef: \_1873_.B_gate
+Setting undriven nets to undef: \_1874_.A_gate
+Setting undriven nets to undef: \_1874_.B_gate
+Setting undriven nets to undef: \_1876_.A_gate
+Setting undriven nets to undef: \_1876_.B_gate
+Setting undriven nets to undef: \_1877_.A1_gate
+Setting undriven nets to undef: \_1877_.B1_gate
+Setting undriven nets to undef: \_1878_.A_gate
+Setting undriven nets to undef: \_1880_.A_gate
+Setting undriven nets to undef: \_1880_.C_gate
+Setting undriven nets to undef: \_1882_.A_gate
+Setting undriven nets to undef: \_1882_.B_gate
+Setting undriven nets to undef: \_1883_.A_N_gate
+Setting undriven nets to undef: \_1883_.B_gate
+Setting undriven nets to undef: \_1885_.A_N_gate
+Setting undriven nets to undef: \_1885_.B_gate
+Setting undriven nets to undef: \_1887_.C_gate
+Setting undriven nets to undef: \_1889_.A_gate
+Setting undriven nets to undef: \_1889_.B_gate
+Setting undriven nets to undef: \_1890_.A1_gate
+Setting undriven nets to undef: \_1890_.B1_gate
+Setting undriven nets to undef: \_1892_.A1_N_gate
+Setting undriven nets to undef: \_1892_.A2_N_gate
+Setting undriven nets to undef: \_1894_.A_gate
+Setting undriven nets to undef: \_1898_.A_gate
+Setting undriven nets to undef: \_1898_.B_gate
+Setting undriven nets to undef: \_1899_.A_gate
+Setting undriven nets to undef: \_1899_.B_gate
+Setting undriven nets to undef: \_1903_.A_N_gate
+Setting undriven nets to undef: \_1903_.B_gate
+Setting undriven nets to undef: \_1904_.A_gate
+Setting undriven nets to undef: \_1904_.B_gate
+Setting undriven nets to undef: \_1908_.A_gate
+Setting undriven nets to undef: \_1909_.A_N_gate
+Setting undriven nets to undef: \_1910_.B2_gate
+Setting undriven nets to undef: \_1911_.A_gate
+Setting undriven nets to undef: \_1911_.B_gate
+Setting undriven nets to undef: \_1911_.C_gate
+Setting undriven nets to undef: \_1913_.A_gate
+Setting undriven nets to undef: \_1913_.B_gate
+Setting undriven nets to undef: \_1914_.A_gate
+Setting undriven nets to undef: \_1914_.B_gate
+Setting undriven nets to undef: \_1916_.A_gate
+Setting undriven nets to undef: \_1916_.B_gate
+Setting undriven nets to undef: \_1917_.A1_gate
+Setting undriven nets to undef: \_1917_.B1_gate
+Setting undriven nets to undef: \_1918_.A_gate
+Setting undriven nets to undef: \_1920_.A_gate
+Setting undriven nets to undef: \_1920_.C_gate
+Setting undriven nets to undef: \_1922_.A_gate
+Setting undriven nets to undef: \_1922_.B_gate
+Setting undriven nets to undef: \_1923_.A_N_gate
+Setting undriven nets to undef: \_1923_.B_gate
+Setting undriven nets to undef: \_1925_.A_N_gate
+Setting undriven nets to undef: \_1925_.B_gate
+Setting undriven nets to undef: \_1927_.A1_gate
+Setting undriven nets to undef: \_1927_.A2_gate
+Setting undriven nets to undef: \_1927_.B1_gate
+Setting undriven nets to undef: \_1929_.A_gate
+Setting undriven nets to undef: \_1929_.B_gate
+Setting undriven nets to undef: \_1930_.C_gate
+Setting undriven nets to undef: \_1932_.B_gate
+Setting undriven nets to undef: \_1933_.B1_gate
+Setting undriven nets to undef: \_1933_.B2_gate
+Setting undriven nets to undef: \_1935_.A_gate
+Setting undriven nets to undef: \_1938_.C_gate
+Setting undriven nets to undef: \_1939_.A_gate
+Setting undriven nets to undef: \_1940_.B1_gate
+Setting undriven nets to undef: \_1942_.A_gate
+Setting undriven nets to undef: \_1942_.B_gate
+Setting undriven nets to undef: \_1946_.A_N_gate
+Setting undriven nets to undef: \_1946_.B_gate
+Setting undriven nets to undef: \_1947_.A_gate
+Setting undriven nets to undef: \_1947_.B_gate
+Setting undriven nets to undef: \_1950_.C_gate
+Setting undriven nets to undef: \_1952_.A_gate
+Setting undriven nets to undef: \_1953_.B1_gate
+Setting undriven nets to undef: \_1953_.B2_gate
+Setting undriven nets to undef: \_1955_.A_gate
+Setting undriven nets to undef: \_1955_.B_gate
+Setting undriven nets to undef: \_1955_.C_gate
+Setting undriven nets to undef: \_1957_.A_gate
+Setting undriven nets to undef: \_1957_.B_gate
+Setting undriven nets to undef: \_1958_.A_gate
+Setting undriven nets to undef: \_1958_.B_gate
+Setting undriven nets to undef: \_1960_.A_gate
+Setting undriven nets to undef: \_1960_.B_gate
+Setting undriven nets to undef: \_1961_.B1_gate
+Setting undriven nets to undef: \_2356_.A_gate
+Setting undriven nets to undef: \_2354_.B1_gate
+Setting undriven nets to undef: \_1480_.C_gate
+Setting undriven nets to undef: \_1480_.B_gate
+Setting undriven nets to undef: \_1480_.A_gate
+Setting undriven nets to undef: \_2352_.B_gate
+Setting undriven nets to undef: \_2352_.A_gate
+Setting undriven nets to undef: \_1478_.A_gate
+Setting undriven nets to undef: \_2350_.B_gate
+Setting undriven nets to undef: \_2350_.A_gate
+Setting undriven nets to undef: \_2349_.A_gate
+Setting undriven nets to undef: \_2349_.B_gate
+Setting undriven nets to undef: \_2348_.B_gate
+Setting undriven nets to undef: \_2348_.A_N_gate
+Setting undriven nets to undef: \_1474_.A1_gate
+Setting undriven nets to undef: \_2343_.B_gate
+Setting undriven nets to undef: \_2343_.A_gate
+Setting undriven nets to undef: \_1603_.C_gate
+Setting undriven nets to undef: \_1603_.B_gate
+Setting undriven nets to undef: \_2342_.B_gate
+Setting undriven nets to undef: \_2342_.A_N_gate
+Setting undriven nets to undef: \_1473_.B_gate
+Setting undriven nets to undef: \_1473_.A_gate
+Setting undriven nets to undef: \_1603_.A_gate
+Setting undriven nets to undef: \_2338_.B_gate
+Setting undriven nets to undef: \_2338_.A_gate
+Setting undriven nets to undef: \_2337_.A_gate
+Setting undriven nets to undef: \_2823_.A3_gate
+Setting undriven nets to undef: \_2823_.B1_gate
+Setting undriven nets to undef: \_2336_.C_gate
+Setting undriven nets to undef: \_1471_.B_gate
+Setting undriven nets to undef: \_2820_.B1_gate
+Setting undriven nets to undef: \_2820_.A2_gate
+Setting undriven nets to undef: \_2820_.A3_gate
+Setting undriven nets to undef: \_1471_.A_gate
+Setting undriven nets to undef: \_2819_.A2_gate
+Setting undriven nets to undef: \_2819_.A1_gate
+Setting undriven nets to undef: \_2331_.B2_gate
+Setting undriven nets to undef: \_1601_.C_gate
+Setting undriven nets to undef: \_2818_.C_N_gate
+Setting undriven nets to undef: \_2331_.B1_gate
+Setting undriven nets to undef: \_1601_.B_gate
+Setting undriven nets to undef: \_2330_.B_gate
+Setting undriven nets to undef: \_1601_.A_gate
+Setting undriven nets to undef: \_2817_.A_gate
+Setting undriven nets to undef: \_1468_.A1_gate
+Setting undriven nets to undef: \_2817_.B_gate
+Setting undriven nets to undef: \_2816_.A_gate
+Setting undriven nets to undef: \_2815_.B1_gate
+Setting undriven nets to undef: \_2328_.B1_gate
+Setting undriven nets to undef: \_2327_.A_gate
+Setting undriven nets to undef: \_1467_.B_gate
+Setting undriven nets to undef: \_2813_.A2_N_gate
+Setting undriven nets to undef: \_2813_.A1_N_gate
+Setting undriven nets to undef: \_2325_.A2_gate
+Setting undriven nets to undef: \_2325_.A1_gate
+Setting undriven nets to undef: \_2323_.C_gate
+Setting undriven nets to undef: \_1467_.A_gate
+Setting undriven nets to undef: \_2323_.B_gate
+Setting undriven nets to undef: \_2323_.A_gate
+Setting undriven nets to undef: \_2810_.B1_gate
+Setting undriven nets to undef: \_2321_.C1_gate
+Setting undriven nets to undef: \_2321_.B1_gate
+Setting undriven nets to undef: \_2808_.A_gate
+Setting undriven nets to undef: \_2807_.B_gate
+Setting undriven nets to undef: \_2321_.A1_gate
+Setting undriven nets to undef: \_2807_.A_gate
+Setting undriven nets to undef: \_2805_.B_gate
+Setting undriven nets to undef: \_2319_.C_gate
+Setting undriven nets to undef: \_2805_.A_N_gate
+Setting undriven nets to undef: \_2804_.B_gate
+Setting undriven nets to undef: \_2319_.A_gate
+Setting undriven nets to undef: \_1466_.B_gate
+Setting undriven nets to undef: \_2803_.A_gate
+Setting undriven nets to undef: \_1466_.A_N_gate
+Setting undriven nets to undef: \_2803_.B_gate
+Setting undriven nets to undef: \_2317_.A_gate
+Setting undriven nets to undef: \_2316_.B_gate
+Setting undriven nets to undef: \_2316_.C_gate
+Setting undriven nets to undef: \_2316_.A_gate
+Setting undriven nets to undef: \_2801_.B_gate
+Setting undriven nets to undef: \_2314_.C_gate
+Setting undriven nets to undef: \_2314_.A_gate
+Setting undriven nets to undef: \_2314_.B_gate
+Setting undriven nets to undef: \_2798_.B1_gate
+Setting undriven nets to undef: \_2312_.B_gate
+Setting undriven nets to undef: \_2312_.C_gate
+Setting undriven nets to undef: \_2797_.B2_gate
+Setting undriven nets to undef: \_2312_.A_gate
+Setting undriven nets to undef: \_2797_.B1_gate
+Setting undriven nets to undef: \_2310_.D_gate
+Setting undriven nets to undef: \_2310_.C_gate
+Setting undriven nets to undef: \_2795_.B1_gate
+Setting undriven nets to undef: \_2794_.B_gate
+Setting undriven nets to undef: \_2794_.A_gate
+Setting undriven nets to undef: \_1595_.A2_N_gate
+Setting undriven nets to undef: \_1595_.A1_N_gate
+Setting undriven nets to undef: \_2792_.B_gate
+Setting undriven nets to undef: \_2792_.C_gate
+Setting undriven nets to undef: \_2306_.B_gate
+Setting undriven nets to undef: \_2306_.A_gate
+Setting undriven nets to undef: \_2305_.B_gate
+Setting undriven nets to undef: \_2305_.A_N_gate
+Setting undriven nets to undef: \_2790_.B_gate
+Setting undriven nets to undef: \_2790_.A_N_gate
+Setting undriven nets to undef: \_2789_.B_gate
+Setting undriven nets to undef: \_2789_.A_gate
+Setting undriven nets to undef: \_2788_.A_gate
+Setting undriven nets to undef: \_2788_.B_gate
+Setting undriven nets to undef: \_2786_.C_gate
+Setting undriven nets to undef: \_1462_.A1_gate
+Setting undriven nets to undef: \_1593_.B_gate
+Setting undriven nets to undef: \_2785_.A_gate
+Setting undriven nets to undef: \_2300_.B_gate
+Setting undriven nets to undef: \_2785_.B_gate
+Setting undriven nets to undef: \_2300_.A_gate
+Setting undriven nets to undef: \_2298_.C_gate
+Setting undriven nets to undef: \_2783_.A_gate
+Setting undriven nets to undef: \_2297_.B_gate
+Setting undriven nets to undef: \_2297_.A_gate
+Setting undriven nets to undef: \_1461_.B_gate
+Setting undriven nets to undef: \_1592_.B_gate
+Setting undriven nets to undef: \_1461_.A_gate
+Setting undriven nets to undef: \_1592_.A_gate
+Setting undriven nets to undef: \_2294_.B1_gate
+Setting undriven nets to undef: \_2779_.A2_N_gate
+Setting undriven nets to undef: \_2294_.A3_gate
+Setting undriven nets to undef: \_2778_.B_gate
+Setting undriven nets to undef: \_2779_.A1_N_gate
+Setting undriven nets to undef: \_2294_.A2_gate
+Setting undriven nets to undef: \_2776_.C_gate
+Setting undriven nets to undef: \_2292_.C_gate
+Setting undriven nets to undef: \_2292_.B_gate
+Setting undriven nets to undef: \_2775_.B_gate
+Setting undriven nets to undef: \_2775_.A_gate
+Setting undriven nets to undef: \_2290_.B1_gate
+Setting undriven nets to undef: \_2290_.A2_gate
+Setting undriven nets to undef: \_2290_.A1_gate
+Setting undriven nets to undef: \_2773_.C_gate
+Setting undriven nets to undef: \_2773_.B_gate
+Setting undriven nets to undef: \_1460_.B_gate
+Setting undriven nets to undef: \_2288_.C1_gate
+Setting undriven nets to undef: \_1460_.A_gate
+Setting undriven nets to undef: \_2771_.B_gate
+Setting undriven nets to undef: \_2288_.B1_gate
+Setting undriven nets to undef: \_2288_.A1_gate
+Setting undriven nets to undef: \_2771_.A_N_gate
+Setting undriven nets to undef: \_1590_.B1_gate
+Setting undriven nets to undef: \_2770_.B_gate
+Setting undriven nets to undef: \_2770_.A_gate
+Setting undriven nets to undef: \_2286_.C_gate
+Setting undriven nets to undef: \_2286_.B_gate
+Setting undriven nets to undef: \_1590_.A1_gate
+Setting undriven nets to undef: \_2286_.A_gate
+Setting undriven nets to undef: \_2768_.C_gate
+Setting undriven nets to undef: \_1589_.B_gate
+Setting undriven nets to undef: \_1589_.A_gate
+Setting undriven nets to undef: \_2766_.B_gate
+Setting undriven nets to undef: \_2283_.C_gate
+Setting undriven nets to undef: \_2766_.A_gate
+Setting undriven nets to undef: \_2283_.B_gate
+Setting undriven nets to undef: \_2765_.A_gate
+Setting undriven nets to undef: \_2283_.A_gate
+Setting undriven nets to undef: \_2765_.B_gate
+Setting undriven nets to undef: \_2281_.A_gate
+Setting undriven nets to undef: \_2281_.C_gate
+Setting undriven nets to undef: \_2281_.B_gate
+Setting undriven nets to undef: \_2762_.B_gate
+Setting undriven nets to undef: \_2279_.C_gate
+Setting undriven nets to undef: \_2279_.B_gate
+Setting undriven nets to undef: \_2762_.A_gate
+Setting undriven nets to undef: \_2761_.A_gate
+Setting undriven nets to undef: \_2279_.A_gate
+Setting undriven nets to undef: \_2761_.B_gate
+Setting undriven nets to undef: \_2277_.B_gate
+Setting undriven nets to undef: \_2759_.B1_gate
+Setting undriven nets to undef: \_2277_.C_gate
+Setting undriven nets to undef: \_2277_.A_gate
+Setting undriven nets to undef: \_1587_.C_gate
+Setting undriven nets to undef: \_1587_.B_gate
+Setting undriven nets to undef: \_2755_.B2_gate
+Setting undriven nets to undef: \_2755_.B1_gate
+Setting undriven nets to undef: \_1587_.A_gate
+Setting undriven nets to undef: \_2272_.B_gate
+Setting undriven nets to undef: \_2272_.A_gate
+Setting undriven nets to undef: \_2271_.B_gate
+Setting undriven nets to undef: \_2271_.A_N_gate
+Setting undriven nets to undef: \_2753_.B1_gate
+Setting undriven nets to undef: \_1456_.A1_gate
+Setting undriven nets to undef: \_2752_.A_gate
+Setting undriven nets to undef: \_1455_.B_gate
+Setting undriven nets to undef: \_1455_.A_gate
+Setting undriven nets to undef: \_2752_.B_gate
+Setting undriven nets to undef: \_2750_.C_gate
+Setting undriven nets to undef: \_2750_.B_gate
+Setting undriven nets to undef: \_2748_.A_N_gate
+Setting undriven nets to undef: \_1453_.C1_gate
+Setting undriven nets to undef: \_2265_.A_gate
+Setting undriven nets to undef: \_2748_.B_gate
+Setting undriven nets to undef: \_2265_.B_gate
+Setting undriven nets to undef: \_2747_.B_gate
+Setting undriven nets to undef: \_2747_.A_gate
+Setting undriven nets to undef: \_1585_.C_gate
+Setting undriven nets to undef: \_2745_.C_gate
+Setting undriven nets to undef: \_2744_.B_gate
+Setting undriven nets to undef: \_1453_.A2_gate
+Setting undriven nets to undef: \_2744_.A_gate
+Setting undriven nets to undef: \_1453_.A1_gate
+Setting undriven nets to undef: \_2261_.A2_N_gate
+Setting undriven nets to undef: \_2742_.B_gate
+Setting undriven nets to undef: \_2261_.A1_N_gate
+Setting undriven nets to undef: \_1585_.B_gate
+Setting undriven nets to undef: \_2260_.A2_gate
+Setting undriven nets to undef: \_1585_.A_gate
+Setting undriven nets to undef: \_2742_.A_gate
+Setting undriven nets to undef: \_2741_.B_gate
+Setting undriven nets to undef: \_2741_.A_gate
+Setting undriven nets to undef: \_2258_.B_gate
+Setting undriven nets to undef: \_1450_.A1_gate
+Setting undriven nets to undef: \_2739_.B1_gate
+Setting undriven nets to undef: \_2256_.B_gate
+Setting undriven nets to undef: \_2738_.B_gate
+Setting undriven nets to undef: \_2256_.A_N_gate
+Setting undriven nets to undef: \_2738_.A_gate
+Setting undriven nets to undef: \_1583_.C_gate
+Setting undriven nets to undef: \_2737_.B_gate
+Setting undriven nets to undef: \_2737_.A_N_gate
+Setting undriven nets to undef: \_2254_.B_gate
+Setting undriven nets to undef: \_2253_.A_gate
+Setting undriven nets to undef: \_1583_.B_gate
+Setting undriven nets to undef: \_2251_.B1_gate
+Setting undriven nets to undef: \_2251_.A2_gate
+Setting undriven nets to undef: \_2251_.A1_gate
+Setting undriven nets to undef: \_2733_.B_gate
+Setting undriven nets to undef: \_1583_.A_gate
+Setting undriven nets to undef: \_2733_.A_gate
+Setting undriven nets to undef: \_2732_.B_gate
+Setting undriven nets to undef: \_2249_.C_gate
+Setting undriven nets to undef: \_2732_.A_gate
+Setting undriven nets to undef: \_2249_.A_gate
+Setting undriven nets to undef: \_2249_.B_gate
+Setting undriven nets to undef: \_1448_.B_gate
+Setting undriven nets to undef: \_2248_.B_gate
+Setting undriven nets to undef: \_1448_.A_N_gate
+Setting undriven nets to undef: \_2730_.B1_gate
+Setting undriven nets to undef: \_2248_.A_gate
+Setting undriven nets to undef: \_2247_.B_gate
+Setting undriven nets to undef: \_2247_.A_N_gate
+Setting undriven nets to undef: \_2726_.A2_N_gate
+Setting undriven nets to undef: \_2242_.C_gate
+Setting undriven nets to undef: \_2726_.A1_N_gate
+Setting undriven nets to undef: \_2242_.B_gate
+Setting undriven nets to undef: \_2725_.B_gate
+Setting undriven nets to undef: \_2242_.A_gate
+Setting undriven nets to undef: \_1446_.B_gate
+Setting undriven nets to undef: \_2240_.B_gate
+Setting undriven nets to undef: \_2723_.C_gate
+Setting undriven nets to undef: \_2240_.C_gate
+Setting undriven nets to undef: \_2240_.A_gate
+Setting undriven nets to undef: \_2723_.A_gate
+Setting undriven nets to undef: \_2722_.B_gate
+Setting undriven nets to undef: \_2722_.A_gate
+Setting undriven nets to undef: \_1446_.A_gate
+Setting undriven nets to undef: \_2720_.B1_gate
+Setting undriven nets to undef: \_2720_.A2_gate
+Setting undriven nets to undef: \_2718_.B_gate
+Setting undriven nets to undef: \_2718_.A_N_gate
+Setting undriven nets to undef: \_2717_.B_gate
+Setting undriven nets to undef: \_2717_.A_gate
+Setting undriven nets to undef: \_2234_.A2_N_gate
+Setting undriven nets to undef: \_1443_.A1_gate
+Setting undriven nets to undef: \_2715_.C_gate
+Setting undriven nets to undef: \_2234_.A1_N_gate
+Setting undriven nets to undef: \_1442_.B_gate
+Setting undriven nets to undef: \_2232_.B_gate
+Setting undriven nets to undef: \_2714_.B_gate
+Setting undriven nets to undef: \_1442_.A_gate
+Setting undriven nets to undef: \_2714_.A_gate
+Setting undriven nets to undef: \_2231_.B_gate
+Setting undriven nets to undef: \_2231_.A_gate
+Setting undriven nets to undef: \_2712_.B_gate
+Setting undriven nets to undef: \_2712_.A_gate
+Setting undriven nets to undef: \_2229_.B1_gate
+Setting undriven nets to undef: \_2711_.B_gate
+Setting undriven nets to undef: \_2711_.A_N_gate
+Setting undriven nets to undef: \_2229_.A1_gate
+Setting undriven nets to undef: \_2228_.A_gate
+Setting undriven nets to undef: \_2709_.C_gate
+Setting undriven nets to undef: \_2228_.B_gate
+Setting undriven nets to undef: \_1578_.B_gate
+Setting undriven nets to undef: \_1578_.A_gate
+Setting undriven nets to undef: \_2708_.B_gate
+Setting undriven nets to undef: \_1441_.B_gate
+Setting undriven nets to undef: \_2226_.C_gate
+Setting undriven nets to undef: \_2708_.A_gate
+Setting undriven nets to undef: \_2226_.B_gate
+Setting undriven nets to undef: \_2226_.A_gate
+Setting undriven nets to undef: \_1441_.A_N_gate
+Setting undriven nets to undef: \_2706_.B_gate
+Setting undriven nets to undef: \_2224_.C_gate
+Setting undriven nets to undef: \_2706_.A_gate
+Setting undriven nets to undef: \_2705_.B_gate
+Setting undriven nets to undef: \_2224_.B_gate
+Setting undriven nets to undef: \_2224_.A_gate
+Setting undriven nets to undef: \_2705_.A_N_gate
+Setting undriven nets to undef: \_2222_.C_gate
+Setting undriven nets to undef: \_2222_.B_gate
+Setting undriven nets to undef: \_2222_.A_gate
+Setting undriven nets to undef: \_2701_.B_gate
+Setting undriven nets to undef: \_2700_.B_gate
+Setting undriven nets to undef: \_2701_.A_gate
+Setting undriven nets to undef: \_2700_.A_gate
+Setting undriven nets to undef: \_2217_.B_gate
+Setting undriven nets to undef: \_2698_.B1_gate
+Setting undriven nets to undef: \_2217_.A_gate
+Setting undriven nets to undef: \_1575_.B2_gate
+Setting undriven nets to undef: \_1575_.B1_gate
+Setting undriven nets to undef: \_2214_.B1_gate
+Setting undriven nets to undef: \_2214_.B2_gate
+Setting undriven nets to undef: \_2694_.B1_gate
+Setting undriven nets to undef: \_2694_.B2_gate
+Setting undriven nets to undef: \_2212_.B_gate
+Setting undriven nets to undef: \_2211_.A_gate
+Setting undriven nets to undef: \_2211_.B_gate
+Setting undriven nets to undef: \_2692_.B1_gate
+Setting undriven nets to undef: \_2209_.A_gate
+Setting undriven nets to undef: \_2209_.B_gate
+Setting undriven nets to undef: \_2691_.A_gate
+Setting undriven nets to undef: \_2207_.B_gate
+Setting undriven nets to undef: \_2690_.B1_gate
+Setting undriven nets to undef: \_2207_.A_gate
+Setting undriven nets to undef: \_2206_.B_gate
+Setting undriven nets to undef: \_2206_.A_gate
+Setting undriven nets to undef: \_2205_.B_gate
+Setting undriven nets to undef: \_1573_.B_gate
+Setting undriven nets to undef: \_2205_.A_gate
+Setting undriven nets to undef: \_2688_.B_gate
+Setting undriven nets to undef: \_2688_.A_gate
+Setting undriven nets to undef: \_1572_.B_gate
+Setting undriven nets to undef: \_2687_.B_gate
+Setting undriven nets to undef: \_2687_.A_gate
+Setting undriven nets to undef: \_1437_.A2_N_gate
+Setting undriven nets to undef: \_1572_.A_gate
+Setting undriven nets to undef: \_2685_.B1_gate
+Setting undriven nets to undef: \_1437_.A1_N_gate
+Setting undriven nets to undef: \_2684_.B_gate
+Setting undriven nets to undef: \_2684_.A_gate
+Setting undriven nets to undef: \_2682_.B_gate
+Setting undriven nets to undef: \_2199_.B1_gate
+Setting undriven nets to undef: \_2199_.A2_gate
+Setting undriven nets to undef: \_2682_.A_gate
+Setting undriven nets to undef: \_2199_.A3_gate
+Setting undriven nets to undef: \_2681_.B_gate
+Setting undriven nets to undef: \_1436_.B_gate
+Setting undriven nets to undef: \_2681_.A_N_gate
+Setting undriven nets to undef: \_2196_.B_gate
+Setting undriven nets to undef: \_2679_.C_gate
+Setting undriven nets to undef: \_1570_.B_gate
+Setting undriven nets to undef: \_2195_.B_gate
+Setting undriven nets to undef: \_2195_.A_gate
+Setting undriven nets to undef: \_2678_.B_gate
+Setting undriven nets to undef: \_2678_.A_gate
+Setting undriven nets to undef: \_2194_.B_gate
+Setting undriven nets to undef: \_2194_.A_N_gate
+Setting undriven nets to undef: \_2676_.A_gate
+Setting undriven nets to undef: \_1434_.C1_gate
+Setting undriven nets to undef: \_2676_.B_gate
+Setting undriven nets to undef: \_1570_.A_gate
+Setting undriven nets to undef: \_2675_.B_gate
+Setting undriven nets to undef: \_2675_.A_gate
+Setting undriven nets to undef: \_2673_.B_gate
+Setting undriven nets to undef: \_2673_.A_gate
+Setting undriven nets to undef: \_2190_.B2_gate
+Setting undriven nets to undef: \_2190_.B1_gate
+Setting undriven nets to undef: \_2672_.A_gate
+Setting undriven nets to undef: \_2672_.B_gate
+Setting undriven nets to undef: \_1434_.B1_gate
+Setting undriven nets to undef: \_2189_.B_gate
+Setting undriven nets to undef: \_1568_.B_gate
+Setting undriven nets to undef: \_2668_.B_gate
+Setting undriven nets to undef: \_2186_.B1_gate
+Setting undriven nets to undef: \_2668_.A_gate
+Setting undriven nets to undef: \_2667_.B_gate
+Setting undriven nets to undef: \_1568_.A_gate
+Setting undriven nets to undef: \_2667_.A_N_gate
+Setting undriven nets to undef: \_2184_.B1_gate
+Setting undriven nets to undef: \_2184_.A3_gate
+Setting undriven nets to undef: \_1567_.B_gate
+Setting undriven nets to undef: $auto$maccmap.cc:240:synth$214.X_gold [23:6]
+Setting undriven nets to undef: \_2663_.A_gate
+Setting undriven nets to undef: \_2181_.B1_gate
+Setting undriven nets to undef: \_2181_.A3_gate
+Setting undriven nets to undef: \_2663_.B_gate
+Setting undriven nets to undef: \_2181_.A2_gate
+Setting undriven nets to undef: $auto$maccmap.cc:240:synth$174.X_gold [23:6]
+Setting undriven nets to undef: \_2662_.B_gate
+Setting undriven nets to undef: \_1567_.A_gate
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$213.Y_gold [22:5]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$210.Y_gold [22:4]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$204.Y_gold [20:3]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$198.Y_gold [17:2]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$170.Y_gold [22:4]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$198.A_gold [15:1]
+Setting undriven nets to undef: \_2180_.A2_gate
+Setting undriven nets to undef: \_2662_.A_gate
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$173.Y_gold [22:5]
+Setting undriven nets to undef: \_1566_.B_gate
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$164.Y_gold [20:3]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$158.Y_gold [17:2]
+Setting undriven nets to undef: $auto$maccmap.cc:114:fulladd$158.A_gold [15:1]
+Setting undriven nets to undef: \_2180_.A1_gate
+Setting undriven nets to undef: \_2179_.C_N_gate
+Setting undriven nets to undef: $auto$alumacc.cc:495:replace_alu$60.X_gold [15:1]
+Setting undriven nets to undef: \_2660_.B1_gate
+Setting undriven nets to undef: \_1566_.A_gate
+Setting undriven nets to undef: \_2178_.A_gate
+Setting undriven nets to undef: \_2178_.B_gate
+Setting undriven nets to undef: \_2177_.A_gate
+Setting undriven nets to undef: \_2176_.B1_gate
+Setting undriven nets to undef: \_1431_.A1_gate
+Setting undriven nets to undef: \_2655_.B1_gate
+Setting undriven nets to undef: \_2174_.A2_N_gate
+Setting undriven nets to undef: \_2655_.A3_gate
+Setting undriven nets to undef: \_2655_.A2_gate
+Setting undriven nets to undef: \_2174_.A1_N_gate
+Setting undriven nets to undef: \_1430_.B_gate
+Setting undriven nets to undef: \_1430_.A_gate
+Setting undriven nets to undef: \_2653_.C_gate
+Setting undriven nets to undef: \_2171_.B1_gate
+Setting undriven nets to undef: \_2652_.A_gate
+Setting undriven nets to undef: \_2652_.B_gate
+Setting undriven nets to undef: \_2169_.A_gate
+Setting undriven nets to undef: \_2168_.B_gate
+Setting undriven nets to undef: \_2650_.C1_gate
+Setting undriven nets to undef: \_2650_.B1_gate
+Setting undriven nets to undef: \_2168_.A_gate
+Setting undriven nets to undef: \_2650_.A2_gate
+Setting undriven nets to undef: \_2650_.A1_gate
+Setting undriven nets to undef: \_2166_.A_N_gate
+Setting undriven nets to undef: \_2166_.B_gate
+Setting undriven nets to undef: \_2165_.B_gate
+Setting undriven nets to undef: \_2648_.C1_gate
+Setting undriven nets to undef: \_2164_.B_gate
+Setting undriven nets to undef: \_2648_.B1_gate
+Setting undriven nets to undef: \_2164_.A_gate
+Setting undriven nets to undef: \_2648_.A1_gate
+Setting undriven nets to undef: \_2646_.B1_gate
+Setting undriven nets to undef: \_2162_.B_gate
+Setting undriven nets to undef: \_2646_.A2_gate
+Setting undriven nets to undef: \_2645_.B_gate
+Setting undriven nets to undef: \_1428_.B_N_gate
+Setting undriven nets to undef: \_2645_.A_gate
+Setting undriven nets to undef: \_1428_.A_N_gate
+Setting undriven nets to undef: \_2643_.B_gate
+Setting undriven nets to undef: \_2643_.A_gate
+Setting undriven nets to undef: \_2159_.B1_gate
+Setting undriven nets to undef: \_2642_.A_gate
+Setting undriven nets to undef: \_2158_.B2_gate
+Setting undriven nets to undef: \_2641_.B_gate
+Setting undriven nets to undef: \_2158_.B1_gate
+Setting undriven nets to undef: \_2641_.A_gate
+Setting undriven nets to undef: \_2639_.B1_gate
+Setting undriven nets to undef: \_2156_.B1_gate
+Setting undriven nets to undef: \_2638_.B_gate
+Setting undriven nets to undef: \_2638_.A_gate
+Setting undriven nets to undef: \_2155_.B_gate
+Setting undriven nets to undef: \_2155_.A_gate
+Setting undriven nets to undef: \_2636_.B_gate
+Setting undriven nets to undef: \_2636_.A_gate
+Setting undriven nets to undef: \_2635_.B_gate
+Setting undriven nets to undef: \_2153_.B_gate
+Setting undriven nets to undef: \_2635_.A_gate
+Setting undriven nets to undef: \_2153_.C_gate
+Setting undriven nets to undef: \_2151_.A_N_gate
+Setting undriven nets to undef: \_2151_.B_gate
+Setting undriven nets to undef: \_2633_.C_gate
+Setting undriven nets to undef: \_2150_.B_gate
+Setting undriven nets to undef: \_2632_.B_gate
+Setting undriven nets to undef: \_1425_.A1_gate
+Setting undriven nets to undef: \_2632_.A_gate
+Setting undriven nets to undef: \_2150_.A_gate
+Setting undriven nets to undef: \_2149_.B_gate
+Setting undriven nets to undef: \_2631_.A_N_gate
+Setting undriven nets to undef: \_2149_.A_gate
+Setting undriven nets to undef: \_2631_.B_gate
+Setting undriven nets to undef: \_2147_.C_gate
+Setting undriven nets to undef: \_2146_.B_gate
+Setting undriven nets to undef: \_2146_.A_gate
+Setting undriven nets to undef: \_1560_.B1_gate
+Setting undriven nets to undef: \_2627_.B_gate
+Setting undriven nets to undef: \_2627_.A_gate
+Setting undriven nets to undef: \_2626_.B_gate
+Setting undriven nets to undef: \_2144_.A_gate
+Setting undriven nets to undef: \_2626_.A_N_gate
+Setting undriven nets to undef: \_1560_.A3_gate
+Setting undriven nets to undef: \_1560_.A2_gate
+Setting undriven nets to undef: \_2140_.A2_N_gate
+Setting undriven nets to undef: \_2622_.B_gate
+Setting undriven nets to undef: \_2140_.A1_N_gate
+Setting undriven nets to undef: \_2622_.A_gate
+Setting undriven nets to undef: \_2621_.B_gate
+Setting undriven nets to undef: \_2139_.B_gate
+Setting undriven nets to undef: \_2621_.A_gate
+Setting undriven nets to undef: \_2137_.C_gate
+Setting undriven nets to undef: \_2619_.B1_gate
+Setting undriven nets to undef: \_2136_.A_gate
+Setting undriven nets to undef: \_2136_.B_gate
+Setting undriven nets to undef: \_2134_.C_gate
+Setting undriven nets to undef: \_2134_.B_gate
+Setting undriven nets to undef: \_2132_.B_gate
+Setting undriven nets to undef: \_2132_.A_N_gate
+Setting undriven nets to undef: \_2615_.A2_N_gate
+Setting undriven nets to undef: \_1557_.B_gate
+Setting undriven nets to undef: \_2615_.A1_N_gate
+Setting undriven nets to undef: \_2131_.B_gate
+Setting undriven nets to undef: \_2131_.A_gate
+Setting undriven nets to undef: \_2613_.B1_gate
+Setting undriven nets to undef: \_2129_.C_gate
+Setting undriven nets to undef: \_2612_.B_gate
+Setting undriven nets to undef: \_2612_.A_gate
+Setting undriven nets to undef: \_2127_.B_gate
+Setting undriven nets to undef: \_2127_.A_gate
+Setting undriven nets to undef: \_2126_.B_gate
+Setting undriven nets to undef: \_2610_.C_gate
+Setting undriven nets to undef: \_2126_.A_gate
+Setting undriven nets to undef: \_1556_.B_gate
+Setting undriven nets to undef: \_2610_.A_gate
+Setting undriven nets to undef: \_2610_.B_gate
+Setting undriven nets to undef: \_1556_.A_gate
+Setting undriven nets to undef: \_1555_.B_gate
+Setting undriven nets to undef: \_2608_.B_gate
+Setting undriven nets to undef: \_2608_.A_N_gate
+Setting undriven nets to undef: \_1555_.A_N_gate
+Setting undriven nets to undef: \_2123_.B_gate
+Setting undriven nets to undef: \_2606_.B_gate
+Setting undriven nets to undef: \_2122_.B_gate
+Setting undriven nets to undef: \_2123_.A_gate
+Setting undriven nets to undef: \_2606_.A_N_gate
+Setting undriven nets to undef: \_2122_.A_gate
+Setting undriven nets to undef: \_2605_.B_gate
+Setting undriven nets to undef: \_2120_.B1_gate
+Setting undriven nets to undef: \_2603_.A_gate
+Setting undriven nets to undef: \_2602_.C_gate
+Setting undriven nets to undef: \_2602_.B_gate
+Setting undriven nets to undef: \_2602_.A_gate
+Setting undriven nets to undef: \_2600_.B1_gate
+Setting undriven nets to undef: \_2116_.B2_gate
+Setting undriven nets to undef: \_2599_.B_gate
+Setting undriven nets to undef: \_2599_.A_gate
+Setting undriven nets to undef: \_2116_.B1_gate
+Setting undriven nets to undef: \_2597_.B_gate
+Setting undriven nets to undef: \_2597_.A_gate
+Setting undriven nets to undef: \_2114_.B1_gate
+Setting undriven nets to undef: \_2596_.B_gate
+Setting undriven nets to undef: \_2596_.A_gate
+Setting undriven nets to undef: \_2113_.A_gate
+Setting undriven nets to undef: \_2113_.B_gate
+Setting undriven nets to undef: \_2594_.C_gate
+Setting undriven nets to undef: \_2594_.A_gate
+Setting undriven nets to undef: \_2594_.B_gate
+Setting undriven nets to undef: \_2111_.C_gate
+Setting undriven nets to undef: \_2111_.B_gate
+Setting undriven nets to undef: \_1415_.A_gate
+Setting undriven nets to undef: \_2592_.B2_gate
+Setting undriven nets to undef: \_2592_.B1_gate
+Setting undriven nets to undef: \_2109_.B_gate
+Setting undriven nets to undef: \_2109_.A_N_gate
+Setting undriven nets to undef: \_2108_.B_gate
+Setting undriven nets to undef: \_2591_.A_gate
+Setting undriven nets to undef: \_2108_.A_gate
+Setting undriven nets to undef: \_1551_.B2_gate
+Setting undriven nets to undef: \_1551_.B1_gate
+Setting undriven nets to undef: \_2589_.C_gate
+Setting undriven nets to undef: \_2106_.C_gate
+Setting undriven nets to undef: \_2105_.B_gate
+Setting undriven nets to undef: \_2105_.A_gate
+Setting undriven nets to undef: \_2103_.A_gate
+Setting undriven nets to undef: \_2586_.B_gate
+Setting undriven nets to undef: \_2103_.B_gate
+Setting undriven nets to undef: \_2586_.A_gate
+Setting undriven nets to undef: \_2102_.B_gate
+Setting undriven nets to undef: \_2585_.A_N_gate
+Setting undriven nets to undef: \_2102_.A_gate
+Setting undriven nets to undef: \_1413_.A_gate
+Setting undriven nets to undef: \_2585_.B_gate
+Setting undriven nets to undef: \_2100_.B1_gate
+Setting undriven nets to undef: \_2099_.A_gate
+Setting undriven nets to undef: \_2099_.B_gate
+Setting undriven nets to undef: \_2581_.B_gate
+Setting undriven nets to undef: \_2098_.A_N_gate
+Setting undriven nets to undef: \_2581_.A_gate
+Setting undriven nets to undef: \_2098_.B_gate
+Setting undriven nets to undef: \_1550_.B_gate
+Setting undriven nets to undef: \_2579_.B1_gate
+Setting undriven nets to undef: \_2578_.A_gate
+Setting undriven nets to undef: \_2577_.C_gate
+Setting undriven nets to undef: \_2094_.B_gate
+Setting undriven nets to undef: \_2093_.B_gate
+Setting undriven nets to undef: \_2094_.A_gate
+Setting undriven nets to undef: \_2093_.A_gate
+Setting undriven nets to undef: \_2091_.B1_gate
+Setting undriven nets to undef: \_2574_.A_gate
+Setting undriven nets to undef: \_2572_.B1_gate
+Setting undriven nets to undef: \_2572_.B2_gate
+Setting undriven nets to undef: \_2571_.B_gate
+Setting undriven nets to undef: \_2569_.C_gate
+Setting undriven nets to undef: \_2087_.A2_N_gate
+Setting undriven nets to undef: \_2087_.A1_N_gate
+Setting undriven nets to undef: \_2086_.B_gate
+Setting undriven nets to undef: \_2568_.B_gate
+Setting undriven nets to undef: \_2568_.A_gate
+Setting undriven nets to undef: \_1547_.B1_gate
+Setting undriven nets to undef: \_2084_.C_gate
+Setting undriven nets to undef: \_2566_.B1_gate
+Setting undriven nets to undef: \_2566_.A2_gate
+Setting undriven nets to undef: \_2084_.A_gate
+Setting undriven nets to undef: \_2083_.B_gate
+Setting undriven nets to undef: \_2566_.A1_gate
+Setting undriven nets to undef: \_2083_.A_gate
+Setting undriven nets to undef: \_2564_.B_gate
+Setting undriven nets to undef: \_2564_.A_N_gate
+Setting undriven nets to undef: \_2081_.A2_gate
+Setting undriven nets to undef: \_2081_.B1_gate
+Setting undriven nets to undef: \_2562_.B_gate
+Setting undriven nets to undef: \_2562_.A_N_gate
+Setting undriven nets to undef: \_2561_.B_gate
+Setting undriven nets to undef: \_2079_.B_gate
+Setting undriven nets to undef: \_2079_.A_N_gate
+Setting undriven nets to undef: \_2561_.A_gate
+Setting undriven nets to undef: \_2078_.A_gate
+Setting undriven nets to undef: \_2078_.B_gate
+Setting undriven nets to undef: \_2559_.C_gate
+Setting undriven nets to undef: \_2559_.A_gate
+Setting undriven nets to undef: \_2076_.C_gate
+Setting undriven nets to undef: \_2557_.A_gate
+Setting undriven nets to undef: \_2075_.A_gate
+Setting undriven nets to undef: \_2556_.B1_gate
+Setting undriven nets to undef: \_2075_.B_gate
+Setting undriven nets to undef: \_2556_.A1_gate
+Setting undriven nets to undef: \_2073_.B_gate
+Setting undriven nets to undef: \_2555_.B_gate
+Setting undriven nets to undef: \_2073_.A_gate
+Setting undriven nets to undef: \_2555_.A_gate
+Setting undriven nets to undef: \_1545_.B2_gate
+Setting undriven nets to undef: \_2072_.B_gate
+Setting undriven nets to undef: \_1545_.B1_gate
+Setting undriven nets to undef: \_2072_.A_N_gate
+Setting undriven nets to undef: \_2553_.B_gate
+Setting undriven nets to undef: \_2553_.A_gate
+Setting undriven nets to undef: \_2552_.A_gate
+Setting undriven nets to undef: \_2552_.B_gate
+Setting undriven nets to undef: \_2070_.C_gate
+Setting undriven nets to undef: \_2069_.B_gate
+Setting undriven nets to undef: \_2069_.A_gate
+Setting undriven nets to undef: \_2550_.C_gate
+Setting undriven nets to undef: \_2550_.B_gate
+Setting undriven nets to undef: \_2550_.A_gate
+Setting undriven nets to undef: \_2067_.B_gate
+Setting undriven nets to undef: \_2549_.B2_gate
+Setting undriven nets to undef: \_2067_.A_gate
+Setting undriven nets to undef: \_2066_.A_N_gate
+Setting undriven nets to undef: \_2066_.B_gate
+Setting undriven nets to undef: \_2548_.A_N_gate
+Setting undriven nets to undef: \_2547_.A_gate
+Setting undriven nets to undef: \_2062_.B_gate
+Setting undriven nets to undef: \_2062_.A_gate
+Setting undriven nets to undef: \_2061_.A_gate
+Setting undriven nets to undef: \_2061_.B_gate
+Setting undriven nets to undef: \_2543_.B_gate
+Setting undriven nets to undef: \_2543_.A_gate
+Setting undriven nets to undef: \_1542_.B2_gate
+Setting undriven nets to undef: \_2059_.B1_gate
+Setting undriven nets to undef: \_1542_.B1_gate
+Setting undriven nets to undef: \_2542_.A_N_gate
+Setting undriven nets to undef: \_2542_.B_gate
+Setting undriven nets to undef: \_2538_.B_gate
+Setting undriven nets to undef: \_2055_.B2_gate
+Setting undriven nets to undef: \_2055_.B1_gate
+Setting undriven nets to undef: \_2538_.A_gate
+Setting undriven nets to undef: \_2537_.B_gate
+Setting undriven nets to undef: \_2537_.A_gate
+Setting undriven nets to undef: \_2053_.B1_gate
+Setting undriven nets to undef: \_2052_.A_gate
+Setting undriven nets to undef: \_2051_.B1_gate
+Setting undriven nets to undef: \_2533_.A_gate
+Setting undriven nets to undef: \_2049_.B_gate
+Setting undriven nets to undef: \_2049_.A_gate
+Setting undriven nets to undef: \_2048_.B_gate
+Setting undriven nets to undef: \_2048_.A_gate
+Setting undriven nets to undef: \_2531_.A2_N_gate
+Setting undriven nets to undef: \_2531_.A1_N_gate
+Setting undriven nets to undef: \_2046_.B1_gate
+Setting undriven nets to undef: \_2529_.B1_gate
+Setting undriven nets to undef: \_2529_.A1_gate
+Setting undriven nets to undef: \_2045_.B_gate
+Setting undriven nets to undef: \_2045_.A_gate
+Setting undriven nets to undef: \_1539_.A2_N_gate
+Setting undriven nets to undef: \_2528_.B_gate
+Setting undriven nets to undef: \_2528_.A_gate
+Setting undriven nets to undef: \_1539_.A1_N_gate
+Setting undriven nets to undef: \_2043_.B_gate
+Setting undriven nets to undef: \_2043_.A_gate
+Setting undriven nets to undef: \_2042_.A_N_gate
+Setting undriven nets to undef: \_2526_.C_gate
+Setting undriven nets to undef: \_2042_.B_gate
+Setting undriven nets to undef: \_2040_.C_gate
+Setting undriven nets to undef: \_2524_.B_gate
+Setting undriven nets to undef: \_2524_.A_N_gate
+Setting undriven nets to undef: \_2039_.B_gate
+Setting undriven nets to undef: \_2039_.A_gate
+Setting undriven nets to undef: \_2522_.B_gate
+Setting undriven nets to undef: \_2522_.A_N_gate
+Setting undriven nets to undef: \_2521_.B_gate
+Setting undriven nets to undef: \_2037_.B_gate
+Setting undriven nets to undef: \_2037_.A_gate
+Setting undriven nets to undef: \_2036_.B_gate
+Setting undriven nets to undef: \_2036_.A_gate
+Setting undriven nets to undef: \_2521_.A_gate
+Setting undriven nets to undef: \_2519_.C_gate
+Setting undriven nets to undef: \_2519_.A_gate
+Setting undriven nets to undef: \_2034_.B_gate
+Setting undriven nets to undef: \_2034_.A_gate
+Setting undriven nets to undef: \_2033_.B_gate
+Setting undriven nets to undef: \_2033_.A_gate
+Setting undriven nets to undef: \_2517_.A_gate
+Setting undriven nets to undef: \_2516_.B1_gate
+Setting undriven nets to undef: \_2516_.A1_gate
+Setting undriven nets to undef: \_2515_.B_gate
+Setting undriven nets to undef: \_1536_.A1_gate
+Setting undriven nets to undef: \_2515_.A_gate
+Setting undriven nets to undef: \_2513_.B_gate
+Setting undriven nets to undef: \_2513_.A_gate
+Setting undriven nets to undef: \_2029_.A_gate
+Setting undriven nets to undef: \_2029_.B_gate
+Setting undriven nets to undef: \_2512_.B_gate
+Setting undriven nets to undef: \_2028_.B_gate
+Setting undriven nets to undef: \_2028_.A_N_gate
+Setting undriven nets to undef: \_2511_.A_gate
+Setting undriven nets to undef: \_2510_.B_gate
+Setting undriven nets to undef: \_2510_.A_gate
+Setting undriven nets to undef: \_2509_.B2_gate
+Setting undriven nets to undef: \_1535_.B_gate
+Setting undriven nets to undef: \_2024_.B_gate
+Setting undriven nets to undef: \_2024_.A_gate
+Setting undriven nets to undef: \_1535_.A_gate
+Setting undriven nets to undef: \_2508_.A_N_gate
+Setting undriven nets to undef: \_2023_.A_gate
+Setting undriven nets to undef: \_2507_.A_gate
+Setting undriven nets to undef: \_2023_.B_gate
+Setting undriven nets to undef: \_2021_.B1_gate
+Setting undriven nets to undef: \_2503_.B_gate
+Setting undriven nets to undef: \_2503_.A_gate
+Setting undriven nets to undef: \_2501_.C_gate
+Setting undriven nets to undef: \_2016_.B1_gate
+Setting undriven nets to undef: \_2016_.A3_gate
+Setting undriven nets to undef: \_2016_.A2_gate
+Setting undriven nets to undef: \_2500_.B_gate
+Setting undriven nets to undef: \_2500_.A_gate
+Setting undriven nets to undef: \_2014_.C_gate
+Setting undriven nets to undef: \_2013_.B_gate
+Setting undriven nets to undef: \_2013_.A_gate
+Setting undriven nets to undef: \_2497_.B_gate
+Setting undriven nets to undef: \_2497_.A_gate
+Setting undriven nets to undef: \_2496_.B_gate
+Setting undriven nets to undef: \_2496_.A_gate
+Setting undriven nets to undef: \_2011_.C1_gate
+Setting undriven nets to undef: \_2011_.A2_gate
+Setting undriven nets to undef: \_2011_.B1_gate
+Setting undriven nets to undef: \_2011_.A1_gate
+Setting undriven nets to undef: \_1532_.A1_gate
+Setting undriven nets to undef: \_2009_.C1_gate
+Setting undriven nets to undef: \_2009_.B1_gate
+Setting undriven nets to undef: \_2009_.A1_gate
+Setting undriven nets to undef: \_2492_.A_gate
+Setting undriven nets to undef: \_2007_.A2_gate
+Setting undriven nets to undef: \_2007_.B1_gate
+Setting undriven nets to undef: \_2006_.B_gate
+Setting undriven nets to undef: \_2006_.A_gate
+Setting undriven nets to undef: \_2490_.A2_N_gate
+Setting undriven nets to undef: \_2490_.A1_N_gate
+Setting undriven nets to undef: \_2489_.B_gate
+Setting undriven nets to undef: \_2004_.B_gate
+Setting undriven nets to undef: \_2004_.A_gate
+Setting undriven nets to undef: \_2003_.A_gate
+Setting undriven nets to undef: \_2002_.B_gate
+Setting undriven nets to undef: \_2487_.B1_gate
+Setting undriven nets to undef: \_2002_.A_gate
+Setting undriven nets to undef: \_2487_.A2_gate
+Setting undriven nets to undef: \_2000_.B1_gate
+Setting undriven nets to undef: \_1999_.B_gate
+Setting undriven nets to undef: \_1999_.A_gate
+Setting undriven nets to undef: \_2485_.A_gate
+Setting undriven nets to undef: \_2484_.B1_gate
+Setting undriven nets to undef: \_1997_.A_gate
+Setting undriven nets to undef: \_1997_.B_gate
+Setting undriven nets to undef: \_1996_.B_gate
+Setting undriven nets to undef: \_1996_.A_gate
+Setting undriven nets to undef: \_2483_.B_gate
+Setting undriven nets to undef: \_1994_.C_gate
+Setting undriven nets to undef: \_2483_.A_gate
+Setting undriven nets to undef: \_1993_.B_gate
+Setting undriven nets to undef: \_1530_.A2_N_gate
+Setting undriven nets to undef: \_1993_.A_gate
+Setting undriven nets to undef: \_2481_.C_gate
+Setting undriven nets to undef: \_1992_.B_gate
+Setting undriven nets to undef: \_1992_.A_N_gate
+Setting undriven nets to undef: \_2481_.B_gate
+Setting undriven nets to undef: \_1530_.A1_N_gate
+Setting undriven nets to undef: \_2481_.A_gate
+Setting undriven nets to undef: \_2479_.C1_gate
+Setting undriven nets to undef: \_2479_.B1_gate
+Setting undriven nets to undef: \_1988_.B_gate
+Setting undriven nets to undef: \_1988_.A_gate
+Setting undriven nets to undef: \_1987_.B_gate
+Setting undriven nets to undef: \_1987_.A_N_gate
+Setting undriven nets to undef: \_2477_.C_gate
+Setting undriven nets to undef: \_2477_.A_gate
+Setting undriven nets to undef: \_2475_.A_gate
+Setting undriven nets to undef: \_2474_.B1_gate
+Setting undriven nets to undef: \_1983_.B_gate
+Setting undriven nets to undef: \_1983_.A_gate
+Setting undriven nets to undef: \_2474_.A1_gate
+Setting undriven nets to undef: \_1982_.B_gate
+Setting undriven nets to undef: \_2474_.A2_gate
+Setting undriven nets to undef: \_2473_.A_gate
+Setting undriven nets to undef: \_2473_.B_gate
+Setting undriven nets to undef: \_1982_.A_gate
+Setting undriven nets to undef: \_1980_.B1_gate
+Setting undriven nets to undef: \_2471_.B_gate
+Setting undriven nets to undef: \_2471_.A_gate
+Setting undriven nets to undef: \_2470_.B_gate
+Setting undriven nets to undef: \_2469_.A_gate
+Setting undriven nets to undef: \_2468_.B_gate
+Setting undriven nets to undef: \_1527_.A2_N_gate
+Setting undriven nets to undef: \_1976_.A1_N_gate
+Setting undriven nets to undef: \_2468_.A_gate
+Setting undriven nets to undef: \_2467_.B2_gate
+Setting undriven nets to undef: \_1976_.A2_N_gate
+Setting undriven nets to undef: \_1974_.B1_gate
+Setting undriven nets to undef: \_2466_.A_N_gate
+Setting undriven nets to undef: \_2465_.A_gate
+Setting undriven nets to undef: \_1973_.B_gate
+Setting undriven nets to undef: \_1973_.A_gate
+Setting undriven nets to undef: \_1527_.A1_N_gate
+Setting undriven nets to undef: \_1971_.C_gate
+Setting undriven nets to undef: \_1971_.B_gate
+Setting undriven nets to undef: \_1971_.A_gate
+Setting undriven nets to undef: \_1969_.B_gate
+Setting undriven nets to undef: \_1969_.A_N_gate
+Setting undriven nets to undef: \_2461_.B_gate
+Setting undriven nets to undef: \_1967_.B_gate
+Setting undriven nets to undef: \_2461_.A_gate
+Setting undriven nets to undef: \_1967_.A_N_gate
+Setting undriven nets to undef: \_1966_.B_gate
+Setting undriven nets to undef: \_1964_.A_gate
+Setting undriven nets to undef: \_1963_.A_gate
+Setting undriven nets to undef: \_2459_.C_gate
+Setting undriven nets to undef: \_1963_.B_gate
+Setting undriven nets to undef: \_1963_.C_gate
+Setting undriven nets to undef: \_2458_.A_gate
+Setting undriven nets to undef: \_2458_.B_gate
+Setting undriven nets to undef: \_2455_.A_gate
+Setting undriven nets to undef: \_2455_.B_gate
+Setting undriven nets to undef: \_2454_.A_gate
+Setting undriven nets to undef: \_2454_.B_gate
+Setting undriven nets to undef: \_1524_.A2_N_gate
+Setting undriven nets to undef: \_2450_.B1_gate
+Setting undriven nets to undef: \_2449_.B1_gate
+Setting undriven nets to undef: \_2449_.B2_gate
+Setting undriven nets to undef: \_2448_.B_gate
+Setting undriven nets to undef: \_1524_.A1_N_gate
+Setting undriven nets to undef: \_2446_.B1_gate
+Setting undriven nets to undef: \_2446_.A1_gate
+Setting undriven nets to undef: \_2445_.A_gate
+Setting undriven nets to undef: \_2443_.B1_gate
+Setting undriven nets to undef: \_2443_.A1_gate
+Setting undriven nets to undef: \_2443_.A2_gate
+Setting undriven nets to undef: \_2441_.B_gate
+Setting undriven nets to undef: \_2441_.C_gate
+Setting undriven nets to undef: \_2441_.A_gate
+Setting undriven nets to undef: \_2439_.A2_gate
+Setting undriven nets to undef: \_2439_.B1_gate
+Setting undriven nets to undef: \_2438_.B_gate
+Setting undriven nets to undef: \_2438_.A_gate
+Setting undriven nets to undef: \_2436_.C_gate
+Setting undriven nets to undef: \_2436_.A_gate
+Setting undriven nets to undef: \_2436_.B_gate
+Setting undriven nets to undef: \_1522_.A2_gate
+Setting undriven nets to undef: \_2434_.B1_gate
+Setting undriven nets to undef: \_2432_.B_gate
+Setting undriven nets to undef: \_2434_.A1_gate
+Setting undriven nets to undef: \_2432_.A_gate
+Setting undriven nets to undef: \_2434_.A2_gate
+Setting undriven nets to undef: \_2431_.B_gate
+Setting undriven nets to undef: \_2430_.A_gate
+Setting undriven nets to undef: \_2429_.A_gate
+Setting undriven nets to undef: \_2429_.B_gate
+Setting undriven nets to undef: \_2428_.B2_gate
+Setting undriven nets to undef: \_2427_.A_N_gate
+Setting undriven nets to undef: \_2426_.A_gate
+Setting undriven nets to undef: \_1520_.A1_gate
+Setting undriven nets to undef: \_2422_.A_gate
+Setting undriven nets to undef: \_2422_.B_gate
+Setting undriven nets to undef: \_2420_.C_gate
+Setting undriven nets to undef: \_2419_.A_gate
+Setting undriven nets to undef: \_2419_.B_gate
+Setting undriven nets to undef: \_2416_.A_gate
+Setting undriven nets to undef: \_2416_.B_gate
+Setting undriven nets to undef: \_2414_.C_gate
+Setting undriven nets to undef: \_2415_.A_gate
+Setting undriven nets to undef: \_1647_.A_gate
+Setting undriven nets to undef: \_1647_.B_gate
+Setting undriven nets to undef: \_1647_.C_gate
+Setting undriven nets to undef: \_1649_.A1_gate
+Setting undriven nets to undef: \_1649_.B1_gate
+Setting undriven nets to undef: \_1649_.C1_gate
+Setting undriven nets to undef: \_1651_.A1_gate
+Setting undriven nets to undef: \_1651_.A2_gate
+Setting undriven nets to undef: \_1651_.B1_gate
+Setting undriven nets to undef: \_1653_.B_gate
+Setting undriven nets to undef: \_1653_.C_gate
+Setting undriven nets to undef: \_1519_.B_gate
+Setting undriven nets to undef: \_1519_.A_gate
+Setting undriven nets to undef: \_1655_.A2_gate
+Setting undriven nets to undef: \_1518_.B_gate
+Setting undriven nets to undef: \_1518_.A_gate
+Setting undriven nets to undef: \_1655_.A3_gate
+Setting undriven nets to undef: \_1655_.B1_gate
+Setting undriven nets to undef: \_2410_.B1_gate
+Setting undriven nets to undef: \_2408_.A2_N_gate
+
+25. Executing HIERARCHY pass (managing design hierarchy).
+
+25.1. Analyzing design hierarchy..
+Top module:  \equiv
+
+25.2. Analyzing design hierarchy..
+Top module:  \equiv
+Removing unused module `\gate'.
+Removing unused module `\gold'.
+Removed 2 unused modules.
+
+26. Executing EQUIV_STRUCT pass.
+Running equiv_struct on module equiv:
+  Starting iteration 1.
+    Fwd merging 16 $equiv cells (from group of 16) using strategy deduplicate:
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14005 and $auto$equiv_make.cc:294:find_same_wires$14004.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14003 and $auto$equiv_make.cc:294:find_same_wires$14002.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14001 and $auto$equiv_make.cc:294:find_same_wires$14000.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13999 and $auto$equiv_make.cc:294:find_same_wires$13998.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13997 and $auto$equiv_make.cc:294:find_same_wires$13996.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13995 and $auto$equiv_make.cc:294:find_same_wires$13994.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13993 and $auto$equiv_make.cc:294:find_same_wires$13992.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13991 and $auto$equiv_make.cc:294:find_same_wires$13990.
+  Starting iteration 2.
+    Fwd merging 8 $equiv cells (from group of 8) using strategy deduplicate:
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14005 and $auto$equiv_make.cc:294:find_same_wires$14003.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14001 and $auto$equiv_make.cc:294:find_same_wires$13999.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13997 and $auto$equiv_make.cc:294:find_same_wires$13995.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13993 and $auto$equiv_make.cc:294:find_same_wires$13991.
+  Starting iteration 3.
+    Fwd merging 4 $equiv cells (from group of 4) using strategy deduplicate:
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14005 and $auto$equiv_make.cc:294:find_same_wires$14001.
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$13997 and $auto$equiv_make.cc:294:find_same_wires$13993.
+  Starting iteration 4.
+    Fwd merging 2 $equiv cells (from group of 2) using strategy deduplicate:
+      Merging cells $auto$equiv_make.cc:294:find_same_wires$14005 and $auto$equiv_make.cc:294:find_same_wires$13997.
+  Starting iteration 5.
+    Nothing to merge.
+  Performed a total of 15 merges in module equiv.
+
+27. Executing EQUIV_SIMPLE pass.
+Found 114 unproven $equiv cells (8 groups) in equiv:
+  Trying to prove $equiv for \out_valid: failed.
+ Grouping SAT models for \product:
+  Trying to prove $equiv for \product [0]: failed.
+  Trying to prove $equiv for \product [1]: failed.
+  Trying to prove $equiv for \product [2]: failed.
+  Trying to prove $equiv for \product [3]: failed.
+  Trying to prove $equiv for \product [4]: failed.
+  Trying to prove $equiv for \product [5]: failed.
+  Trying to prove $equiv for \product [6]: failed.
+  Trying to prove $equiv for \product [7]: failed.
+  Trying to prove $equiv for \product [8]: failed.
+  Trying to prove $equiv for \product [9]: failed.
+  Trying to prove $equiv for \product [10]: failed.
+  Trying to prove $equiv for \product [11]: failed.
+  Trying to prove $equiv for \product [12]: failed.
+  Trying to prove $equiv for \product [13]: failed.
+  Trying to prove $equiv for \product [14]: failed.
+  Trying to prove $equiv for \product [15]: failed.
+  Trying to prove $equiv for \product [16]: failed.
+  Trying to prove $equiv for \product [17]: failed.
+  Trying to prove $equiv for \product [18]: failed.
+  Trying to prove $equiv for \product [19]: failed.
+  Trying to prove $equiv for \product [20]: failed.
+  Trying to prove $equiv for \product [21]: failed.
+  Trying to prove $equiv for \product [22]: failed.
+  Trying to prove $equiv for \product [23]: failed.
+  Trying to prove $equiv for \product [24]: failed.
+  Trying to prove $equiv for \product [25]: failed.
+  Trying to prove $equiv for \product [26]: failed.
+  Trying to prove $equiv for \product [27]: failed.
+  Trying to prove $equiv for \product [28]: failed.
+  Trying to prove $equiv for \product [29]: failed.
+  Trying to prove $equiv for \product [30]: failed.
+  Trying to prove $equiv for \product [31]: failed.
+ Grouping SAT models for \a_extended [15:0]:
+  Trying to prove $equiv for \a_extended [0]: success!
+  Trying to prove $equiv for \a_extended [1]: success!
+  Trying to prove $equiv for \a_extended [2]: success!
+  Trying to prove $equiv for \a_extended [3]: success!
+  Trying to prove $equiv for \a_extended [4]: success!
+  Trying to prove $equiv for \a_extended [5]: success!
+  Trying to prove $equiv for \a_extended [6]: success!
+  Trying to prove $equiv for \a_extended [7]: success!
+  Trying to prove $equiv for \a_extended [8]: success!
+  Trying to prove $equiv for \a_extended [9]: success!
+  Trying to prove $equiv for \a_extended [10]: success!
+  Trying to prove $equiv for \a_extended [11]: success!
+  Trying to prove $equiv for \a_extended [12]: success!
+  Trying to prove $equiv for \a_extended [13]: success!
+  Trying to prove $equiv for \a_extended [14]: success!
+  Trying to prove $equiv for \a_extended [15]: success!
+ Grouping SAT models for \b_low_extended:
+  Trying to prove $equiv for \b_low_extended [0]: success!
+  Trying to prove $equiv for \b_low_extended [1]: success!
+  Trying to prove $equiv for \b_low_extended [2]: success!
+  Trying to prove $equiv for \b_low_extended [3]: success!
+  Trying to prove $equiv for \b_low_extended [4]: success!
+  Trying to prove $equiv for \b_low_extended [5]: success!
+  Trying to prove $equiv for \b_low_extended [6]: success!
+  Trying to prove $equiv for \b_low_extended [7]: success!
+ Grouping SAT models for \b_high_extended:
+  Trying to prove $equiv for \b_high_extended [0]: success!
+  Trying to prove $equiv for \b_high_extended [1]: success!
+  Trying to prove $equiv for \b_high_extended [2]: success!
+  Trying to prove $equiv for \b_high_extended [3]: success!
+  Trying to prove $equiv for \b_high_extended [4]: success!
+  Trying to prove $equiv for \b_high_extended [5]: success!
+  Trying to prove $equiv for \b_high_extended [6]: success!
+  Trying to prove $equiv for \b_high_extended [7]: success!
+ Grouping SAT models for \partial_low_q:
+  Trying to prove $equiv for \partial_low_q [0]: failed.
+  Trying to prove $equiv for \partial_low_q [1]: failed.
+  Trying to prove $equiv for \partial_low_q [2]: failed.
+  Trying to prove $equiv for \partial_low_q [3]: failed.
+  Trying to prove $equiv for \partial_low_q [4]: failed.
+  Trying to prove $equiv for \partial_low_q [5]: failed.
+  Trying to prove $equiv for \partial_low_q [6]: failed.
+  Trying to prove $equiv for \partial_low_q [7]: failed.
+  Trying to prove $equiv for \partial_low_q [8]: failed.
+  Trying to prove $equiv for \partial_low_q [9]: failed.
+  Trying to prove $equiv for \partial_low_q [10]: failed.
+  Trying to prove $equiv for \partial_low_q [11]: failed.
+  Trying to prove $equiv for \partial_low_q [12]: failed.
+  Trying to prove $equiv for \partial_low_q [13]: failed.
+  Trying to prove $equiv for \partial_low_q [14]: failed.
+  Trying to prove $equiv for \partial_low_q [15]: failed.
+  Trying to prove $equiv for \partial_low_q [16]: failed.
+  Trying to prove $equiv for \partial_low_q [17]: failed.
+  Trying to prove $equiv for \partial_low_q [18]: failed.
+  Trying to prove $equiv for \partial_low_q [19]: failed.
+  Trying to prove $equiv for \partial_low_q [20]: failed.
+  Trying to prove $equiv for \partial_low_q [21]: failed.
+  Trying to prove $equiv for \partial_low_q [22]: failed.
+  Trying to prove $equiv for \partial_low_q [23]: failed.
+ Grouping SAT models for \partial_high_q:
+  Trying to prove $equiv for \partial_high_q [0]: failed.
+  Trying to prove $equiv for \partial_high_q [1]: failed.
+  Trying to prove $equiv for \partial_high_q [2]: failed.
+  Trying to prove $equiv for \partial_high_q [3]: failed.
+  Trying to prove $equiv for \partial_high_q [4]: failed.
+  Trying to prove $equiv for \partial_high_q [5]: failed.
+  Trying to prove $equiv for \partial_high_q [6]: failed.
+  Trying to prove $equiv for \partial_high_q [7]: failed.
+  Trying to prove $equiv for \partial_high_q [8]: failed.
+  Trying to prove $equiv for \partial_high_q [9]: failed.
+  Trying to prove $equiv for \partial_high_q [10]: failed.
+  Trying to prove $equiv for \partial_high_q [11]: failed.
+  Trying to prove $equiv for \partial_high_q [12]: failed.
+  Trying to prove $equiv for \partial_high_q [13]: failed.
+  Trying to prove $equiv for \partial_high_q [14]: failed.
+  Trying to prove $equiv for \partial_high_q [15]: failed.
+  Trying to prove $equiv for \partial_high_q [16]: failed.
+  Trying to prove $equiv for \partial_high_q [17]: failed.
+  Trying to prove $equiv for \partial_high_q [18]: failed.
+  Trying to prove $equiv for \partial_high_q [19]: failed.
+  Trying to prove $equiv for \partial_high_q [20]: failed.
+  Trying to prove $equiv for \partial_high_q [21]: failed.
+  Trying to prove $equiv for \partial_high_q [22]: failed.
+  Trying to prove $equiv for \partial_high_q [23]: failed.
+  Trying to prove $equiv for \partial_valid_q: success!
+Proved 33 previously unproven $equiv cells.
+
+28. Executing EQUIV_INDUCT pass.

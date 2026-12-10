@@ -1,0 +1,11 @@
+plugin -i /home/mcjesus_abernathy/eda-tools/eqy-install-v0.52/bin/../share/yosys/plugins/eqy_combine.so
+read_rtlil reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/gold.il
+uniquify
+hierarchy
+design -stash gold
+read_rtlil reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/gate_recoded.il
+uniquify
+hierarchy
+design -stash gate
+eqy_combine -gold_ids reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/gold.ids -gate_ids reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/gate_recoded.ids
+write_rtlil reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/combined.il

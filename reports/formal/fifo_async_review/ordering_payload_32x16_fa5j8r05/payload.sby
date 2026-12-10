@@ -1,0 +1,20 @@
+[options]
+mode prove
+depth 10
+multiclock on
+timeout 180
+
+[engines]
+smtbmc --unroll z3
+
+[script]
+read -formal -D FORMAL -D FIFO_ORDERING_MONITOR fifo_async.sv
+read -formal wrapper.sv
+chparam -set DATA_WIDTH 32 -set DEPTH 16 fifo_async_order_v2
+prep -top fifo_async_order_v2 -flatten
+opt_clean -purge
+select -clear
+
+[files]
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/ordering_payload_32x16_fa5j8r05/fifo_async.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/ordering_payload_32x16_fa5j8r05/wrapper.sv

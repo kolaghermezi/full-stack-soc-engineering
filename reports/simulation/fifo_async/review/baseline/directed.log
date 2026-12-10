@@ -1,0 +1,120 @@
+-Info: tb/directed/fifo_async/tb_fifo_async.sv:151: $dumpvar ignored, as Verilated without --trace
+
+============================================================
+TEST 1: DUAL-DOMAIN RESET
+============================================================
+PASS: FIFO is not full after reset
+PASS: in_ready is high after reset
+PASS: FIFO is empty after reset
+PASS: out_valid is low after reset
+
+============================================================
+TEST 2: SINGLE WRITE / SINGLE READ
+============================================================
+PASS: out_valid eventually asserts after one write crosses CDC
+PASS: FWFT out_data presents 0xA5 before read handshake
+PASS: single async read returns the written value 0xA5
+PASS: out_valid deasserts after the only item is consumed
+
+============================================================
+TEST 3: ASYNCHRONOUS FIFO ORDERING
+============================================================
+PASS: first asynchronous read returns 0x11
+PASS: second asynchronous read returns 0x22
+PASS: third asynchronous read returns 0x33
+
+============================================================
+TEST 4: FULL / OVERFLOW REJECTION / DRAIN
+============================================================
+PASS: FIFO reaches full after DEPTH accepted writes
+PASS: in_ready deasserts while FIFO is full
+PASS: in_ready remains low during full-state write attempt
+PASS: FIFO remains full after rejected overflow attempt
+PASS: drain entry 1 remains 0x10 after overflow attempt
+PASS: drain entry 2 remains 0x20 after overflow attempt
+PASS: drain entry 3 remains 0x30 after overflow attempt
+PASS: drain entry 4 remains 0x40 after overflow attempt
+PASS: write domain eventually recognizes freed capacity
+
+============================================================
+TEST 5: EMPTY / UNDERFLOW REJECTION
+============================================================
+PASS: out_valid remains low during empty-state read attempt
+PASS: FIFO remains empty after rejected underflow attempt
+PASS: underflow attempt does not corrupt subsequent FIFO data
+
+============================================================
+TEST 6: READ-SIDE BACKPRESSURE / FWFT STABILITY
+============================================================
+PASS: out_valid remains asserted while consumer stalls
+PASS: FWFT head data remains stable while consumer stalls
+PASS: out_valid remains asserted while consumer stalls
+PASS: FWFT head data remains stable while consumer stalls
+PASS: out_valid remains asserted while consumer stalls
+PASS: FWFT head data remains stable while consumer stalls
+PASS: out_valid remains asserted while consumer stalls
+PASS: FWFT head data remains stable while consumer stalls
+PASS: first stalled FIFO element is consumed correctly
+PASS: second FIFO element follows correctly after stall
+
+============================================================
+TEST 7: SUSTAINED CONCURRENT ASYNCHRONOUS TRAFFIC
+============================================================
+PASS: concurrent transaction 0 preserves FIFO ordering
+PASS: concurrent transaction 1 preserves FIFO ordering
+PASS: concurrent transaction 2 preserves FIFO ordering
+PASS: concurrent transaction 3 preserves FIFO ordering
+PASS: concurrent transaction 4 preserves FIFO ordering
+PASS: concurrent transaction 5 preserves FIFO ordering
+PASS: concurrent transaction 6 preserves FIFO ordering
+PASS: concurrent transaction 7 preserves FIFO ordering
+PASS: concurrent transaction 8 preserves FIFO ordering
+PASS: concurrent transaction 9 preserves FIFO ordering
+PASS: concurrent transaction 10 preserves FIFO ordering
+PASS: concurrent transaction 11 preserves FIFO ordering
+PASS: FIFO is empty after concurrent traffic test
+PASS: FIFO is not full after concurrent traffic test
+
+============================================================
+TEST 8: REPEATED POINTER WRAPAROUND
+============================================================
+PASS: repeated wraparound transaction 0 correct
+PASS: repeated wraparound transaction 1 correct
+PASS: repeated wraparound transaction 2 correct
+PASS: repeated wraparound transaction 3 correct
+PASS: repeated wraparound transaction 4 correct
+PASS: repeated wraparound transaction 5 correct
+PASS: repeated wraparound transaction 6 correct
+PASS: repeated wraparound transaction 7 correct
+PASS: repeated wraparound transaction 8 correct
+PASS: repeated wraparound transaction 9 correct
+PASS: repeated wraparound transaction 10 correct
+PASS: repeated wraparound transaction 11 correct
+PASS: repeated wraparound transaction 12 correct
+PASS: repeated wraparound transaction 13 correct
+PASS: repeated wraparound transaction 14 correct
+PASS: repeated wraparound transaction 15 correct
+
+============================================================
+TEST 9: RESET RECOVERY FROM PARTIAL OCCUPANCY
+============================================================
+PASS: FIFO contains valid data before reset recovery test
+PASS: full clears after dual-domain reset
+PASS: in_ready returns high after dual-domain reset
+PASS: empty asserts after dual-domain reset
+PASS: out_valid clears after dual-domain reset
+
+============================================================
+ASYNC FIFO DIRECTED TEST SUMMARY
+============================================================
+Checks executed : 68
+Errors detected : 0
+============================================================
+
+============================================================
+ALL DIRECTED ASYNC FIFO CHECKS PASSED
+============================================================
+- tb/directed/fifo_async/tb_fifo_async.sv:1194: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 3us; walltime 0.002 s; speed 1.119 ms/s
+- Verilator: cpu 0.003 s on 1 threads; alloced 121 MB

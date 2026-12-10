@@ -1,0 +1,10 @@
+Elapsed clock time [H:MM:SS (secs)]: 0:00:36 (36)
+Elapsed process time [H:MM:SS (secs)]: 0:00:37 (37)
+engine_0 (smtbmc --unroll z3) returned pass for basecase
+engine_0 (smtbmc --unroll z3) returned FAIL for induction
+counterexample trace [induction]: engine_0/trace_induct.vcd
+counterexample trace [induction]: engine_0/trace_induct.yw
+  failed assertion fifo_sram_control_formal._witness_.check_flatten_dut__assert_fifo_async_sram_sv_106_142 at fifo_async_sram.sv:106.3-106.45
+  failed assertion fifo_sram_control_formal._witness_.check_flatten_dut__assert_fifo_async_sram_sv_108_146 at fifo_async_sram.sv:108.3-108.53
+  failed assertion fifo_sram_control_formal._witness_.check_flatten_dut__assert_fifo_async_sram_sv_113_166 at fifo_async_sram.sv:113.3-113.37
+  failed assertion fifo_sram_control_formal._witness_.check_flatten_dut__assert_fifo_async_sram_sv_114_170 at fifo_async_sram.sv:114.3-114.68

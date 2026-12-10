@@ -1,0 +1,35 @@
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/pipelined_multiplier/m0/sky130_restricted/w8.v"
+hierarchy -check -top pipelined_multiplier
+proc
+flatten
+opt
+dffunmap
+techmap
+opt
+check -assert
+select -assert-none t:sky130*
+select *
+design -stash gold
+design -reset
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/pipelined_multiplier/m0/implemented/w8_control_fix.v"
+hierarchy -check -top pipelined_multiplier
+proc
+flatten
+opt
+dffunmap
+techmap
+opt
+check -assert
+select -assert-none t:sky130*
+select *
+design -stash gate
+design -reset
+design -copy-from gold -as gold pipelined_multiplier
+design -copy-from gate -as gate pipelined_multiplier
+equiv_make gold gate equiv
+hierarchy -check -top equiv
+equiv_simple
+equiv_induct -seq 4
+equiv_status -assert

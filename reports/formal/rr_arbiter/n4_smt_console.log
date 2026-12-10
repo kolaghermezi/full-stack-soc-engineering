@@ -1,0 +1,154 @@
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_n4_smt'.
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/rr_arbiter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_n4_smt/src/rr_arbiter.sv'.
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_n4_smt/src/rr_arbiter_formal.sv'.
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0: smtbmc z3
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] base: starting process "cd formal/rr_arbiter/rr_arbiter_n4_smt/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] base: finished (returncode=0)
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] prep: starting process "cd formal/rr_arbiter/rr_arbiter_n4_smt/model; yosys -ql design_prep.log design_prep.ys"
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] prep: finished (returncode=0)
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] smt2: starting process "cd formal/rr_arbiter/rr_arbiter_n4_smt/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] smt2: finished (returncode=0)
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: starting process "cd formal/rr_arbiter/rr_arbiter_n4_smt; yosys-smtbmc -s z3 --presat --noprogress -t 40  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: starting process "cd formal/rr_arbiter/rr_arbiter_n4_smt; yosys-smtbmc -s z3 --presat -i --noprogress -t 40  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 40..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 39..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 38..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 37..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 36..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 35..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 34..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 33..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 32..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 31..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 30..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 5..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 5..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 29..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 28..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 27..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 26..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 25..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 6..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 24..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 6..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 23..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 22..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 21..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 7..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 20..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 7..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 19..
+SBY 18:00:32 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 18..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 17..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 16..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 15..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 14..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 13..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 8..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 12..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 8..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 11..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 10..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 9..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 8..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 7..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 6..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 9..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 9..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 3..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 2..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assumptions in step 10..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:00  Trying induction in step 1..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:00  Checking assertions in step 10..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Trying induction in step 0..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Temporal induction failed!
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Assert failed in rr_arbiter_formal: rr_arbiter_formal.sv:97.13-97.40 (_witness_.check_assert_rr_arbiter_formal_sv_97_122)
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Writing trace to VCD file: engine_0/trace_induct.vcd
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 11..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Writing trace to Verilog testbench: engine_0/trace_induct_tb.v
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 11..
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Writing trace to constraints file: engine_0/trace_induct.smtc
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Writing trace to Yosys witness file: engine_0/trace_induct.yw
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: ##   0:00:01  Status: failed
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: finished (returncode=1)
+SBY 18:00:33 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.induction: Status returned by engine for induction: FAIL
+SBY 18:00:34 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 12..
+SBY 18:00:34 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 12..
+SBY 18:00:34 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:01  Checking assumptions in step 13..
+SBY 18:00:34 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:01  Checking assertions in step 13..
+SBY 18:00:34 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:02  Checking assumptions in step 14..
+SBY 18:00:34 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:02  Checking assertions in step 14..
+SBY 18:00:35 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:02  Checking assumptions in step 15..
+SBY 18:00:35 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:02  Checking assertions in step 15..
+SBY 18:00:35 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:02  Checking assumptions in step 16..
+SBY 18:00:35 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:03  Checking assertions in step 16..
+SBY 18:00:35 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:03  Checking assumptions in step 17..
+SBY 18:00:35 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:03  Checking assertions in step 17..
+SBY 18:00:36 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:03  Checking assumptions in step 18..
+SBY 18:00:36 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:03  Checking assertions in step 18..
+SBY 18:00:36 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:04  Checking assumptions in step 19..
+SBY 18:00:37 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:04  Checking assertions in step 19..
+SBY 18:00:37 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:05  Checking assumptions in step 20..
+SBY 18:00:38 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:05  Checking assertions in step 20..
+SBY 18:00:38 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:06  Checking assumptions in step 21..
+SBY 18:00:38 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:06  Checking assertions in step 21..
+SBY 18:00:39 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:06  Checking assumptions in step 22..
+SBY 18:00:39 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:06  Checking assertions in step 22..
+SBY 18:00:39 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:07  Checking assumptions in step 23..
+SBY 18:00:39 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:07  Checking assertions in step 23..
+SBY 18:00:40 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:08  Checking assumptions in step 24..
+SBY 18:00:40 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:08  Checking assertions in step 24..
+SBY 18:00:41 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:09  Checking assumptions in step 25..
+SBY 18:00:41 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:09  Checking assertions in step 25..
+SBY 18:00:42 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:09  Checking assumptions in step 26..
+SBY 18:00:42 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:09  Checking assertions in step 26..
+SBY 18:00:44 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:11  Checking assumptions in step 27..
+SBY 18:00:44 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:11  Checking assertions in step 27..
+SBY 18:00:45 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:12  Checking assumptions in step 28..
+SBY 18:00:45 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:12  Checking assertions in step 28..
+SBY 18:00:46 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:14  Checking assumptions in step 29..
+SBY 18:00:46 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:14  Checking assertions in step 29..
+SBY 18:00:48 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:15  Checking assumptions in step 30..
+SBY 18:00:48 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:16  Checking assertions in step 30..
+SBY 18:00:50 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:17  Checking assumptions in step 31..
+SBY 18:00:50 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:17  Checking assertions in step 31..
+SBY 18:00:51 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:19  Checking assumptions in step 32..
+SBY 18:00:51 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:19  Checking assertions in step 32..
+SBY 18:00:53 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:20  Checking assumptions in step 33..
+SBY 18:00:53 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:21  Checking assertions in step 33..
+SBY 18:00:55 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:22  Checking assumptions in step 34..
+SBY 18:00:55 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:22  Checking assertions in step 34..
+SBY 18:00:56 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:24  Checking assumptions in step 35..
+SBY 18:00:56 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:24  Checking assertions in step 35..
+SBY 18:00:58 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:25  Checking assumptions in step 36..
+SBY 18:00:58 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:25  Checking assertions in step 36..
+SBY 18:00:59 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:27  Checking assumptions in step 37..
+SBY 18:00:59 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:27  Checking assertions in step 37..
+SBY 18:01:02 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:29  Checking assumptions in step 38..
+SBY 18:01:02 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:29  Checking assertions in step 38..
+SBY 18:01:04 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:31  Checking assumptions in step 39..
+SBY 18:01:04 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:31  Checking assertions in step 39..
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: ##   0:00:34  Status: passed
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: finished (returncode=0)
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:35 (35)
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:36 (36)
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] summary: engine_0 (smtbmc z3) returned FAIL for induction
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] summary: counterexample trace [induction]: formal/rr_arbiter/rr_arbiter_n4_smt/engine_0/trace_induct.vcd
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] summary:   failed assertion rr_arbiter_formal._witness_.check_assert_rr_arbiter_formal_sv_97_122 at rr_arbiter_formal.sv:97.13-97.40
+SBY 18:01:07 [formal/rr_arbiter/rr_arbiter_n4_smt] DONE (UNKNOWN, rc=4)

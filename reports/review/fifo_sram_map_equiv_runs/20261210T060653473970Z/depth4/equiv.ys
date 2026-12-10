@@ -1,0 +1,31 @@
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gold_cut.v"
+hierarchy -check -top fifo_async_sram
+proc
+flatten
+delete t:$scopeinfo
+opt
+check -assert
+select -assert-none t:sky130*
+select -clear
+design -stash gold
+design -reset
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/lib/sky130_hd_tt_filtered.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_map_equiv_runs/20261210T060653473970Z/depth4/gate_cut.v"
+hierarchy -check -top fifo_async_sram
+proc
+flatten
+delete t:$scopeinfo
+opt
+check -assert
+select -assert-none t:sky130*
+select -clear
+design -stash gate
+design -reset
+design -copy-from gold -as gold fifo_async_sram
+design -copy-from gate -as gate fifo_async_sram
+equiv_make gold gate equiv
+hierarchy -check -top equiv
+equiv_simple
+equiv_induct -seq 4
+equiv_status -assert

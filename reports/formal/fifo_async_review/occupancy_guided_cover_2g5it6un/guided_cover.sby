@@ -1,0 +1,18 @@
+[options]
+mode cover
+depth 160
+multiclock on
+timeout 120
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_cdc_occupancy_formal.sv
+chparam -set DATA_WIDTH 32 -set DEPTH 16 fifo_async_cdc_occupancy_formal
+prep -top fifo_async_cdc_occupancy_formal
+
+[files]
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/occupancy_guided_cover_2g5it6un/fifo_async.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/occupancy_guided_cover_2g5it6un/fifo_async_cdc_occupancy_formal.sv

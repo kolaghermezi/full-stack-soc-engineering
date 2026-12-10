@@ -1,0 +1,12 @@
+{
+  "scope": "digital control safety only; ideal two-stage pointer sampling",
+  "reset": "coordinated initial reset, both rising and falling edges observed; no runtime reset",
+  "payload": "unconstrained read-data abstraction; no payload correctness or macro timing claim",
+  "production_rtl_sha256": {
+    "fifo_async_sram.sv": "7f89ac04fe07085c3913ea8a5ca1e953415ef78b5d4e44ee47c1fae3851d365d",
+    "fifo_sram_read_ctrl.sv": "5466c4b05e77039b2d95cb0b12ab6bb9f6cbd09571b446d4204b7f66745892d1",
+    "fifo_sram_storage.sv": "713d080e55ce65aa732637be07ded3d64b87be307860dc7a4d7239cffddafaf3"
+  },
+  "no_lemma_assumptions": true,
+  "strengthening": "asserted reset history, pointer-frontier ages and read-state relations"
+}

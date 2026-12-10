@@ -1,0 +1,111 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+
+=====================================
+RR ARBITER - SKY130 PRE-LAYOUT STA
+=====================================
+Clock: 10 ns, ideal
+Input delay: min=0, max=1 ns
+Output delay: min=0, max=1 ns
+Output load: 0.01 pF
+No extracted interconnect parasitics
+
+===== MAX DELAY / SETUP =====
+Startpoint: req[1] (input port clocked by clk)
+Endpoint: grant[2] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[1] (in)
+   0.17    1.17 v _22_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.38    1.55 ^ _28_/Y (sky130_fd_sc_hd__nor4_1)
+   0.13    1.67 v _30_/Y (sky130_fd_sc_hd__nand3_1)
+   0.46    2.13 ^ _37_/Y (sky130_fd_sc_hd__a211oi_1)
+   0.00    2.13 ^ grant[2] (out)
+           2.13   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -2.13   data arrival time
+---------------------------------------------------------
+           6.87   slack (MET)
+
+
+
+===== MIN DELAY / HOLD =====
+Startpoint: req[3] (input port clocked by clk)
+Endpoint: grant[0] (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ req[3] (in)
+   0.13    0.13 v _40_/Y (sky130_fd_sc_hd__o41ai_1)
+   0.00    0.13 v grant[0] (out)
+           0.13   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.13   data arrival time
+---------------------------------------------------------
+           0.13   slack (MET)
+
+
+
+===== UNCONSTRAINED PATH CHECK =====
+Startpoint: req[1] (input port clocked by clk)
+Endpoint: grant[2] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v req[1] (in)
+   0.17    1.17 v _22_/X (sky130_fd_sc_hd__lpflow_isobufsrc_1)
+   0.38    1.55 ^ _28_/Y (sky130_fd_sc_hd__nor4_1)
+   0.13    1.67 v _30_/Y (sky130_fd_sc_hd__nand3_1)
+   0.46    2.13 ^ _37_/Y (sky130_fd_sc_hd__a211oi_1)
+   0.00    2.13 ^ grant[2] (out)
+           2.13   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -2.13   data arrival time
+---------------------------------------------------------
+           6.87   slack (MET)
+
+
+
+===== STA COMPLETE =====

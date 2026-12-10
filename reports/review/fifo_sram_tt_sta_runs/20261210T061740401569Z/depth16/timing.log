@@ -1,0 +1,427 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_tt_sta_runs/20261210T061740401569Z/lib/sky130_hd_tt_filtered.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+Warning: timing.tcl, 39 pin '$auto$ff.cc:266:slice$347/Q' not found.
+Error: timing.tcl, 39 Pin count mismatch: expected 1, names={$auto$ff.cc:266:slice$347/Q}, got=0
+===== MODEL =====
+DEPTH: 16
+STD LIBERTY: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_tt_sta_runs/20261210T061740401569Z/lib/sky130_hd_tt_filtered.lib
+MACRO LIBERTY: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_tt_sta_runs/20261210T061740401569Z/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib
+MAPPED NETLIST: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_tt_sta_runs/20261210T061740401569Z/depth16/fifo_async_sram_mapped.v
+Diagnostic: TT cells, ideal clocks, no wire parasitics.
+No external input/output timing, output load, uncertainty or jitter budgets applied.
+Crossing max budgets use preliminary source clock periods; crossing hold is excepted.
+Clock root slew is tool-default ideal, not an integration guarantee.
+===== CHECK SETUP AND COVERAGE =====
+Warning: There are 36 input ports missing set_input_delay.
+  in_data[0]
+  in_data[10]
+  in_data[11]
+  in_data[12]
+  in_data[13]
+  in_data[14]
+  in_data[15]
+  in_data[16]
+  in_data[17]
+  in_data[18]
+  in_data[19]
+  in_data[1]
+  in_data[20]
+  in_data[21]
+  in_data[22]
+  in_data[23]
+  in_data[24]
+  in_data[25]
+  in_data[26]
+  in_data[27]
+  in_data[28]
+  in_data[29]
+  in_data[2]
+  in_data[30]
+  in_data[31]
+  in_data[3]
+  in_data[4]
+  in_data[5]
+  in_data[6]
+  in_data[7]
+  in_data[8]
+  in_data[9]
+  in_valid
+  out_ready
+  rd_rst_n
+  wr_rst_n
+Warning: There are 36 output ports missing set_output_delay.
+  empty
+  full
+  in_ready
+  out_data[0]
+  out_data[10]
+  out_data[11]
+  out_data[12]
+  out_data[13]
+  out_data[14]
+  out_data[15]
+  out_data[16]
+  out_data[17]
+  out_data[18]
+  out_data[19]
+  out_data[1]
+  out_data[20]
+  out_data[21]
+  out_data[22]
+  out_data[23]
+  out_data[24]
+  out_data[25]
+  out_data[26]
+  out_data[27]
+  out_data[28]
+  out_data[29]
+  out_data[2]
+  out_data[30]
+  out_data[31]
+  out_data[3]
+  out_data[4]
+  out_data[5]
+  out_data[6]
+  out_data[7]
+  out_data[8]
+  out_data[9]
+  out_valid
+Warning: There are 81 unconstrained endpoints.
+  empty
+  full
+  in_ready
+  out_data[0]
+  out_data[10]
+  out_data[11]
+  out_data[12]
+  out_data[13]
+  out_data[14]
+  out_data[15]
+  out_data[16]
+  out_data[17]
+  out_data[18]
+  out_data[19]
+  out_data[1]
+  out_data[20]
+  out_data[21]
+  out_data[22]
+  out_data[23]
+  out_data[24]
+  out_data[25]
+  out_data[26]
+  out_data[27]
+  out_data[28]
+  out_data[29]
+  out_data[2]
+  out_data[30]
+  out_data[31]
+  out_data[3]
+  out_data[4]
+  out_data[5]
+  out_data[6]
+  out_data[7]
+  out_data[8]
+  out_data[9]
+  out_valid
+  u_storage.u_mem/addr0[4]
+  u_storage.u_mem/addr0[5]
+  u_storage.u_mem/addr0[6]
+  u_storage.u_mem/addr0[7]
+  u_storage.u_mem/addr1[4]
+  u_storage.u_mem/addr1[5]
+  u_storage.u_mem/addr1[6]
+  u_storage.u_mem/addr1[7]
+  u_storage.u_mem/din0[0]
+  u_storage.u_mem/din0[10]
+  u_storage.u_mem/din0[11]
+  u_storage.u_mem/din0[12]
+  u_storage.u_mem/din0[13]
+  u_storage.u_mem/din0[14]
+  u_storage.u_mem/din0[15]
+  u_storage.u_mem/din0[16]
+  u_storage.u_mem/din0[17]
+  u_storage.u_mem/din0[18]
+  u_storage.u_mem/din0[19]
+  u_storage.u_mem/din0[1]
+  u_storage.u_mem/din0[20]
+  u_storage.u_mem/din0[21]
+  u_storage.u_mem/din0[22]
+  u_storage.u_mem/din0[23]
+  u_storage.u_mem/din0[24]
+  u_storage.u_mem/din0[25]
+  u_storage.u_mem/din0[26]
+  u_storage.u_mem/din0[27]
+  u_storage.u_mem/din0[28]
+  u_storage.u_mem/din0[29]
+  u_storage.u_mem/din0[2]
+  u_storage.u_mem/din0[30]
+  u_storage.u_mem/din0[31]
+  u_storage.u_mem/din0[3]
+  u_storage.u_mem/din0[4]
+  u_storage.u_mem/din0[5]
+  u_storage.u_mem/din0[6]
+  u_storage.u_mem/din0[7]
+  u_storage.u_mem/din0[8]
+  u_storage.u_mem/din0[9]
+  u_storage.u_mem/web0
+  u_storage.u_mem/wmask0[0]
+  u_storage.u_mem/wmask0[1]
+  u_storage.u_mem/wmask0[2]
+  u_storage.u_mem/wmask0[3]
+Warning: timing.tcl, 61 pin '$auto$ff.cc:266:slice$381/D' not found.
+Error: timing.tcl, 61 Pin count mismatch: expected 1, names={$auto$ff.cc:266:slice$381/D}, got=0
+===== CASE crossing wr2rd_0 delay=max =====
+Warning: timing.tcl, 67 pin '$auto$ff.cc:266:slice$347/Q' not found.
+Error: timing.tcl, 67 Pin count mismatch: expected 1, names={$auto$ff.cc:266:slice$347/Q}, got=0
+===== CASE interstage wr2rd_0 delay=max =====
+Warning: timing.tcl, 75 pin '$auto$ff.cc:266:slice$332/Q' not found.
+Error: timing.tcl, 75 Pin count mismatch: expected 1, names={$auto$ff.cc:266:slice$332/Q}, got=0
+===== CASE macro_address addr0 delay=max =====
+Startpoint: _350_ (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock wr_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _350_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.45448    0.45448 ^ _350_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.00586    0.46034 ^ u_storage.u_mem/addr0[1] (sky130_sram_1kbyte_1rw1r_32x256_8)
+              0.46034   data arrival time
+
+  10.00000   10.00000   clock wr_clk (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+   0.00000   10.00000   clock reconvergence pessimism
+             10.00000 ^ u_storage.u_mem/clk0 (sky130_sram_1kbyte_1rw1r_32x256_8)
+  -0.10300    9.89700   library setup time
+              9.89700   data required time
+---------------------------------------------------------------
+              9.89700   data required time
+             -0.46034   data arrival time
+---------------------------------------------------------------
+              9.43666   slack (MET)
+
+
+===== END CASE =====
+===== CASE macro_address addr0 delay=min =====
+Startpoint: _349_ (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock wr_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _349_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.33823    0.33823 v _349_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.00661    0.34483 v u_storage.u_mem/addr0[0] (sky130_sram_1kbyte_1rw1r_32x256_8)
+              0.34483   data arrival time
+
+   0.00000    0.00000   clock wr_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+              0.00000 ^ u_storage.u_mem/clk0 (sky130_sram_1kbyte_1rw1r_32x256_8)
+  -0.05600   -0.05600   library hold time
+             -0.05600   data required time
+---------------------------------------------------------------
+             -0.05600   data required time
+             -0.34483   data arrival time
+---------------------------------------------------------------
+              0.40083   slack (MET)
+
+
+===== END CASE =====
+===== CASE macro_address addr1 delay=max =====
+Startpoint: _331_ (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock rd_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _331_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.37452    0.37452 ^ _331_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.00692    0.38143 ^ u_storage.u_mem/addr1[1] (sky130_sram_1kbyte_1rw1r_32x256_8)
+              0.38143   data arrival time
+
+  14.00000   14.00000   clock rd_clk (rise edge)
+   0.00000   14.00000   clock network delay (ideal)
+   0.00000   14.00000   clock reconvergence pessimism
+             14.00000 ^ u_storage.u_mem/clk1 (sky130_sram_1kbyte_1rw1r_32x256_8)
+  -0.10300   13.89700   library setup time
+             13.89700   data required time
+---------------------------------------------------------------
+             13.89700   data required time
+             -0.38143   data arrival time
+---------------------------------------------------------------
+             13.51557   slack (MET)
+
+
+===== END CASE =====
+===== CASE macro_address addr1 delay=min =====
+Startpoint: _330_ (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock rd_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _330_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.30172    0.30172 v _330_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.00831    0.31002 v u_storage.u_mem/addr1[0] (sky130_sram_1kbyte_1rw1r_32x256_8)
+              0.31002   data arrival time
+
+   0.00000    0.00000   clock rd_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+              0.00000 ^ u_storage.u_mem/clk1 (sky130_sram_1kbyte_1rw1r_32x256_8)
+  -0.05600   -0.05600   library hold time
+             -0.05600   data required time
+---------------------------------------------------------------
+             -0.05600   data required time
+             -0.31002   data arrival time
+---------------------------------------------------------------
+              0.36602   slack (MET)
+
+
+===== END CASE =====
+===== CASE local wr_clk delay=max =====
+Startpoint: _350_ (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: _369_ (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock wr_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _350_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.45448    0.45448 ^ _350_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12361    0.57810 v _166_/Y (sky130_fd_sc_hd__xnor2_2)
+   0.40307    0.98117 v _167_/X (sky130_fd_sc_hd__or3_2)
+   0.19626    1.17743 v _169_/X (sky130_fd_sc_hd__and3_2)
+   0.19144    1.36887 v _173_/X (sky130_fd_sc_hd__and4_2)
+   0.16685    1.53572 v _178_/X (sky130_fd_sc_hd__and4_2)
+   0.00346    1.53918 v _369_/D (sky130_fd_sc_hd__dfxtp_2)
+              1.53918   data arrival time
+
+  10.00000   10.00000   clock wr_clk (rise edge)
+   0.00000   10.00000   clock network delay (ideal)
+   0.00000   10.00000   clock reconvergence pessimism
+             10.00000 ^ _369_/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12041    9.87959   library setup time
+              9.87959   data required time
+---------------------------------------------------------------
+              9.87959   data required time
+             -1.53918   data arrival time
+---------------------------------------------------------------
+              8.34041   slack (MET)
+
+
+===== END CASE =====
+===== CASE local wr_clk delay=min =====
+Startpoint: _349_ (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock wr_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _349_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.33823    0.33823 v _349_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.00661    0.34483 v u_storage.u_mem/addr0[0] (sky130_sram_1kbyte_1rw1r_32x256_8)
+              0.34483   data arrival time
+
+   0.00000    0.00000   clock wr_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+              0.00000 ^ u_storage.u_mem/clk0 (sky130_sram_1kbyte_1rw1r_32x256_8)
+  -0.05600   -0.05600   library hold time
+             -0.05600   data required time
+---------------------------------------------------------------
+             -0.05600   data required time
+             -0.34483   data arrival time
+---------------------------------------------------------------
+              0.40083   slack (MET)
+
+
+===== END CASE =====
+===== CASE local rd_clk delay=max =====
+Startpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by rd_clk)
+Endpoint: _370_ (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   7.00000    7.00000   clock rd_clk (fall edge)
+   0.00000    7.00000   clock network delay (ideal)
+   0.00000    7.00000 v u_storage.u_mem/clk1 (sky130_sram_1kbyte_1rw1r_32x256_8)
+   0.29536    7.29536 v u_storage.u_mem/dout1[0] (sky130_sram_1kbyte_1rw1r_32x256_8)
+   0.20331    7.49867 v _181_/X (sky130_fd_sc_hd__a21o_2)
+   0.12355    7.62222 v _182_/X (sky130_fd_sc_hd__o211a_2)
+   0.00347    7.62569 v _370_/D (sky130_fd_sc_hd__dfxtp_2)
+              7.62569   data arrival time
+
+  14.00000   14.00000   clock rd_clk (rise edge)
+   0.00000   14.00000   clock network delay (ideal)
+   0.00000   14.00000   clock reconvergence pessimism
+             14.00000 ^ _370_/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12069   13.87931   library setup time
+             13.87931   data required time
+---------------------------------------------------------------
+             13.87931   data required time
+             -7.62569   data arrival time
+---------------------------------------------------------------
+              6.25362   slack (MET)
+
+
+===== END CASE =====
+===== CASE local rd_clk delay=min =====
+Startpoint: _330_ (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: u_storage.u_mem (falling edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+     Delay       Time   Description
+---------------------------------------------------------------
+   0.00000    0.00000   clock rd_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000 ^ _330_/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.30172    0.30172 v _330_/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.00831    0.31002 v u_storage.u_mem/addr1[0] (sky130_sram_1kbyte_1rw1r_32x256_8)
+              0.31002   data arrival time
+
+   0.00000    0.00000   clock rd_clk (rise edge)
+   0.00000    0.00000   clock network delay (ideal)
+   0.00000    0.00000   clock reconvergence pessimism
+              0.00000 ^ u_storage.u_mem/clk1 (sky130_sram_1kbyte_1rw1r_32x256_8)
+  -0.05600   -0.05600   library hold time
+             -0.05600   data required time
+---------------------------------------------------------------
+             -0.05600   data required time
+             -0.31002   data arrival time
+---------------------------------------------------------------
+              0.36602   slack (MET)
+
+
+===== END CASE =====
+===== CLOCK PULSE WIDTH =====
+===== CLOCK MINIMUM PERIOD =====
+===== ELECTRICAL VIOLATIONS =====
+Error: timing.tcl, 101 report_check_types -max_slew is not a known keyword or flag.
+COMPLETED: SRAM TT internal timing diagnostic depth=16

@@ -1,0 +1,14 @@
+read_verilog -sv rtl/common/pipelined_multiplier.sv
+chparam -set DATA_WIDTH 32 pipelined_multiplier
+hierarchy -check -top pipelined_multiplier
+
+proc
+opt
+check -assert
+stat -width
+
+synth -top pipelined_multiplier
+check -assert
+stat -width
+write_verilog -noattr build/pipelined_multiplier/m0/generic/w32.v
+write_json build/pipelined_multiplier/m0/generic/w32.json

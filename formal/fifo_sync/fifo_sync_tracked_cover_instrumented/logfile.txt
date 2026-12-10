@@ -1,0 +1,44 @@
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_cover_instrumented'.
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_instrumented.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_cover_instrumented/src/fifo_sync_instrumented.sv'.
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_formal_instrumented.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_cover_instrumented/src/fifo_sync_tracked_formal_instrumented.sv'.
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: smtbmc z3
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] base: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] base: finished (returncode=0)
+SBY  7:31:29 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] prep: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented/model; yosys -ql design_prep.log design_prep.ys"
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] prep: finished (returncode=0)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] smt2: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] smt2: finished (returncode=0)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented; yosys-smtbmc -s z3 --presat -c --noprogress -t 32  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Solver: z3
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Reached cover statement in step 7 at fifo_sync_tracked_formal: fifo_sync_tracked_formal_instrumented.sv:152.13-152.51 (_witness_.check_cover_fifo_sync_tracked_formal_instrumented_sv_152_38)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Reached cover statement in step 9 at fifo_sync_tracked_formal: fifo_sync_tracked_formal_instrumented.sv:153.13-153.47 (_witness_.check_cover_fifo_sync_tracked_formal_instrumented_sv_153_40)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: ##   0:00:00  Status: passed
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: finished (returncode=0)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] engine_0: Status returned by engine: pass
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary: engine_0 (smtbmc z3) returned pass
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary: cover trace: formal/fifo_sync/fifo_sync_tracked_cover_instrumented/engine_0/trace0.vcd
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary:   reached cover statement fifo_sync_tracked_formal._witness_.check_cover_fifo_sync_tracked_formal_instrumented_sv_152_38 at fifo_sync_tracked_formal_instrumented.sv:152.13-152.51 step 7
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary: cover trace: formal/fifo_sync/fifo_sync_tracked_cover_instrumented/engine_0/trace1.vcd
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] summary:   reached cover statement fifo_sync_tracked_formal._witness_.check_cover_fifo_sync_tracked_formal_instrumented_sv_153_40 at fifo_sync_tracked_formal_instrumented.sv:153.13-153.47 step 9
+SBY  7:31:30 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented] DONE (PASS, rc=0)

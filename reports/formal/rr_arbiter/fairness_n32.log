@@ -1,0 +1,439 @@
+SBY  9:29:25 [formal/rr_arbiter/rr_arbiter_fairness_n32] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n32'.
+SBY  9:29:25 [formal/rr_arbiter/rr_arbiter_fairness_n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/rr_arbiter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n32/src/rr_arbiter.sv'.
+SBY  9:29:25 [formal/rr_arbiter/rr_arbiter_fairness_n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n32/src/rr_arbiter_fairness.sv'.
+SBY  9:29:25 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: abc pdr
+SBY  9:29:25 [formal/rr_arbiter/rr_arbiter_fairness_n32] base: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n32/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  9:29:26 [formal/rr_arbiter/rr_arbiter_fairness_n32] base: finished (returncode=0)
+SBY  9:29:26 [formal/rr_arbiter/rr_arbiter_fairness_n32] prep: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n32/model; yosys -ql design_prep.log design_prep.ys"
+SBY  9:29:26 [formal/rr_arbiter/rr_arbiter_fairness_n32] prep: finished (returncode=0)
+SBY  9:29:26 [formal/rr_arbiter/rr_arbiter_fairness_n32] aig: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n32/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] aig: finished (returncode=0)
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n32; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 1379. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 1 : 0 33                                                                1    33      0.01 sec  T/O =  0  PRV =  0
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 2 : 0 97 129                                                            4   165      0.12 sec  T/O =  0  PRV =  0
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 3 : 0 65 40 96 ~5                                                        4   170      0.16 sec  T/O =  0  PRV =  0
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 4 : 0 65 32 94 122 ~8                                                    5   194      0.36 sec  T/O =  0  PRV =  0
+SBY  9:29:27 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 5 : 0 65 32 32 48 106 ~41                                                6   203      0.48 sec  T/O =  0  PRV =  0
+SBY  9:29:28 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 6 : 0 65 32 32 32 92 91 ~54                                              3   203      0.61 sec  T/O =  0  PRV =  0
+SBY  9:29:28 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 7 : 0 65 32 33 33 35 39 97 ~49                                           7   203      0.68 sec  T/O =  0  PRV =  0
+SBY  9:29:28 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 8 : 0 65 32 33 32 44 43 97 151 ~54                                      11   225      1.24 sec  T/O =  0  PRV =  0
+SBY  9:29:29 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 9 : 0 65 32 32 32 34 33 35 54 105 ~120                                  10   233      1.54 sec  T/O =  0  PRV =  0
+SBY  9:29:29 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 10 : 0 65 32 32 32 32 32 33 32 94 81 ~139                                 3   233      1.78 sec  T/O =  0  PRV =  0
+SBY  9:29:29 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 11 : 0 65 32 32 32 32 32 33 32 36 38 75 ~137                              5   233      1.90 sec  T/O =  0  PRV =  0
+SBY  9:29:29 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 12 : 0 65 32 32 32 32 32 33 32 46 45 102 108 ~135                        16   234      2.32 sec  T/O =  0  PRV =  0
+SBY  9:29:30 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 13 : 0 65 32 32 32 33 34 36 35 37 33 35 46 118 ~173                      18   235      2.70 sec  T/O =  0  PRV =  0
+SBY  9:29:30 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 13 : 0 65 32 32 32 33 34 36 35 37 33 35 50 167 ~173                      14   236      2.86 sec  T/O =  0  PRV =  0
+SBY  9:29:30 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 14 : 0 65 32 32 32 34 33 35 33 35 36 37 38 89 78 ~265                    12   236      3.45 sec  T/O =  0  PRV =  0
+SBY  9:29:31 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 15 : 0 65 32 32 32 32 32 32 32 34 33 37 37 36 53 69 ~271                 17   238      3.92 sec  T/O =  0  PRV =  0
+SBY  9:29:31 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : ... 32 32 32 32 32 32 32 33 32 32 32 34 34 61 -37 ~316       16   238      4.26 sec  T/O =  0  PRV =  0
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 32 in frame 16 (retrying in next anytime pass).
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : 0 65 32 32 32 34 33 35 34 36 34 36 33 36 36 69 88 ~316              18   242      4.81 sec  T/O =  1  PRV =  0
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : 0 65 32 32 32 34 33 35 34 36 34 36 33 36 36 69 94 ~316              10   242      4.83 sec  T/O =  1  PRV =  0
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 43 in frame 16 (retrying in next anytime pass).
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : 0 65 32 32 32 34 33 36 34 38 39 44 34 42 42 82 175 ~316             23   243      5.16 sec  T/O =  2  PRV =  0
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 52 in frame 16 (retrying in next anytime pass).
+SBY  9:29:32 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : 0 65 32 32 32 34 33 36 34 38 39 44 34 43 43 83 217 ~316             13   243      5.31 sec  T/O =  3  PRV =  0
+SBY  9:29:33 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : 0 65 32 32 32 34 33 36 34 39 40 47 35 48 47 93 311 ~316             17   247      5.67 sec  T/O =  3  PRV =  0
+SBY  9:29:33 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 32 32 34 33 34 63 -235 ~635       10   247      6.13 sec  T/O =  3  PRV =  0
+SBY  9:29:33 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 33 in frame 17 (retrying in next anytime pass).
+SBY  9:29:33 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 32 32 34 33 34 63 -227 ~635       11   247      6.17 sec  T/O =  4  PRV =  0
+SBY  9:29:33 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 34 in frame 17 (retrying in next anytime pass).
+SBY  9:29:33 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 32 32 35 34 35 68 -178 ~635       13   247      6.35 sec  T/O =  5  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 39 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 33 32 37 37 37 72 -122 ~635       19   249      6.59 sec  T/O =  6  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 33 32 37 37 37 73 -82 ~635       17   250      6.75 sec  T/O =  6  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 33 32 37 37 37 73 -82 ~635        0   250      6.75 sec  T/O =  6  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 46 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 33 32 37 37 37 73 -73 ~635       14   250      6.80 sec  T/O =  7  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 47 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 33 32 37 37 37 73 -68 ~635       12   250      6.84 sec  T/O =  8  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 49 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 34 32 38 38 37 75 -36 ~635       17   251      6.97 sec  T/O =  9  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 34 32 38 38 37 75 -36 ~635        0   251      6.97 sec  T/O =  9  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 51 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 35 32 39 39 39 76 -8 ~635       14   251      7.10 sec  T/O = 10  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 54 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : 0 65 32 32 32 32 32 32 32 32 32 35 32 39 39 40 77 23 ~635           17   252      7.21 sec  T/O = 11  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : 0 65 32 32 32 34 34 35 36 38 39 43 41 49 44 40 77 26 ~635           18   252      7.35 sec  T/O = 11  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 56 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : 0 65 32 32 32 34 34 35 36 38 39 43 41 49 44 40 80 50 ~635           17   253      7.44 sec  T/O = 12  PRV =  0
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 61 in frame 17 (retrying in next anytime pass).
+SBY  9:29:34 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : 0 65 32 32 32 34 34 35 36 38 39 43 41 49 44 40 81 50 ~635           17   254      7.45 sec  T/O = 13  PRV =  0
+SBY  9:29:35 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 62 in frame 17 (retrying in next anytime pass).
+SBY  9:29:35 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : 0 65 32 32 32 34 34 35 36 38 39 43 41 49 44 40 82 62 ~635           17   255      7.51 sec  T/O = 14  PRV =  0
+SBY  9:29:35 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 18 : ... 32 32 32 32 32 32 32 32 32 33 33 34 56 78 -371 ~748       19   265      8.34 sec  T/O = 14  PRV =  0
+SBY  9:29:35 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 53 in frame 18 (retrying in next anytime pass).
+SBY  9:29:35 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 18 : ... 32 32 32 32 32 32 32 32 32 33 33 34 56 82 -363 ~748        3   265      8.35 sec  T/O = 15  PRV =  0
+SBY  9:29:36 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 19 : ... 32 32 32 32 32 32 32 32 32 32 33 39 52 57 -464 ~600        8   265      8.76 sec  T/O = 15  PRV =  0
+SBY  9:29:36 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 20 : ... 32 32 32 32 32 32 32 32 32 33 37 40 34 56 -504 ~567        7   265      9.01 sec  T/O = 15  PRV =  0
+SBY  9:29:36 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 40 in frame 20 (retrying in next anytime pass).
+SBY  9:29:36 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 20 : ... 32 32 32 32 32 32 32 32 32 33 37 42 35 60 -495 ~567        6   265      9.05 sec  T/O = 16  PRV =  0
+SBY  9:29:36 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 45 in frame 20 (retrying in next anytime pass).
+SBY  9:29:36 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 20 : ... 32 32 32 32 32 32 32 32 32 33 37 43 35 65 -481 ~567        6   265      9.10 sec  T/O = 17  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 21 : ... 32 32 32 32 32 32 32 32 33 36 44 37 58 67 -477 ~581       10   265      9.55 sec  T/O = 17  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 37 in frame 21 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 21 : ... 32 32 32 32 32 32 32 32 33 36 46 39 59 72 -464 ~581        7   265      9.60 sec  T/O = 18  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 33 36 44 34 33 44 51 -472 ~600       10   265     10.03 sec  T/O = 18  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 41 in frame 22 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 33 36 44 35 34 45 53 -467 ~600        7   265     10.07 sec  T/O = 19  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 42 in frame 22 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 33 36 44 35 34 45 53 -467 ~600        2   265     10.07 sec  T/O = 20  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 44 in frame 22 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 33 36 44 35 35 46 54 -466 ~600        6   265     10.10 sec  T/O = 21  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 55 in frame 22 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 33 36 44 35 35 46 57 -460 ~600        5   265     10.12 sec  T/O = 22  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 60 in frame 22 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 33 36 44 35 35 46 57 -460 ~600        0   265     10.12 sec  T/O = 23  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 23 : ... 32 32 32 32 32 33 33 35 39 32 32 33 36 53 -532 ~623        5   265     10.38 sec  T/O = 23  PRV =  0
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 35 in frame 23 (retrying in next anytime pass).
+SBY  9:29:37 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 23 : ... 32 32 32 32 32 33 33 35 39 32 32 33 36 58 -517 ~623        5   265     10.43 sec  T/O = 24  PRV =  0
+SBY  9:29:38 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 24 : ... 32 32 32 32 34 34 38 40 36 38 37 37 66 62 -498 ~613       14   265     11.00 sec  T/O = 24  PRV =  0
+SBY  9:29:38 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 50 in frame 24 (retrying in next anytime pass).
+SBY  9:29:38 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 24 : ... 32 32 32 32 34 34 38 40 36 38 37 37 66 63 -496 ~613        3   265     11.01 sec  T/O = 25  PRV =  0
+SBY  9:29:39 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 25 : ... 32 32 32 34 33 35 46 39 45 39 39 47 66 62 -443 ~642       15   265     11.91 sec  T/O = 25  PRV =  0
+SBY  9:29:39 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 36 in frame 25 (retrying in next anytime pass).
+SBY  9:29:39 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 25 : ... 32 32 32 34 33 35 46 39 45 39 39 47 66 65 -437 ~642        3   265     11.92 sec  T/O = 26  PRV =  0
+SBY  9:29:39 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 32 32 33 32 34 38 32 32 32 33 34 34 40 45 -556 ~721        9   265     12.37 sec  T/O = 26  PRV =  0
+SBY  9:29:39 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  1 in frame 26 (retrying in next anytime pass).
+SBY  9:29:39 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 32 32 33 32 34 38 32 32 33 36 37 37 44 47 -539 ~721       11   265     12.48 sec  T/O = 27  PRV =  0
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  2 in frame 26 (retrying in next anytime pass).
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 32 32 33 32 34 39 35 36 37 42 44 45 55 62 -491 ~721       17   265     12.80 sec  T/O = 28  PRV =  0
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 59 in frame 26 (retrying in next anytime pass).
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 32 32 33 32 34 39 35 36 37 42 44 45 55 62 -491 ~721        0   265     12.80 sec  T/O = 29  PRV =  0
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 33 34 34 34 37 32 33 33 33 33 33 32 41 48 -573 ~757       17   265     13.26 sec  T/O = 29  PRV =  0
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 33 34 34 35 38 33 35 34 34 33 33 33 41 48 -564 ~757       15   265     13.31 sec  T/O = 29  PRV =  0
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  4 in frame 27 (retrying in next anytime pass).
+SBY  9:29:40 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 33 34 34 35 38 33 35 34 35 34 34 37 47 55 -542 ~757       14   265     13.45 sec  T/O = 30  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 20 in frame 27 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 33 34 34 36 39 36 37 36 37 35 35 39 52 61 -514 ~757       16   265     13.57 sec  T/O = 31  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 57 in frame 27 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 33 34 34 36 39 36 37 37 37 35 36 39 52 62 -514 ~757       13   265     13.59 sec  T/O = 32  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 58 in frame 27 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 33 34 34 36 39 36 37 37 38 35 36 40 53 63 -506 ~757        9   265     13.61 sec  T/O = 33  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 33 32 34 34 32 33 33 35 38 39 39 40 63 64 -552 ~819       15   265     14.23 sec  T/O = 33  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 18 in frame 28 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 33 32 34 34 33 35 34 36 39 40 40 41 64 64 -535 ~819       12   265     14.33 sec  T/O = 34  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 23 in frame 28 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 33 32 34 34 33 36 35 40 41 43 42 44 67 70 -508 ~819       17   265     14.45 sec  T/O = 35  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 38 in frame 28 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 33 32 34 34 33 36 35 40 41 44 43 45 68 71 -498 ~819        8   265     14.47 sec  T/O = 36  PRV =  0
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 63 in frame 28 (retrying in next anytime pass).
+SBY  9:29:41 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 33 32 34 34 33 36 35 40 41 44 43 45 68 71 -498 ~819        0   265     14.47 sec  T/O = 37  PRV =  0
+SBY  9:29:42 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 32 32 32 33 33 34 34 34 36 37 50 37 -667 ~912       14   265     14.84 sec  T/O = 37  PRV =  0
+SBY  9:29:42 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  3 in frame 29 (retrying in next anytime pass).
+SBY  9:29:42 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 32 32 32 34 34 35 35 35 37 38 52 39 -637 ~912       12   265     15.00 sec  T/O = 38  PRV =  0
+SBY  9:29:42 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  5 in frame 29 (retrying in next anytime pass).
+SBY  9:29:42 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 34 33 33 37 38 39 39 43 45 48 74 64 -555 ~912       21   265     15.38 sec  T/O = 39  PRV =  0
+SBY  9:29:42 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 34 35 34 39 38 39 39 43 45 48 74 66 -533 ~912       28   265     15.44 sec  T/O = 39  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 26 in frame 29 (retrying in next anytime pass).
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 34 35 36 40 40 40 41 46 49 51 82 72 -444 ~912       13   265     15.71 sec  T/O = 40  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 34 35 36 40 40 40 41 46 49 51 82 74 -438 ~912        6   265     15.73 sec  T/O = 40  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 48 in frame 29 (retrying in next anytime pass).
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 34 34 35 36 40 40 40 41 46 49 51 82 74 -438 ~912        0   265     15.73 sec  T/O = 41  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 34 34 34 34 34 35 37 46 39 39 36 48 -804 ~1068      37   265     16.25 sec  T/O = 41  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 36 35 36 35 36 36 40 50 40 39 36 48 -804 ~1068      38   265     16.28 sec  T/O = 41  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  6 in frame 30 (retrying in next anytime pass).
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 36 35 36 35 36 36 40 50 40 39 37 48 -800 ~1068       9   265     16.30 sec  T/O = 42  PRV =  0
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  8 in frame 30 (retrying in next anytime pass).
+SBY  9:29:43 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 36 35 36 35 36 36 40 50 40 39 38 49 -770 ~1068      16   265     16.45 sec  T/O = 43  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  9 in frame 30 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 36 35 37 36 37 37 41 51 41 40 38 49 -758 ~1068      11   265     16.52 sec  T/O = 44  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 11 in frame 30 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 36 35 37 36 37 38 42 52 42 40 40 50 -743 ~1068       9   265     16.60 sec  T/O = 45  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 22 in frame 30 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 33 34 36 35 37 36 37 38 42 52 42 40 40 50 -743 ~1068       0   265     16.60 sec  T/O = 46  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 32 32 32 32 32 32 33 34 33 32 52 28 -858 ~1021       8   265     16.94 sec  T/O = 46  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  0 in frame 31 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 32 32 32 32 32 32 33 34 33 32 52 28 -848 ~1021      11   265     16.99 sec  T/O = 47  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  7 in frame 31 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 32 32 32 32 33 34 35 36 36 35 53 29 -825 ~1021      11   265     17.07 sec  T/O = 48  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 12 in frame 31 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 32 32 32 32 33 34 35 37 37 38 57 30 -787 ~1021      14   265     17.17 sec  T/O = 49  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 33 33 32 32 33 34 35 37 37 38 57 30 -786 ~1021      14   265     17.18 sec  T/O = 49  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 13 in frame 31 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 33 33 32 32 33 34 35 37 37 38 58 31 -771 ~1021      12   265     17.23 sec  T/O = 50  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 14 in frame 31 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 33 33 33 34 36 36 37 39 39 40 60 32 -740 ~1021      12   265     17.34 sec  T/O = 51  PRV =  0
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 15 in frame 31 (retrying in next anytime pass).
+SBY  9:29:44 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 33 35 34 34 35 38 37 40 41 42 42 63 32 -715 ~1021      17   265     17.45 sec  T/O = 52  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 33 35 34 34 35 38 37 40 41 42 43 66 34 -689 ~1021      13   265     17.53 sec  T/O = 52  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 17 in frame 31 (retrying in next anytime pass).
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 37 36 36 38 41 42 44 46 47 49 72 39 -633 ~1021      15   265     17.75 sec  T/O = 53  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 25 in frame 31 (retrying in next anytime pass).
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 37 37 37 41 44 45 47 49 51 53 77 42 -571 ~1021      12   265     17.96 sec  T/O = 54  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 29 in frame 31 (retrying in next anytime pass).
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 37 37 37 41 44 45 47 49 51 53 77 42 -556 ~1021      11   265     18.01 sec  T/O = 55  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 30 in frame 31 (retrying in next anytime pass).
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 35 38 38 38 42 45 46 48 50 52 54 79 44 -530 ~1021      17   265     18.08 sec  T/O = 56  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 31 in frame 31 (retrying in next anytime pass).
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 35 38 38 38 42 45 46 48 50 52 54 79 44 -530 ~1021       0   265     18.08 sec  T/O = 57  PRV =  0
+SBY  9:29:45 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 32 32 33 34 32 33 37 31 25 -1056 ~1322      11   265     18.49 sec  T/O = 57  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 10 in frame 32 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 33 34 34 35 34 33 37 31 25 -1045 ~1322      11   265     18.59 sec  T/O = 58  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 21 in frame 32 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 33 34 34 35 34 33 37 31 25 -1045 ~1322       0   265     18.59 sec  T/O = 59  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 32 32 32 32 32 32 33 34 32 32 37 29 26 15 -1088 ~1135      11   265     18.96 sec  T/O = 59  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 19 in frame 33 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 32 32 32 32 32 32 33 34 32 32 37 29 26 15 -1088 ~1135      10   265     18.97 sec  T/O = 60  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 24 in frame 33 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 32 32 33 33 33 33 34 35 33 33 37 29 26 15 -1081 ~1135      13   265     19.01 sec  T/O = 61  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 27 in frame 33 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 32 32 33 33 33 33 34 35 33 33 37 29 27 15 -1079 ~1135      15   265     19.05 sec  T/O = 62  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 28 in frame 33 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 32 32 33 33 33 33 34 35 33 33 37 29 27 15 -1079 ~1135       0   265     19.05 sec  T/O = 63  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 32 32 33 34 32 32 37 29 25 16 4 -1104 ~1140       16   265     19.37 sec  T/O = 63  PRV =  0
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 16 in frame 34 (retrying in next anytime pass).
+SBY  9:29:46 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 32 32 33 34 32 32 37 29 25 16 4 -1104 ~1140        0   265     19.37 sec  T/O = 64  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 35 : ... 32 32 32 32 32 33 34 32 32 37 29 24 16 4 0 -1128 ~1136      0   265     19.64 sec  T/O = 64  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: All outputs solved or timed out in frame 35.
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Starting new anytime pass, reusing clauses.
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 1 : 0 -87 ~1121                                                   0     0      0.37 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 2 : 0 65 -152 ~1121                                                0     0      0.39 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 3 : 0 65 32 -184 ~1121                                             0     0      0.42 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 4 : 0 65 32 32 -216 ~1121                                          0     0      0.45 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 5 : 0 65 32 32 32 -248 ~1121                                       0     0      0.48 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 6 : 0 65 32 32 32 32 -280 ~1121                                    0     0      0.51 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 7 : 0 65 32 32 32 32 32 -312 ~1121                                 0     0      0.54 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 8 : 0 65 32 32 32 32 32 32 -344 ~1121                              0     0      0.58 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 9 : 0 65 32 32 32 32 32 32 32 -376 ~1121                           0     0      0.62 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 10 : 0 65 32 32 32 32 32 32 32 32 -408 ~1121                        0     0      0.66 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 11 : 0 65 32 32 32 32 32 32 32 32 32 -440 ~1121                     0     0      0.70 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 12 : 0 65 32 32 32 32 32 32 32 32 32 32 -472 ~1121                  0     0      0.75 sec  T/O =  0  PRV =  0
+SBY  9:29:47 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 13 : 0 65 32 32 32 32 32 32 32 32 32 32 32 -504 ~1121               0     0      0.80 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 14 : 0 65 32 32 32 32 32 32 32 32 32 32 32 32 -536 ~1121            0     0      0.85 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 15 : ... 65 32 32 32 32 32 32 32 32 32 32 32 32 32 -568 ~1121       0     0      0.91 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -600 ~1121       0     0      0.97 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -632 ~1121       0     0      1.03 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 18 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -664 ~1121       0     0      1.09 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 19 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -696 ~1121       0     0      1.17 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 20 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -728 ~1121       0     0      1.24 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 21 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -760 ~1121       0     0      1.32 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -792 ~1121       0     0      1.41 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 23 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -824 ~1121       0     0      1.52 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 24 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -856 ~1121       0     0      1.61 sec  T/O =  0  PRV =  0
+SBY  9:29:48 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 25 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -888 ~1121       0     0      1.71 sec  T/O =  0  PRV =  0
+SBY  9:29:49 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 33 33 33 33 33 33 33 33 33 34 34 33 33 36 -885 ~1121      18    11      2.00 sec  T/O =  0  PRV =  0
+SBY  9:29:49 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 33 33 33 33 33 33 33 33 33 34 35 34 34 37 -878 ~1121       8    12      2.02 sec  T/O =  0  PRV =  0
+SBY  9:29:49 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 32 32 32 32 33 33 33 34 35 34 35 35 38 39 -939 ~1161      13    24      2.53 sec  T/O =  0  PRV =  0
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 32 32 32 32 32 32 33 34 34 34 34 34 34 35 -1003 ~1166      13    30      2.87 sec  T/O =  0  PRV =  0
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 32 32 32 32 32 32 33 34 33 34 33 34 39 -1063 ~1158      10    30      3.18 sec  T/O =  0  PRV =  0
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 33 in frame 29 (retrying in next anytime pass).
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 32 32 32 32 32 32 33 34 33 34 33 34 41 -1061 ~1158       3    30      3.19 sec  T/O =  1  PRV =  0
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 36 in frame 29 (retrying in next anytime pass).
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 34 34 34 34 34 34 32 33 34 33 34 34 37 43 -1018 ~1158      18    41      3.38 sec  T/O =  2  PRV =  0
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 34 34 34 34 34 34 34 35 36 34 34 34 37 43 -1015 ~1158      12    41      3.41 sec  T/O =  2  PRV =  0
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 50 in frame 29 (retrying in next anytime pass).
+SBY  9:29:50 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 34 34 34 34 34 34 34 35 36 34 34 34 37 44 -1013 ~1158       2    47      3.41 sec  T/O =  3  PRV =  0
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 32 32 32 32 32 33 33 33 33 33 33 33 47 -1099 ~1196      16    52      3.95 sec  T/O =  3  PRV =  0
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 32 32 32 33 35 38 36 37 35 38 36 39 50 -1000 ~1196      12    70      4.23 sec  T/O =  3  PRV =  0
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 33 34 33 35 36 40 37 39 36 40 36 39 50 -974 ~1196      18    70      4.32 sec  T/O =  3  PRV =  0
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 40 in frame 30 (retrying in next anytime pass).
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 33 34 33 35 36 40 37 39 36 40 36 39 50 -929 ~1196      13    75      4.43 sec  T/O =  4  PRV =  0
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 33 34 33 35 36 40 37 39 36 40 36 39 50 -904 ~1196      18    75      4.52 sec  T/O =  4  PRV =  0
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 41 in frame 30 (retrying in next anytime pass).
+SBY  9:29:51 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 33 34 34 36 38 43 40 42 38 43 38 42 51 -873 ~1196      14    80      4.62 sec  T/O =  5  PRV =  0
+SBY  9:29:52 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 33 34 35 40 41 48 47 49 44 51 44 50 57 -804 ~1196      14    99      4.88 sec  T/O =  5  PRV =  0
+SBY  9:29:52 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 33 34 33 34 33 34 33 34 33 34 40 48 -1440 ~1482      20   103      5.43 sec  T/O =  5  PRV =  0
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 35 36 35 36 35 36 36 38 39 43 48 57 -1239 ~1482      19   116      6.15 sec  T/O =  5  PRV =  0
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 35 36 35 36 35 36 36 38 39 43 48 57 -1234 ~1482      23   116      6.17 sec  T/O =  5  PRV =  0
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 39 in frame 31 (retrying in next anytime pass).
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 35 36 35 36 36 37 37 39 40 45 48 57 -1195 ~1482      16   116      6.29 sec  T/O =  6  PRV =  0
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 35 36 35 36 36 37 37 39 40 45 48 57 -1172 ~1482      18   116      6.37 sec  T/O =  6  PRV =  0
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 52 in frame 31 (retrying in next anytime pass).
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 36 38 36 37 37 38 38 40 41 46 51 58 -1124 ~1482      14   127      6.50 sec  T/O =  7  PRV =  0
+SBY  9:29:53 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 33 34 36 38 37 38 38 39 39 41 42 47 52 63 -1071 ~1482      16   134      6.62 sec  T/O =  7  PRV =  0
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 4 in frame 31.
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 9 in frame 31.
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 18 in frame 31.
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 32 32 32 32 32 32 34 33 54 -1747 ~1559      16   136      7.09 sec  T/O =  7  PRV =  3
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 35 in frame 32 (retrying in next anytime pass).
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 32 32 32 32 32 32 34 33 54 -1746 ~1559      21   136      7.13 sec  T/O =  8  PRV =  3
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 37 in frame 32 (retrying in next anytime pass).
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 32 32 32 32 32 32 34 33 54 -1723 ~1559      19   136      7.24 sec  T/O =  9  PRV =  3
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 38 in frame 32 (retrying in next anytime pass).
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 32 32 33 33 33 33 33 33 36 35 54 -1681 ~1559      15   141      7.40 sec  T/O = 10  PRV =  3
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 33 33 33 33 33 34 34 34 34 34 34 38 37 59 -1617 ~1559      16   159      7.62 sec  T/O = 10  PRV =  3
+SBY  9:29:54 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 33 33 33 33 33 34 34 34 34 34 34 38 37 59 -1610 ~1559      22   159      7.68 sec  T/O = 10  PRV =  3
+SBY  9:29:55 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 49 in frame 32 (retrying in next anytime pass).
+SBY  9:29:55 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 33 34 34 36 36 38 39 38 39 38 39 43 41 65 -1511 ~1559      21   176      8.15 sec  T/O = 11  PRV =  3
+SBY  9:29:55 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 57 in frame 32 (retrying in next anytime pass).
+SBY  9:29:55 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 33 34 34 36 36 38 39 38 39 38 39 43 41 65 -1493 ~1559      19   176      8.23 sec  T/O = 12  PRV =  3
+SBY  9:29:55 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 58 in frame 32 (retrying in next anytime pass).
+SBY  9:29:55 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 33 36 36 38 38 40 41 41 42 42 42 49 46 71 -1421 ~1559      19   182      8.57 sec  T/O = 13  PRV =  3
+SBY  9:29:56 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 33 33 33 33 33 33 33 34 33 33 33 32 38 49 -1982 ~1604      20   183      9.31 sec  T/O = 13  PRV =  3
+SBY  9:29:56 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  3 in frame 33 (retrying in next anytime pass).
+SBY  9:29:56 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 34 34 34 34 34 34 34 35 34 34 34 33 39 50 -1948 ~1604      21   184      9.50 sec  T/O = 14  PRV =  3
+SBY  9:29:56 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 34 34 34 34 34 34 34 35 34 34 34 33 39 50 -1948 ~1604      18   184      9.51 sec  T/O = 14  PRV =  3
+SBY  9:29:56 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  5 in frame 33 (retrying in next anytime pass).
+SBY  9:29:56 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 35 35 34 34 34 34 34 35 34 35 35 35 40 51 -1920 ~1604      25   184      9.71 sec  T/O = 15  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  6 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 35 35 34 34 34 34 34 35 34 35 35 35 41 52 -1884 ~1604      25   185      9.91 sec  T/O = 16  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  7 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 36 36 35 35 35 35 35 36 35 36 36 37 42 52 -1850 ~1604      22   185     10.09 sec  T/O = 17  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  8 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 36 36 36 36 36 37 36 38 37 38 43 52 -1822 ~1604      20   185     10.29 sec  T/O = 18  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 25 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 36 36 36 36 36 37 36 38 37 38 43 52 -1770 ~1604      19   187     10.53 sec  T/O = 19  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 32 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 37 37 37 38 38 38 44 52 -1749 ~1604      16   187     10.63 sec  T/O = 20  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 34 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 37 37 37 38 38 38 44 52 -1743 ~1604      14   187     10.66 sec  T/O = 21  PRV =  3
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 42 in frame 33 (retrying in next anytime pass).
+SBY  9:29:57 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 37 37 37 38 38 38 44 52 -1740 ~1604      18   187     10.70 sec  T/O = 22  PRV =  3
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 43 in frame 33 (retrying in next anytime pass).
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 37 37 37 38 38 38 44 52 -1699 ~1604      16   187     10.89 sec  T/O = 23  PRV =  3
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 44 in frame 33 (retrying in next anytime pass).
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 50 54 -1589 ~1604      19   200     11.36 sec  T/O = 24  PRV =  3
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 51 54 -1530 ~1604      19   207     11.61 sec  T/O = 24  PRV =  3
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 51 54 -1530 ~1604      17   207     11.61 sec  T/O = 24  PRV =  3
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 48 in frame 33 (retrying in next anytime pass).
+SBY  9:29:58 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 51 54 -1511 ~1604      16   207     11.73 sec  T/O = 25  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 51 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 51 54 -1475 ~1604      12   207     11.89 sec  T/O = 26  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 53 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 51 54 -1470 ~1604      14   207     11.94 sec  T/O = 27  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 54 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 40 39 43 42 51 54 -1462 ~1604      18   209     11.99 sec  T/O = 28  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 59 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 41 39 44 43 51 54 -1419 ~1604      19   214     12.19 sec  T/O = 29  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 41 39 44 43 51 54 -1417 ~1604       0   214     12.19 sec  T/O = 29  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 60 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 41 39 44 43 51 54 -1389 ~1604      18   214     12.31 sec  T/O = 30  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 61 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 41 39 44 43 51 54 -1389 ~1604      16   214     12.33 sec  T/O = 31  PRV =  3
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 62 in frame 33 (retrying in next anytime pass).
+SBY  9:29:59 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 37 37 37 36 37 36 38 38 41 39 44 43 51 54 -1388 ~1604       1   215     12.33 sec  T/O = 32  PRV =  3
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 23 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 24 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 26 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 31 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 45 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 46 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 47 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 55 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 56 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 63 in frame 33.
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 32 32 32 32 32 32 32 31 33 49 21 -2479 ~1986      19   217     13.23 sec  T/O = 32  PRV = 13
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output  1 in frame 34 (retrying in next anytime pass).
+SBY  9:30:00 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 32 32 32 32 32 32 32 31 33 49 21 -2353 ~1986      21   221     13.80 sec  T/O = 33  PRV = 13
+SBY  9:30:01 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 11 in frame 34 (retrying in next anytime pass).
+SBY  9:30:01 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 32 32 32 32 32 32 32 31 33 49 21 -2303 ~1986      23   223     14.04 sec  T/O = 34  PRV = 13
+SBY  9:30:01 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 16 in frame 34 (retrying in next anytime pass).
+SBY  9:30:01 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 33 32 33 32 33 32 33 32 35 50 22 -2215 ~1986      22   227     14.46 sec  T/O = 35  PRV = 13
+SBY  9:30:01 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 21 in frame 34 (retrying in next anytime pass).
+SBY  9:30:01 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 33 32 33 32 33 32 33 32 35 50 22 -2150 ~1986      21   233     14.77 sec  T/O = 36  PRV = 13
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Timing out on output 29 in frame 34 (retrying in next anytime pass).
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 33 32 33 32 33 32 33 32 35 50 22 -2133 ~1986      17   235     14.85 sec  T/O = 37  PRV = 13
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 0 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 2 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 10 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 12 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 13 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 14 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 15 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 17 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 19 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 20 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 22 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 27 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 28 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 30 in frame 34.
+SBY  9:30:02 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 35 : ... 32 32 32 32 32 32 32 32 32 31 31 38 10 0 -2843 ~1870        0   235     15.32 sec  T/O = 37  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Starting new anytime pass, reusing clauses.
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 1 : 0 -1791 ~1544                                                   0     0      0.54 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 2 : 0 65 -1856 ~1544                                                0     0      0.57 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 3 : 0 65 32 -1888 ~1544                                             0     0      0.60 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 4 : 0 65 32 32 -1920 ~1544                                          0     0      0.65 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 5 : 0 65 32 32 32 -1952 ~1544                                       0     0      0.69 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 6 : 0 65 32 32 32 32 -1984 ~1544                                    0     0      0.73 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 7 : 0 65 32 32 32 32 32 -2016 ~1544                                 0     0      0.78 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 8 : 0 65 32 32 32 32 32 32 -2048 ~1544                              0     0      0.82 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 9 : 0 65 32 32 32 32 32 32 32 -2080 ~1544                           0     0      0.87 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 10 : 0 65 32 32 32 32 32 32 32 32 -2112 ~1544                        0     0      0.93 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 11 : 0 65 32 32 32 32 32 32 32 32 32 -2144 ~1544                     0     0      0.99 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 12 : 0 65 32 32 32 32 32 32 32 32 32 32 -2176 ~1544                  0     0      1.06 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 13 : 0 65 32 32 32 32 32 32 32 32 32 32 32 -2208 ~1544               0     0      1.14 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 14 : 0 65 32 32 32 32 32 32 32 32 32 32 32 32 -2240 ~1544            0     0      1.22 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 15 : ... 65 32 32 32 32 32 32 32 32 32 32 32 32 33 -2273 ~1544       0     0      1.31 sec  T/O =  0  PRV = 27
+SBY  9:30:03 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 16 : ... 32 32 32 32 32 32 32 32 32 32 32 32 33 32 -2305 ~1544       0     0      1.41 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 17 : ... 32 32 32 32 32 32 32 32 32 32 32 33 32 32 -2337 ~1544       0     0      1.51 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 18 : ... 32 32 32 32 32 32 32 32 32 32 33 32 32 32 -2369 ~1544       0     0      1.61 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 19 : ... 32 32 32 32 32 32 32 32 32 33 32 32 32 32 -2401 ~1544       0     0      1.72 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 20 : ... 32 32 32 32 32 32 32 32 33 32 32 32 32 32 -2433 ~1544       0     0      1.84 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 21 : ... 32 32 32 32 32 32 32 33 32 32 32 32 32 32 -2465 ~1544       0     0      1.95 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 22 : ... 32 32 32 32 32 32 33 32 32 32 32 32 32 32 -2497 ~1544       0     0      2.07 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 23 : ... 32 32 32 32 32 33 32 32 32 32 32 32 32 32 -2529 ~1544       0     0      2.20 sec  T/O =  0  PRV = 27
+SBY  9:30:04 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 24 : ... 32 32 32 32 33 32 32 32 32 32 32 32 32 32 -2561 ~1544       0     0      2.35 sec  T/O =  0  PRV = 27
+SBY  9:30:05 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 25 : ... 32 32 32 33 32 32 32 32 32 32 32 32 32 32 -2593 ~1544       0     0      2.50 sec  T/O =  0  PRV = 27
+SBY  9:30:05 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 26 : ... 32 32 33 32 32 32 32 32 32 32 32 32 32 32 -2625 ~1544       0     0      2.65 sec  T/O =  0  PRV = 27
+SBY  9:30:05 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 27 : ... 32 33 32 32 32 32 32 32 32 32 32 32 32 32 -2657 ~1544       0     0      2.85 sec  T/O =  0  PRV = 27
+SBY  9:30:05 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 28 : ... 33 32 32 32 32 32 32 32 32 32 32 32 32 32 -2689 ~1544       0     0      3.01 sec  T/O =  0  PRV = 27
+SBY  9:30:05 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 29 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -2721 ~1544       0     0      3.17 sec  T/O =  0  PRV = 27
+SBY  9:30:05 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 30 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 32 -2752 ~1544       1     3      3.36 sec  T/O =  0  PRV = 27
+SBY  9:30:06 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 41 in frame 30.
+SBY  9:30:06 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 31 : ... 32 32 32 32 32 32 32 32 32 32 32 32 32 31 -2783 ~1535       1     5      3.64 sec  T/O =  0  PRV = 28
+SBY  9:30:06 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 50 in frame 31.
+SBY  9:30:06 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 32 : ... 32 32 32 33 33 33 33 33 33 33 33 33 32 32 -2780 ~1536      22    20      4.05 sec  T/O =  0  PRV = 29
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 36 in frame 32.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 58 in frame 32.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 33 : ... 32 32 32 32 32 32 32 32 32 32 32 31 30 38 -2730 ~1570      20   113      4.75 sec  T/O =  0  PRV = 31
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 6 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 32 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 33 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 34 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 35 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 37 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 38 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 39 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 40 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 42 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 43 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 44 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 48 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 49 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 51 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 52 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 53 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 54 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 57 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 59 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 60 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 61 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 62 in frame 33.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: 34 : ... 32 32 32 32 32 32 32 32 32 32 31 30 28 0 -2991 ~1693        0   113      5.11 sec  T/O =  0  PRV = 54
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 1 in frame 960579408 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 3 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 5 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 7 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 8 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 11 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 16 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 21 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 25 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Proved output 29 in frame 0 (converged).
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Block =  683  Oblig = 18345  Clause =  7862  Call =177851 (sat=65.2%)  Cex =   0  Start = 513
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: SAT solving =    27.61 sec ( 68.78 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: unsat     =     6.98 sec ( 17.38 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: sat       =    20.63 sec ( 51.40 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Generalize  =    14.07 sec ( 35.06 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Push clause =    11.39 sec ( 28.38 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Ternary sim =     1.83 sec (  4.56 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Containment =     0.27 sec (  0.67 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: CNF compute =     0.79 sec (  1.97 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: TOTAL       =    40.14 sec (100.00 %)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Property proved.  Time =    40.15 sec
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Counter-example is not available.
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: finished (returncode=0)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] engine_0: Status returned by engine: PASS
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:41 (41)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:41 (41)
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] summary: engine_0 (abc pdr) returned PASS
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] summary: engine_0 did not produce any traces
+SBY  9:30:07 [formal/rr_arbiter/rr_arbiter_fairness_n32] DONE (PASS, rc=0)

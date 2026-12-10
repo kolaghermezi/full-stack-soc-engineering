@@ -1,0 +1,61 @@
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n8'.
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/rr_arbiter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n8/src/rr_arbiter.sv'.
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n8/src/rr_arbiter_fairness.sv'.
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: abc pdr
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] base: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n8/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] base: finished (returncode=0)
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] prep: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n8/model; yosys -ql design_prep.log design_prep.ys"
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] prep: finished (returncode=0)
+SBY  9:29:21 [formal/rr_arbiter/rr_arbiter_fairness_n8] aig: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n8/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] aig: finished (returncode=0)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: starting process "cd formal/rr_arbiter/rr_arbiter_fairness_n8; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 419. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 1 : 0 9                                                                 1     9      0.00 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 2 : 0 25 33                                                             4    44      0.01 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 3 : 0 17 14 24 ~4                                                        4    49      0.02 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 4 : 0 17 8 20 28 ~5                                                      5    51      0.03 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 5 : 0 17 8 8 20 27 ~13                                                   5    55      0.05 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 6 : 0 17 8 8 8 21 22 ~19                                                 3    55      0.06 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 7 : 0 17 8 8 8 9 20 27 ~22                                               4    55      0.08 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 8 : 0 17 8 10 10 11 11 27 44 ~33                                         7    55      0.11 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 9 : 0 17 8 8 8 8 8 9 14 45 ~63                                           7    63      0.18 sec  T/O =  0  PRV =  0
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 3 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 7 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 8 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 9 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 10 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 11 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 12 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 13 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 14 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 15 in frame 9.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: 10 : 0 17 8 8 8 8 8 8 8 0 -16 ~104                                 0    63      0.20 sec  T/O =  0  PRV = 10
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 0 in frame 218187600 (converged).
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 1 in frame 0 (converged).
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 2 in frame 0 (converged).
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 4 in frame 0 (converged).
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 5 in frame 0 (converged).
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Proved output 6 in frame 0 (converged).
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Block =   68  Oblig =   472  Clause =   258  Call =  2667 (sat=62.5%)  Cex =   0  Start =   4
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: SAT solving =     0.11 sec ( 54.13 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: unsat     =     0.02 sec (  8.64 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: sat       =     0.10 sec ( 45.49 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Generalize  =     0.08 sec ( 36.91 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Push clause =     0.03 sec ( 14.04 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Ternary sim =     0.01 sec (  3.77 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Containment =     0.00 sec (  0.11 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: CNF compute =     0.00 sec (  2.04 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: TOTAL       =     0.21 sec (100.00 %)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Property proved.  Time =     0.21 sec
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Counter-example is not available.
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: finished (returncode=0)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] engine_0: Status returned by engine: PASS
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] summary: engine_0 (abc pdr) returned PASS
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] summary: engine_0 did not produce any traces
+SBY  9:29:22 [formal/rr_arbiter/rr_arbiter_fairness_n8] DONE (PASS, rc=0)

@@ -1,0 +1,32 @@
+
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/fifo_async/review/cts/fifo_async_cts.v"
+hierarchy -check -top fifo_async
+proc
+flatten
+opt
+check -assert
+select -assert-none t:sky130*
+select -clear
+design -stash gold
+design -reset
+
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/fifo_async/review/cts_ss_repaired/fifo_async_cts_ss_repaired.v"
+hierarchy -check -top fifo_async
+proc
+flatten
+opt
+check -assert
+select -assert-none t:sky130*
+select -clear
+design -stash gate
+design -reset
+
+design -copy-from gold -as gold fifo_async
+design -copy-from gate -as gate fifo_async
+equiv_make gold gate equiv
+hierarchy -check -top equiv
+equiv_simple
+equiv_induct -seq 2
+equiv_status -assert

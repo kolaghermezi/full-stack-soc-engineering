@@ -1,0 +1,39 @@
+SBY 18:04:25 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16'.
+SBY 18:04:25 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/pipelined_multiplier.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/src/pipelined_multiplier.sv'.
+SBY 18:04:25 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/pipelined_multiplier/m0/sky130_restricted/w16.v' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/src/mapped.v'.
+SBY 18:04:25 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/pipelined_multiplier/mapped_equiv_invariants.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/src/mapped_equiv_invariants.sv'.
+SBY 18:04:26 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] Copy '/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/src/cells.lib'.
+SBY 18:04:26 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0: smtbmc z3
+SBY 18:04:26 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] base: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 18:04:26 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] base: Warning: Resizing cell port mapped_equiv_smt.mapped_design.partial_high_q from 32 bits to 24 bits.
+SBY 18:04:26 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] base: Warning: Resizing cell port mapped_equiv_smt.mapped_design.partial_low_q from 32 bits to 24 bits.
+SBY 18:04:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] base: finished (returncode=0)
+SBY 18:04:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] prep: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/model; yosys -ql design_prep.log design_prep.ys"
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] prep: finished (returncode=0)
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] smt2: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] smt2: finished (returncode=0)
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16; yosys-smtbmc -s z3 --presat --noprogress -t 4  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16; yosys-smtbmc -s z3 --presat -i --noprogress -t 4  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 18:04:28 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: ##   0:00:01  Trying induction in step 3..
+SBY 18:04:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: ##   0:00:01  Trying induction in step 2..
+SBY 18:05:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: ##   0:01:00  waiting for solver (1 minute)
+SBY 18:05:29 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: ##   0:01:01  waiting for solver (1 minute)
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] Reached TIMEOUT (120 seconds). Terminating all subprocesses.
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.basecase: terminating process
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] engine_0.induction: terminating process
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] summary: Elapsed clock time [H:MM:SS (secs)]: 0:02:01 (121)
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:02 (2)
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] summary: engine_0 (smtbmc z3) did not return a status
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] summary: engine_0 did not produce any traces
+SBY 18:06:27 [reports/formal/pipelined_multiplier/m0/equivalence/mapped_equiv_invariants_w16] DONE (TIMEOUT, rc=8)

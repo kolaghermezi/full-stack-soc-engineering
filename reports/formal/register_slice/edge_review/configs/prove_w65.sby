@@ -1,0 +1,15 @@
+[options]
+mode prove
+depth 40
+
+[engines]
+abc pdr
+
+[script]
+read -formal -sv register_slice.sv register_slice_formal.sv
+chparam -set DATA_WIDTH 65 register_slice_formal
+prep -top register_slice_formal
+
+[files]
+rtl/common/register_slice.sv
+formal/register_slice/register_slice_formal.sv

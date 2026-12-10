@@ -1,0 +1,66 @@
+ // CONTROL-ONLY instrumentation in an isolated source copy.
+ function [PW-1:0] f_ungray(input [PW-1:0] value);
+  integer k;
+  begin
+   f_ungray[PW-1]=value[PW-1];
+   for(k=PW-2;k>=0;k=k-1)
+    f_ungray[k]=f_ungray[k+1]^value[k];
+  end
+ endfunction
+ wire [PW-1:0] f_occupancy=wr_reserve_bin-rd_consume_bin;
+ wire [PW-1:0] f_committed_occupancy=f_committed-rd_consume_bin;
+ wire [PW-1:0] f_published_occupancy=f_ungray(wr_publish_gray)-rd_consume_bin;
+ wire [PW-1:0] f_visible_occupancy=f_ungray(wr_gray_sync2)-rd_consume_bin;
+ wire [PW-1:0] f_writer_view=wr_reserve_bin-f_ungray(rd_gray_sync2);
+ reg [PW-1:0] f_committed;
+ // Selected macro commits the request captured on the previous rising edge
+ // at the intervening falling edge. This is a digital ownership frontier,
+ // not an analog completion-time or pulse-width model.
+ always @(negedge wr_clk)
+  if(!wr_rst_n) f_committed<=0;
+  else f_committed<=wr_reserve_bin;
+
+ always @* if(wr_rst_n && rd_rst_n) begin
+  assert(f_occupancy<=DEPTH);
+  assert(f_committed_occupancy<=f_occupancy);
+  assert(f_published_occupancy<=f_committed_occupancy);
+  assert(f_visible_occupancy<=f_published_occupancy);
+  assert(f_writer_view<=DEPTH);
+  assert(!write_fire || f_occupancy<DEPTH);
+  assert(!rd_en || (f_visible_occupancy!=0 && f_committed_occupancy!=0));
+  assert(!out_valid || (f_visible_occupancy!=0 && f_committed_occupancy!=0));
+  assert(!consume || f_occupancy!=0);
+  assert(!(write_fire && (rd_en || out_valid)) || wr_addr!=rd_addr);
+  assert(empty==!out_valid);
+ end
+
+ reg f_pending;
+ reg [7:0] f_request_addr;
+ reg f_stalled;
+ reg [31:0] f_stalled_data;
+ always @(posedge rd_clk) begin
+  if(!rd_rst_n) begin
+   f_pending<=0; f_request_addr<=0;
+   f_stalled<=0; f_stalled_data<=0;
+  end else begin
+   assert(!rd_en || !f_pending);
+   assert(!consume || f_pending);
+   assert(!out_valid || f_pending);
+   assert(!f_pending || rd_addr==f_request_addr);
+   if(f_stalled) begin assert(out_valid); assert(out_data==f_stalled_data); end
+   if(rd_en) begin f_pending<=1; f_request_addr<=rd_addr; end
+   if(consume) f_pending<=0;
+   f_stalled<=out_valid && !out_ready;
+   f_stalled_data<=out_data;
+  end
+ end
+
+ reg f_full_seen, f_delivered;
+ always @($global_clock) begin
+  if(!wr_rst_n || !rd_rst_n) begin f_full_seen<=0; f_delivered<=0; end
+  else begin
+   if(full) f_full_seen<=1;
+   if($rose(rd_clk) && consume) f_delivered<=1;
+   cover(f_full_seen && f_delivered && f_occupancy==0 && !out_valid);
+  end
+ end

@@ -1,0 +1,107 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Sep 23 18:26:29 2026
+[*]
+[dumpfile] "/tmp/fifo_async_directed.vcd"
+[dumpfile_mtime] "Wed Sep 23 16:43:56 2026"
+[dumpfile_size] 24441
+[savefile] "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/waveforms/fifo_async_wave.gtkw"
+[timestart] 170000
+[size] 1280 1481
+[pos] -1 -1
+*-11.983297 173640 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_fifo_async.
+[sst_width] 297
+[signals_width] 318
+[sst_expanded] 1
+[sst_vpaned_height] 464
+@200
+-Write-Domain Interface
+@28
+tb_fifo_async.wr_clk
+tb_fifo_async.wr_rst_n
+@200
+-
+@28
+tb_fifo_async.in_valid
+tb_fifo_async.in_ready
+@22
+tb_fifo_async.in_data[7:0]
+@200
+-
+@28
+tb_fifo_async.dut.write_fire
+tb_fifo_async.full
+@200
+-
+-Write Pointer / Next-State Logic
+@28
+tb_fifo_async.dut.wr_ptr_bin[2:0]
+tb_fifo_async.dut.wr_ptr_bin_next[2:0]
+@200
+-
+@28
+tb_fifo_async.dut.wr_ptr_gray[2:0]
+tb_fifo_async.dut.wr_ptr_gray_next[2:0]
+@200
+-
+-Write --> Read Clock-Domain Crossing
+@28
+tb_fifo_async.dut.wr_ptr_gray[2:0]
+@200
+-
+@28
+tb_fifo_async.dut.wr_ptr_gray_sync1[2:0]
+tb_fifo_async.dut.wr_ptr_gray_sync2[2:0]
+@200
+-
+-Read-Domain Interface
+@28
+tb_fifo_async.rd_clk
+tb_fifo_async.dut.rd_rst_n
+@200
+-
+@28
+tb_fifo_async.dut.out_valid
+tb_fifo_async.dut.out_ready
+@22
+tb_fifo_async.dut.out_data[7:0]
+@200
+-
+@28
+tb_fifo_async.dut.read_fire
+tb_fifo_async.empty
+@200
+-
+-Read Pointer / Next-State Logic
+@28
+tb_fifo_async.dut.rd_ptr_bin[2:0]
+tb_fifo_async.dut.rd_ptr_bin_next[2:0]
+@200
+-
+@28
+tb_fifo_async.dut.rd_ptr_gray[2:0]
+tb_fifo_async.dut.rd_ptr_gray_next[2:0]
+@200
+-
+-Read --> Write Clock-Domain Crossing
+@28
+tb_fifo_async.dut.rd_ptr_gray[2:0]
+@200
+-
+@28
+tb_fifo_async.dut.rd_ptr_gray_sync1[2:0]
+tb_fifo_async.dut.rd_ptr_gray_sync2[2:0]
+@200
+-
+-Full / Empty Next-State Logic
+@28
+tb_fifo_async.dut.full
+tb_fifo_async.dut.full_next
+@200
+-
+@28
+tb_fifo_async.dut.empty
+tb_fifo_async.dut.empty_next
+[pattern_trace] 1
+[pattern_trace] 0

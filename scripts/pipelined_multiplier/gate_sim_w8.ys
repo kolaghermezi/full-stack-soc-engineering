@@ -1,0 +1,11 @@
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/pipelined_multiplier/m0/sky130_restricted/w8.v"
+hierarchy -check -top pipelined_multiplier
+proc
+flatten
+opt
+check -assert
+select -assert-none t:sky130*
+select *
+rename pipelined_multiplier mapped_core
+write_verilog -noattr build/pipelined_multiplier/m0/gate_sim/core_w8.v

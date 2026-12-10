@@ -1,0 +1,29 @@
+[options]
+mode prove
+depth 4
+timeout 120
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv pipelined_multiplier.sv
+chparam -set DATA_WIDTH 8 pipelined_multiplier
+rename pipelined_multiplier gold
+
+read_liberty -ignore_miss_func cells.lib
+read_verilog mapped.v
+rename pipelined_multiplier gate
+
+read -formal -sv mapped_equiv_smt.sv
+chparam -set DATA_WIDTH 8 mapped_equiv_smt
+prep -top mapped_equiv_smt -flatten
+select -assert-none t:sky130*
+select *
+check -assert
+
+[files]
+pipelined_multiplier.sv /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/pipelined_multiplier.sv
+mapped.v /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/pipelined_multiplier/m0/sky130_restricted/w8.v
+mapped_equiv_smt.sv /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/pipelined_multiplier/mapped_equiv_smt.sv
+cells.lib /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib

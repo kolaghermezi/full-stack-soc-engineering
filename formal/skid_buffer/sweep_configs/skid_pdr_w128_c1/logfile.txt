@@ -1,0 +1,85 @@
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/sweep_configs/skid_pdr_w128_c1'.
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/skid_buffer.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/sweep_configs/skid_pdr_w128_c1/src/skid_buffer.sv'.
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/skid_buffer_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/skid_buffer/sweep_configs/skid_pdr_w128_c1/src/skid_buffer_formal.sv'.
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: abc pdr
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] base: starting process "cd formal/skid_buffer/sweep_configs/skid_pdr_w128_c1/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] base: Warning: Wire skid_buffer_formal.\clk is used but has no driver.
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] base: finished (returncode=0)
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] prep: starting process "cd formal/skid_buffer/sweep_configs/skid_pdr_w128_c1/model; yosys -ql design_prep.log design_prep.ys"
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] prep: Warning: Wire skid_buffer_formal.\clk is used but has no driver.
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] prep: finished (returncode=0)
+SBY 10:11:22 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] aig: starting process "cd formal/skid_buffer/sweep_configs/skid_pdr_w128_c1/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] aig: finished (returncode=0)
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: starting process "cd formal/skid_buffer/sweep_configs/skid_pdr_w128_c1; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Warning: The last 4 outputs are interpreted as constraints.
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 319. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:11:23 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 1 : 0 137                                                               1   138      0.09 sec  T/O =  0  PRV =  0
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 0 in frame 1.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 1 in frame 1.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 10 in frame 1.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 2 : 0 3 180 ~132                                                         1   258      0.31 sec  T/O =  0  PRV =  3
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Timing out on output  5 in frame 2 (retrying in next anytime pass).
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 2 : 0 3 182 ~132                                                         1   259      0.31 sec  T/O =  1  PRV =  3
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 3 : 0 3 3 375 ~135                                                       1   382      0.58 sec  T/O =  1  PRV =  3
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Timing out on output  9 in frame 3 (retrying in next anytime pass).
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 3 : 0 3 3 375 ~135                                                       0   382      0.58 sec  T/O =  2  PRV =  3
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 2 in frame 3.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 3 in frame 3.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 4 in frame 3.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 6 in frame 3.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 7 in frame 3.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 8 in frame 3.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 4 : 0 3 3 176 0 ~334                                                     0   382      0.69 sec  T/O =  2  PRV =  9
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 5 : 0 3 3 176 0 0 ~334                                                   0   382      0.74 sec  T/O =  2  PRV =  9
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: All outputs solved or timed out in frame 5.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Starting new anytime pass, reusing clauses.
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 1 : 0 182 ~334                                                           0     0      0.04 sec  T/O =  0  PRV =  9
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 2 : 0 3 259 ~334                                                         1   145      0.15 sec  T/O =  0  PRV =  9
+SBY 10:11:24 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 3 : 0 3 3 317 ~334                                                       1   226      0.33 sec  T/O =  0  PRV =  9
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 9 in frame 3.
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 4 : 0 3 3 256 50 ~395                                                    2   251      0.61 sec  T/O =  0  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Timing out on output  5 in frame 4 (retrying in next anytime pass).
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 4 : 0 3 3 256 50 ~395                                                    0   251      0.61 sec  T/O =  1  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 5 : 0 3 3 253 43 -1 ~402                                                   0   251      0.72 sec  T/O =  1  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: All outputs solved or timed out in frame 5.
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Starting new anytime pass, reusing clauses.
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 1 : 0 301 ~401                                                           0     0      0.07 sec  T/O =  0  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 2 : 0 3 298 ~401                                                         0     0      0.08 sec  T/O =  0  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 3 : 0 3 3 295 ~401                                                       0     0      0.09 sec  T/O =  0  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 4 : 0 3 3 253 289 ~401                                                   2   380      0.56 sec  T/O =  0  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Timing out on output  5 in frame 4 (retrying in next anytime pass).
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 4 : 0 3 3 253 289 ~401                                                   0   380      0.56 sec  T/O =  1  PRV = 10
+SBY 10:11:25 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 5 : 0 3 3 129 20 -2 ~671                                         0   380      0.74 sec  T/O =  1  PRV = 10
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: All outputs solved or timed out in frame 5.
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Starting new anytime pass, reusing clauses.
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 1 : 0 108 ~670                                                           0     0      0.17 sec  T/O =  0  PRV = 10
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 2 : 0 2 106 ~670                                                         0     0      0.18 sec  T/O =  0  PRV = 10
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 3 : 0 2 2 104 ~670                                                       0     0      0.19 sec  T/O =  0  PRV = 10
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 4 : 0 2 2 129 233 ~670                                                   2   390      0.65 sec  T/O =  0  PRV = 10
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Proved output 5 in frame 4.
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: 5 : 0 2 2 0 0 -48 ~927                                            0   390      0.81 sec  T/O =  0  PRV = 11
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Block =  960  Oblig =  1474  Clause =  1212  Call =  9494 (sat=61.8%)  Cex =   0  Start =  22
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: SAT solving =     1.52 sec ( 50.12 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: unsat     =     0.14 sec (  4.77 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: sat       =     1.38 sec ( 45.35 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Generalize  =     0.92 sec ( 30.30 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Push clause =     0.47 sec ( 15.44 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Ternary sim =     0.25 sec (  8.20 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Containment =     0.01 sec (  0.32 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: CNF compute =     0.05 sec (  1.79 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: TOTAL       =     3.04 sec (100.00 %)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Property proved.  Time =     3.04 sec
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Counter-example is not available.
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: finished (returncode=0)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] engine_0: Status returned by engine: PASS
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:04 (4)
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] summary: engine_0 (abc pdr) returned PASS
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] summary: engine_0 did not produce any traces
+SBY 10:11:26 [formal/skid_buffer/sweep_configs/skid_pdr_w128_c1] DONE (PASS, rc=0)

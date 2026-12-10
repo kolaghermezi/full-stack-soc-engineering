@@ -1,0 +1,34 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `scripts/fifo_async/review/synth_restricted.ys' --
+
+1. Executing Liberty frontend: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: rtl/common/fifo_async.sv
+Parsing SystemVerilog input from `rtl/common/fifo_async.sv' to AST representation.
+Generating RTLIL representation for module `\fifo_async'.
+Successfully finished Verilog frontend.
+Parameter \DATA_WIDTH = 32
+Parameter \DEPTH = 16
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_async'.
+Parameter \DATA_WIDTH = 32
+Parameter \DEPTH = 16
+Generating RTLIL representation for module `$paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_async'.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+
+4.1. Analyzing design hierarchy..
+Top module:  \fifo_async
+
+4.2. Analyzing design hierarchy..
+Top module:  \fifo_async
+Removed 0 unused modules.
+ERROR: This command only operates on fully selected designs!

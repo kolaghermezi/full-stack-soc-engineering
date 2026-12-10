@@ -1,0 +1,42 @@
+SBY 15:23:07 [pipelined_multiplier.partial_high_q.15] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w16_mixed/strategies/pipelined_multiplier.partial_high_q.15/z3/pipelined_multiplier.partial_high_q.15'.
+SBY 15:23:07 [pipelined_multiplier.partial_high_q.15] engine_0: smtbmc z3
+SBY 15:23:07 [pipelined_multiplier.partial_high_q.15] base: starting process "cd pipelined_multiplier.partial_high_q.15/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] base: Warning: Unhandled cell __po_partial_high_q[15]__assert ($scopeinfo) during maybe-x marking
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] base: Warning: Unhandled cell gate ($scopeinfo) during maybe-x marking
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] base: Warning: Unhandled cell gold ($scopeinfo) during maybe-x marking
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] base: finished (returncode=0)
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] prep: starting process "cd pipelined_multiplier.partial_high_q.15/model; yosys -ql design_prep.log design_prep.ys"
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] prep: finished (returncode=0)
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] smt2: starting process "cd pipelined_multiplier.partial_high_q.15/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] smt2: finished (returncode=0)
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: starting process "cd pipelined_multiplier.partial_high_q.15; yosys-smtbmc -s z3 --presat --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 15:23:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 15:24:08 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:01:00  waiting for solver (1 minute)
+SBY 15:24:16 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:01:08  Checking assumptions in step 2..
+SBY 15:24:16 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:01:08  Checking assertions in step 2..
+SBY 15:25:16 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:02:08  waiting for solver (1 minute)
+SBY 15:25:29 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:02:21  Checking assumptions in step 3..
+SBY 15:25:29 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:02:21  Checking assertions in step 3..
+SBY 15:26:29 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:03:21  waiting for solver (1 minute)
+SBY 15:26:43 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:03:35  Checking assumptions in step 4..
+SBY 15:26:43 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:03:35  Checking assertions in step 4..
+SBY 15:27:43 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:04:35  waiting for solver (1 minute)
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: ##   0:04:45  Status: passed
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: finished (returncode=0)
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.induction: starting process "cd pipelined_multiplier.partial_high_q.15; yosys-smtbmc -s z3 --presat -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 15:27:54 [pipelined_multiplier.partial_high_q.15] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 15:28:54 [pipelined_multiplier.partial_high_q.15] engine_0.induction: ##   0:01:00  waiting for solver (1 minute)
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] Reached TIMEOUT (360 seconds). Terminating all subprocesses.
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] engine_0.induction: terminating process
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] summary: Elapsed clock time [H:MM:SS (secs)]: 0:06:01 (361)
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] summary: Elapsed process time [H:MM:SS (secs)]: 0:04:46 (286)
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] summary: engine_0 did not produce any traces
+SBY 15:29:09 [pipelined_multiplier.partial_high_q.15] DONE (TIMEOUT, rc=0)

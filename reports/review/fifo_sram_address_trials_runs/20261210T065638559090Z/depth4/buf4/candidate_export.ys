@@ -1,0 +1,5 @@
+read_liberty -lib "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_address_trials_runs/20261210T065638559090Z/lib/sky130_hd_tt_filtered.lib"
+read_liberty -lib "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_address_trials_runs/20261210T065638559090Z/lib/sky130_sram_1kbyte_1rw1r_32x256_8_TT_1p8V_25C.lib"
+read_json "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_address_trials_runs/20261210T065638559090Z/depth4/buf4/candidate.json"
+hierarchy -check -top fifo_async_sram
+write_verilog -noattr -norename "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/review/fifo_sram_address_trials_runs/20261210T065638559090Z/depth4/buf4/candidate.v"

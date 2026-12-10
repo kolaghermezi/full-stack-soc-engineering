@@ -1,0 +1,133 @@
+OpenSTA 2.4.0 41a51eaf4c Copyright (c) 2021, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+
+=== WRITE DOMAIN SETUP ===
+Startpoint: in_valid (input port clocked by wr_clk)
+Endpoint: _5926_ (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   2.00    2.00 ^ input external delay
+   0.00    2.00 ^ in_valid (in)
+   0.32    2.32 ^ _4530_/X (sky130_fd_sc_hd__and4b_1)
+   0.10    2.42 v _4541_/Y (sky130_fd_sc_hd__nand3_1)
+   4.38    6.80 ^ _4422_/Y (sky130_fd_sc_hd__nor3_1)
+   0.00    6.80 ^ _5926_/DE (sky130_fd_sc_hd__edfxtp_1)
+           6.80   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _5926_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.56    9.44   library setup time
+           9.44   data required time
+---------------------------------------------------------
+           9.44   data required time
+          -6.80   data arrival time
+---------------------------------------------------------
+           2.64   slack (MET)
+
+
+
+=== WRITE DOMAIN HOLD ===
+Startpoint: _5791_ (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: _5656_ (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _5791_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.28    0.28 ^ _5791_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.10    0.38 ^ _4595_/X (sky130_fd_sc_hd__and2_0)
+   0.00    0.38 ^ _5656_/D (sky130_fd_sc_hd__dfxtp_1)
+           0.38   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _5656_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.38   data arrival time
+---------------------------------------------------------
+           0.41   slack (MET)
+
+
+
+=== READ DOMAIN SETUP ===
+Startpoint: _4981_ (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: out_data[32] (output port clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _4981_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  37.99   37.99 ^ _4981_/Q (sky130_fd_sc_hd__dfxtp_1)
+   4.82   42.81 ^ _3366_/X (sky130_fd_sc_hd__mux4_2)
+   0.07   42.87 v _3367_/Y (sky130_fd_sc_hd__nor2_1)
+   0.48   43.36 ^ _3373_/Y (sky130_fd_sc_hd__o32ai_1)
+   0.13   43.49 v _3374_/Y (sky130_fd_sc_hd__o22ai_1)
+   0.29   43.77 ^ _3392_/Y (sky130_fd_sc_hd__o22ai_1)
+   0.00   43.77 ^ out_data[32] (out)
+          43.77   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (ideal)
+   0.00   14.00   clock reconvergence pessimism
+  -2.00   12.00   output external delay
+          12.00   data required time
+---------------------------------------------------------
+          12.00   data required time
+         -43.77   data arrival time
+---------------------------------------------------------
+         -31.77   slack (VIOLATED)
+
+
+
+=== READ DOMAIN HOLD ===
+Startpoint: _5585_ (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: _5258_ (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _5585_/CLK (sky130_fd_sc_hd__dfxtp_1)
+   0.28    0.28 ^ _5585_/Q (sky130_fd_sc_hd__dfxtp_1)
+   0.10    0.38 ^ _4581_/X (sky130_fd_sc_hd__and2_0)
+   0.00    0.38 ^ _5258_/D (sky130_fd_sc_hd__dfxtp_1)
+           0.38   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ _5258_/CLK (sky130_fd_sc_hd__dfxtp_1)
+  -0.04   -0.04   library hold time
+          -0.04   data required time
+---------------------------------------------------------
+          -0.04   data required time
+          -0.38   data arrival time
+---------------------------------------------------------
+           0.41   slack (MET)
+
+
+
+=== CONSTRAINT COVERAGE ===

@@ -1,0 +1,40 @@
+{
+  "standard_library": "sky130_fd_sc_hd__tt_025C_1v80",
+  "operating_condition": "tt_025C_1v80",
+  "pvt": {
+    "process": 1.0,
+    "voltage": 1.8,
+    "temperature": 25.0
+  },
+  "wire_load": "Small",
+  "wire_load_mode": "top",
+  "macro_clock_reference_checks": [
+    {
+      "pin": "clk0",
+      "clock": "wr_clk",
+      "reference_period_ns": 10.0,
+      "reference_high_ns": 5.0,
+      "reference_low_ns": 5.0,
+      "minimum_high_ns": 0.8955,
+      "minimum_low_ns": 0.8955,
+      "minimum_period_ns": 1.791,
+      "reference_high_margin_ns": 4.1045,
+      "reference_low_margin_ns": 4.1045,
+      "reference_period_margin_ns": 8.209
+    },
+    {
+      "pin": "clk1",
+      "clock": "rd_clk",
+      "reference_period_ns": 14.0,
+      "reference_high_ns": 7.0,
+      "reference_low_ns": 7.0,
+      "minimum_high_ns": 0.8955,
+      "minimum_low_ns": 0.8955,
+      "minimum_period_ns": 1.791,
+      "reference_high_margin_ns": 6.1045,
+      "reference_low_margin_ns": 6.1045,
+      "reference_period_margin_ns": 12.209
+    }
+  ],
+  "physical_clock_acceptance": false
+}

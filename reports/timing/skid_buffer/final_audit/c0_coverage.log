@@ -1,0 +1,140 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+===== PORT SET COUNTS =====
+clk: 1 / 1
+rst_n: 1 / 1
+in_valid: 1 / 1
+out_ready: 1 / 1
+in_ready: 1 / 1
+out_valid: 1 / 1
+in_data: 128 / 128
+out_data: 128 / 128
+
+===== TIMING CONSTRAINT CHECK =====
+
+===== REPRESENTATIVE INPUT TIMING =====
+Startpoint: in_data[0] (input port clocked by clk)
+Endpoint: _442_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 v input external delay
+   0.00    1.00 v in_data[0] (in)
+   0.24    1.24 v _174_/X (sky130_fd_sc_hd__mux2_2)
+   0.00    1.24 v _442_/D (sky130_fd_sc_hd__edfxtp_1)
+           1.24   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _442_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.26    9.74   library setup time
+           9.74   data required time
+---------------------------------------------------------
+           9.74   data required time
+          -1.24   data arrival time
+---------------------------------------------------------
+           8.50   slack (MET)
+
+
+
+===== REPRESENTATIVE OUTPUT TIMING =====
+Startpoint: _442_ (rising edge-triggered flip-flop clocked by clk)
+Endpoint: out_data[0] (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ _442_/CLK (sky130_fd_sc_hd__edfxtp_1)
+   0.39    0.39 v _442_/Q (sky130_fd_sc_hd__edfxtp_1)
+   0.00    0.39 v out_data[0] (out)
+           0.39   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -0.39   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+
+===== REPRESENTATIVE HANDSHAKE TIMING =====
+Startpoint: in_valid (input port clocked by clk)
+Endpoint: _442_ (rising edge-triggered flip-flop clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ in_valid (in)
+   0.08    1.08 v _163_/Y (sky130_fd_sc_hd__nand3b_1)
+   0.13    1.21 ^ _164_/Y (sky130_fd_sc_hd__nand3_1)
+   0.35    1.56 ^ _165_/X (sky130_fd_sc_hd__buf_1)
+   0.39    1.95 ^ _166_/X (sky130_fd_sc_hd__buf_1)
+   0.38    2.33 v _174_/X (sky130_fd_sc_hd__mux2_2)
+   0.00    2.33 v _442_/D (sky130_fd_sc_hd__edfxtp_1)
+           2.33   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ _442_/CLK (sky130_fd_sc_hd__edfxtp_1)
+  -0.26    9.74   library setup time
+           9.74   data required time
+---------------------------------------------------------
+           9.74   data required time
+          -2.33   data arrival time
+---------------------------------------------------------
+           7.41   slack (MET)
+
+
+Startpoint: rst_n (input port clocked by clk)
+Endpoint: out_valid (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ rst_n (in)
+   0.19    1.19 ^ _156_/X (sky130_fd_sc_hd__buf_1)
+   0.22    1.41 ^ _162_/X (sky130_fd_sc_hd__o21a_1)
+   0.00    1.41 ^ out_valid (out)
+           1.41   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -1.41   data arrival time
+---------------------------------------------------------
+           7.59   slack (MET)
+
+
+
+COVERAGE DIAGNOSTIC COMPLETE

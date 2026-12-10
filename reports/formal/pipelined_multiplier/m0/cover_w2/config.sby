@@ -1,0 +1,16 @@
+[options]
+mode cover
+depth 20
+timeout 60
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv pipelined_multiplier.sv multiplier_formal.sv
+chparam -set DATA_WIDTH 2 multiplier_formal
+prep -top multiplier_formal
+
+[files]
+rtl/common/pipelined_multiplier.sv
+formal/pipelined_multiplier/multiplier_formal.sv

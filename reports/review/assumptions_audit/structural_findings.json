@@ -1,0 +1,311 @@
+{
+  "cells": 1516,
+  "domains": {
+    "wr_clk": 532,
+    "rd_clk": 20
+  },
+  "register_crossings": [
+    [
+      "$auto$ff.cc:266:slice$637",
+      "$auto$ff.cc:266:slice$1170",
+      "wr_clk",
+      "rd_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$638",
+      "$auto$ff.cc:266:slice$1171",
+      "wr_clk",
+      "rd_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$639",
+      "$auto$ff.cc:266:slice$1172",
+      "wr_clk",
+      "rd_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$640",
+      "$auto$ff.cc:266:slice$1173",
+      "wr_clk",
+      "rd_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$641",
+      "$auto$ff.cc:266:slice$1174",
+      "wr_clk",
+      "rd_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$567",
+      "$auto$ff.cc:266:slice$1190",
+      "rd_clk",
+      "wr_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$568",
+      "$auto$ff.cc:266:slice$1191",
+      "rd_clk",
+      "wr_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$569",
+      "$auto$ff.cc:266:slice$1192",
+      "rd_clk",
+      "wr_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$570",
+      "$auto$ff.cc:266:slice$1193",
+      "rd_clk",
+      "wr_clk"
+    ],
+    [
+      "$auto$ff.cc:266:slice$571",
+      "$auto$ff.cc:266:slice$1194",
+      "rd_clk",
+      "wr_clk"
+    ]
+  ],
+  "synchronizers": [
+    {
+      "source": "$auto$ff.cc:266:slice$637",
+      "first": "$auto$ff.cc:266:slice$1170",
+      "second": "$auto$ff.cc:266:slice$904",
+      "domain": "rd_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$3356",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$3356",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "rd_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 3.18
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$638",
+      "first": "$auto$ff.cc:266:slice$1171",
+      "second": "$auto$ff.cc:266:slice$905",
+      "domain": "rd_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$3357",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$3357",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "rd_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 4.1
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$639",
+      "first": "$auto$ff.cc:266:slice$1172",
+      "second": "$auto$ff.cc:266:slice$906",
+      "domain": "rd_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$3358",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$3358",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "rd_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 3.18
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$640",
+      "first": "$auto$ff.cc:266:slice$1173",
+      "second": "$auto$ff.cc:266:slice$907",
+      "domain": "rd_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$3359",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$3359",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "rd_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 10.5
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$641",
+      "first": "$auto$ff.cc:266:slice$1174",
+      "second": "$auto$ff.cc:266:slice$908",
+      "domain": "rd_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$3360",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$3360",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "rd_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 10.04
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$567",
+      "first": "$auto$ff.cc:266:slice$1190",
+      "second": "$auto$ff.cc:266:slice$1180",
+      "domain": "wr_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$2888",
+          "A"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$2888",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "B": [
+          [
+            "port",
+            "wr_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 6.4
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$568",
+      "first": "$auto$ff.cc:266:slice$1191",
+      "second": "$auto$ff.cc:266:slice$1181",
+      "domain": "wr_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$2889",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$2889",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "wr_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 10.58
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$569",
+      "first": "$auto$ff.cc:266:slice$1192",
+      "second": "$auto$ff.cc:266:slice$1182",
+      "domain": "wr_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$2890",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$2890",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "wr_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 9.58
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$570",
+      "first": "$auto$ff.cc:266:slice$1193",
+      "second": "$auto$ff.cc:266:slice$1183",
+      "domain": "wr_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$2891",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$2891",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "wr_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": true,
+      "origin_distance_um": 10.54
+    },
+    {
+      "source": "$auto$ff.cc:266:slice$571",
+      "first": "$auto$ff.cc:266:slice$1194",
+      "second": "$auto$ff.cc:266:slice$1184",
+      "domain": "wr_clk",
+      "stage1_fanout": [
+        [
+          "$abc$2805$auto$blifparse.cc:396:parse_blif$2892",
+          "B"
+        ]
+      ],
+      "interstage_cell": "$abc$2805$auto$blifparse.cc:396:parse_blif$2892",
+      "interstage_type": "sky130_fd_sc_hd__and2_2",
+      "other_inputs": {
+        "A": [
+          [
+            "port",
+            "wr_rst_n"
+          ]
+        ]
+      },
+      "same_leaf_clock": false,
+      "origin_distance_um": 11.04
+    }
+  ]
+}

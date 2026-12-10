@@ -1,0 +1,15 @@
+-Info: tb/review/fifo_async/tb_fifo_async_reset.sv:175: $dumpvar ignored, as Verilated without --trace
+TEST 1: Coordinated reset release
+TEST 1 completed
+TEST 2: Write reset released first
+TEST 2 completed
+TEST 3: Read reset released first
+TEST 3 completed
+TEST 4: Reset-time write diagnostic
+OBSERVED: in_ready remains asserted during reset
+OBSERVED: memory written while pointer held in reset
+PHASE 11 RESET TESTS: PASS
+- tb/review/fifo_async/tb_fifo_async_reset.sv:306: Verilog $finish
+- S i m u l a t i o n   R e p o r t: Verilator 5.032 2025-01-01
+- Verilator: $finish at 812ns; walltime 0.001 s; speed 485.122 us/s
+- Verilator: cpu 0.002 s on 1 threads; alloced 121 MB

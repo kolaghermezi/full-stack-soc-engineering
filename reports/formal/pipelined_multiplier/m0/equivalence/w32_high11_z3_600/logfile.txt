@@ -1,0 +1,37 @@
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600'.
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/partitions/pipelined_multiplier.partial_high_q.11.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600/src/partition.sv'.
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/partitions/pipelined_multiplier.partial_high_q.11.il' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600/src/partition.il'.
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0: smtbmc z3
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] base: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] base: Warning: Unhandled cell __po_partial_high_q[11]__assert ($scopeinfo) during maybe-x marking
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] base: Warning: Unhandled cell gate ($scopeinfo) during maybe-x marking
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] base: Warning: Unhandled cell gold ($scopeinfo) during maybe-x marking
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] base: finished (returncode=0)
+SBY 17:16:36 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] prep: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600/model; yosys -ql design_prep.log design_prep.ys"
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] prep: finished (returncode=0)
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] smt2: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] smt2: finished (returncode=0)
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600; yosys-smtbmc -s z3 --presat --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2"
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: starting process "cd reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600; yosys-smtbmc -s z3 --presat -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2"
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: ##   0:00:00  Trying induction in step 4..
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 17:16:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 17:17:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: ##   0:01:00  waiting for solver (1 minute)
+SBY 17:17:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:01:00  waiting for solver (1 minute)
+SBY 17:21:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: ##   0:05:00  waiting for solver (5 minutes)
+SBY 17:21:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:05:00  waiting for solver (5 minutes)
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: ##   0:10:00  waiting for solver (10 minutes)
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: ##   0:10:00  waiting for solver (10 minutes)
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] Reached TIMEOUT (600 seconds). Terminating all subprocesses.
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.basecase: terminating process
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] engine_0.induction: terminating process
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] summary: Elapsed clock time [H:MM:SS (secs)]: 0:10:01 (601)
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] summary: engine_0 (smtbmc z3) did not return a status
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] summary: engine_0 did not produce any traces
+SBY 17:26:37 [reports/formal/pipelined_multiplier/m0/equivalence/w32_high11_z3_600] DONE (TIMEOUT, rc=8)

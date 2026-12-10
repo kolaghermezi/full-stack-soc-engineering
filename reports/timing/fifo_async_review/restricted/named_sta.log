@@ -1,0 +1,2824 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+===== CONSTRAINT COVERAGE =====
+===== PATH crossing $auto$ff.cc:266:slice$637 $auto$ff.cc:266:slice$1170 max =====
+Startpoint: $auto$ff.cc:266:slice$637
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1170
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$637/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$637/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.15    0.43 v $abc$2805$auto$blifparse.cc:396:parse_blif$2883/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.44 v $auto$ff.cc:266:slice$1170/D (sky130_fd_sc_hd__dfxtp_2)
+           0.44   data arrival time
+
+  10.00   10.00   max_delay
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.44   data arrival time
+---------------------------------------------------------
+           9.44   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 max =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (ideal)
+   0.00   14.00   clock reconvergence pessimism
+          14.00 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 min =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$638 $auto$ff.cc:266:slice$1171 max =====
+Startpoint: $auto$ff.cc:266:slice$638
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1171
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$638/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$638/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2884/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1171/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   max_delay
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 max =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (ideal)
+   0.00   14.00   clock reconvergence pessimism
+          14.00 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 min =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$639 $auto$ff.cc:266:slice$1172 max =====
+Startpoint: $auto$ff.cc:266:slice$639
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1172
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$639/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$639/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2885/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1172/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   max_delay
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 max =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (ideal)
+   0.00   14.00   clock reconvergence pessimism
+          14.00 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 min =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$640 $auto$ff.cc:266:slice$1173 max =====
+Startpoint: $auto$ff.cc:266:slice$640
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1173
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$640/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$640/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2886/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1173/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   max_delay
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 max =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (ideal)
+   0.00   14.00   clock reconvergence pessimism
+          14.00 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 min =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$641 $auto$ff.cc:266:slice$1174 max =====
+Startpoint: $auto$ff.cc:266:slice$641
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1174
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$641/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.30    0.30 v $auto$ff.cc:266:slice$641/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.18    0.48 v $abc$2805$auto$blifparse.cc:396:parse_blif$2887/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.49 v $auto$ff.cc:266:slice$1174/D (sky130_fd_sc_hd__dfxtp_2)
+           0.49   data arrival time
+
+  10.00   10.00   max_delay
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.49   data arrival time
+---------------------------------------------------------
+           9.40   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 max =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (ideal)
+   0.00   14.00   clock reconvergence pessimism
+          14.00 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 min =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$567 $auto$ff.cc:266:slice$1190 max =====
+Startpoint: $auto$ff.cc:266:slice$567
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1190
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$567/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$567/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2893/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1190/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   max_delay
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 max =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.15    0.43 v $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.44 v $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           0.44   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.44   data arrival time
+---------------------------------------------------------
+           9.44   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 min =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.40 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           0.40   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.40   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$568 $auto$ff.cc:266:slice$1191 max =====
+Startpoint: $auto$ff.cc:266:slice$568
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1191
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$568/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$568/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2894/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1191/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   max_delay
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 max =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 min =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$569 $auto$ff.cc:266:slice$1192 max =====
+Startpoint: $auto$ff.cc:266:slice$569
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1192
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$569/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$569/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2895/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1192/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   max_delay
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 max =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 min =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$570 $auto$ff.cc:266:slice$1193 max =====
+Startpoint: $auto$ff.cc:266:slice$570
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1193
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$570/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$570/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2896/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1193/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  14.00   14.00   max_delay
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+          13.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 max =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 min =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$571 $auto$ff.cc:266:slice$1194 max =====
+Startpoint: $auto$ff.cc:266:slice$571
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1194
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: **default**
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$571/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.32    0.32 v $auto$ff.cc:266:slice$571/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.19    0.51 v $abc$2805$auto$blifparse.cc:396:parse_blif$2897/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.51 v $auto$ff.cc:266:slice$1194/D (sky130_fd_sc_hd__dfxtp_2)
+           0.51   data arrival time
+
+  14.00   14.00   max_delay
+  -0.12   13.88   library setup time
+          13.88   data required time
+---------------------------------------------------------
+          13.88   data required time
+          -0.51   data arrival time
+---------------------------------------------------------
+          13.37   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 max =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 v $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.17    0.45 v $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.46 v $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           0.46   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+          10.00 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.12    9.88   library setup time
+           9.88   data required time
+---------------------------------------------------------
+           9.88   data required time
+          -0.46   data arrival time
+---------------------------------------------------------
+           9.43   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 min =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.28    0.28 ^ $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.12    0.40 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.41 ^ $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           0.41   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+           0.00 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.03   -0.03   library hold time
+          -0.03   data required time
+---------------------------------------------------------
+          -0.03   data required time
+          -0.41   data arrival time
+---------------------------------------------------------
+           0.44   slack (MET)
+
+
+===== MAXIMUM TRANSITION VIOLATIONS =====
+max_transition
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3427/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3428/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3434/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3435/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3436/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3439/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3440/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3442/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3444/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3445/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3446/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3449/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3451/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3452/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3454/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3456/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3457/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3459/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3460/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3466/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3467/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3468/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3471/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3472/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3473/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3476/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3477/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3478/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3481/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3482/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3488/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3490/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3491/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3493/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3494/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3500/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3502/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3503/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3505/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3507/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3508/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3510/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3511/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3517/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3519/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3520/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3522/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3524/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3525/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3527/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3529/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3530/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3532/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3534/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3535/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3537/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3538/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3544/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3545/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3551/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3553/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3554/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3556/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3558/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3559/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3561/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3562/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3568/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3569/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3575/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3577/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3578/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3580/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3582/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3583/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3585/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3586/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3588/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3590/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3591/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3593/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3595/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3596/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3597/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3600/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3601/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3602/S0 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3034/C ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3035/B1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3037/C ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3432/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3437/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3441/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3447/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3450/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3455/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3464/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3469/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3474/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3479/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3486/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3489/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3498/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3501/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3506/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3515/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3518/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3523/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3528/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3533/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3542/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3549/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3552/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3557/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3566/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3573/S ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3576/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3581/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3587/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3592/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3598/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3603/S1 ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.02 (VIOLATED)
+
+Pin $auto$ff.cc:266:slice$562/Q ^
+max_transition     1.50
+transition_time    3.52
+-----------------------
+Slack             -2.01 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3048/A ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3431/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3437/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3441/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3447/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3450/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3455/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3463/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3469/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3474/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3479/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3485/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3489/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3497/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3501/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3506/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3514/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3518/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3523/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3528/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3533/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3541/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3548/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3552/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3557/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3565/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3572/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3576/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3581/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3587/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3592/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3598/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3603/S0 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3040/A ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3041/A ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3043/B ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3427/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3428/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3430/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3434/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3435/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3436/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3439/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3440/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3442/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3444/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3445/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3446/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3449/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3451/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3452/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3454/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3456/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3457/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3459/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3460/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3462/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3466/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3467/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3468/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3471/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3472/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3473/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3476/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3477/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3478/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3481/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3482/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3484/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3488/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3490/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3491/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3493/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3494/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3496/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3500/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3502/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3503/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3505/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3507/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3508/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3510/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3511/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3513/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3517/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3519/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3520/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3522/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3524/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3525/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3527/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3529/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3530/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3532/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3534/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3535/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3537/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3538/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3540/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3544/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3545/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3547/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3551/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3553/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3554/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3556/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3558/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3559/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3561/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3562/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3564/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3568/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3569/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3571/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3575/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3577/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3578/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3580/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3582/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3583/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3585/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3586/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3588/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3590/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3591/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3593/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3595/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3596/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3597/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3600/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3601/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3602/S1 ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.46 (VIOLATED)
+
+Pin $auto$ff.cc:266:slice$564/Q ^
+max_transition     1.50
+transition_time    2.96
+-----------------------
+Slack             -1.45 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2850/Y ^
+max_transition     1.49
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3323/Y ^
+max_transition     1.49
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2851/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2852/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2853/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2854/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2855/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2856/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2857/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2858/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2859/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2860/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2861/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2862/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2863/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2864/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2865/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2866/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2867/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2868/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2869/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2870/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2871/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2872/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2873/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2874/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2875/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2876/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2877/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2878/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2879/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2880/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2881/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$2882/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3324/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3325/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3326/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3327/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3328/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3329/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3330/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3331/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3332/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3333/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3334/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3335/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3336/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3337/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3338/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3339/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3340/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3341/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3342/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3343/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3344/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3345/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3346/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3347/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3348/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3349/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3350/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3351/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3352/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3353/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3354/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+Pin $abc$2805$auto$blifparse.cc:396:parse_blif$3355/S ^
+max_transition     1.50
+transition_time    2.11
+-----------------------
+Slack             -0.61 (VIOLATED)
+
+COMPLETED: restricted FIFO pre-layout audit

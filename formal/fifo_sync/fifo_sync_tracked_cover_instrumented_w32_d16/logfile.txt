@@ -1,0 +1,44 @@
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16'.
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_instrumented.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/src/fifo_sync_instrumented.sv'.
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_formal_instrumented_w32_d16.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/src/fifo_sync_tracked_formal_instrumented_w32_d16.sv'.
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: smtbmc z3
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] base: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] base: finished (returncode=0)
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] prep: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/model; yosys -ql design_prep.log design_prep.ys"
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] prep: finished (returncode=0)
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] smt2: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] smt2: finished (returncode=0)
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: starting process "cd formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16; yosys-smtbmc -s z3 --presat -c --noprogress -t 80  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Solver: z3
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  7:49:08 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Reached cover statement in step 7 at fifo_sync_tracked_formal: fifo_sync_tracked_formal_instrumented_w32_d16.sv:157.13-157.51 (_witness_.check_cover_fifo_sync_tracked_formal_instrumented_w32_d16_sv_157_44)
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Reached cover statement in step 9 at fifo_sync_tracked_formal: fifo_sync_tracked_formal_instrumented_w32_d16.sv:158.13-158.47 (_witness_.check_cover_fifo_sync_tracked_formal_instrumented_w32_d16_sv_158_46)
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace1.vcd
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace1_tb.v
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace1.smtc
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace1.yw
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: ##   0:00:00  Status: passed
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: finished (returncode=0)
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] engine_0: Status returned by engine: pass
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary: engine_0 (smtbmc z3) returned pass
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary: cover trace: formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/engine_0/trace0.vcd
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary:   reached cover statement fifo_sync_tracked_formal._witness_.check_cover_fifo_sync_tracked_formal_instrumented_w32_d16_sv_157_44 at fifo_sync_tracked_formal_instrumented_w32_d16.sv:157.13-157.51 step 7
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary: cover trace: formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16/engine_0/trace1.vcd
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] summary:   reached cover statement fifo_sync_tracked_formal._witness_.check_cover_fifo_sync_tracked_formal_instrumented_w32_d16_sv_158_46 at fifo_sync_tracked_formal_instrumented_w32_d16.sv:158.13-158.47 step 9
+SBY  7:49:09 [formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w32_d16] DONE (PASS, rc=0)

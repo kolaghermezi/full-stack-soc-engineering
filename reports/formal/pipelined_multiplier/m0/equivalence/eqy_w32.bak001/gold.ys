@@ -1,0 +1,8 @@
+read_verilog -sv "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/pipelined_multiplier.sv"
+chparam -set DATA_WIDTH 32 pipelined_multiplier
+prep -top pipelined_multiplier
+splitnets -ports
+opt_clean
+check -initdrv
+setundef -undriven -undef
+write_rtlil reports/formal/pipelined_multiplier/m0/equivalence/eqy_w32/gold.il

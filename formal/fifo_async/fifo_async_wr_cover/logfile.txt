@@ -1,0 +1,33 @@
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_cover'.
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_cover/src/fifo_async.sv'.
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_cover_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_cover/src/fifo_async_wr_cover_formal.sv'.
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: smtbmc z3
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] base: starting process "cd formal/fifo_async/fifo_async_wr_cover/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] base: finished (returncode=0)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] prep: starting process "cd formal/fifo_async/fifo_async_wr_cover/model; yosys -ql design_prep.log design_prep.ys"
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] prep: finished (returncode=0)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] smt2: starting process "cd formal/fifo_async/fifo_async_wr_cover/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] smt2: finished (returncode=0)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: starting process "cd formal/fifo_async/fifo_async_wr_cover; yosys-smtbmc -s z3 --presat -c --noprogress -t 20  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Solver: z3
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Reached cover statement in step 6 at fifo_async_wr_cover_formal: fifo_async_wr_cover_formal.sv:54.9-55.54 (_witness_.check_cover_fifo_async_wr_cover_formal_sv_54_7)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: ##   0:00:00  Status: passed
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: finished (returncode=0)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] engine_0: Status returned by engine: pass
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] summary: engine_0 (smtbmc z3) returned pass
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] summary: cover trace: formal/fifo_async/fifo_async_wr_cover/engine_0/trace0.vcd
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] summary:   reached cover statement fifo_async_wr_cover_formal._witness_.check_cover_fifo_async_wr_cover_formal_sv_54_7 at fifo_async_wr_cover_formal.sv:54.9-55.54 step 6
+SBY  2:57:42 [formal/fifo_async/fifo_async_wr_cover] DONE (PASS, rc=0)

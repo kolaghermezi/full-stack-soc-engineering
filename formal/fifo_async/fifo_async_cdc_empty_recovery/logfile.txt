@@ -1,0 +1,37 @@
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_empty_recovery'.
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_empty_recovery/src/fifo_async.sv'.
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_recovery_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_empty_recovery/src/fifo_async_cdc_recovery_formal.sv'.
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: smtbmc z3
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] base: starting process "cd formal/fifo_async/fifo_async_cdc_empty_recovery/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] base: finished (returncode=0)
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] prep: starting process "cd formal/fifo_async/fifo_async_cdc_empty_recovery/model; yosys -ql design_prep.log design_prep.ys"
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] prep: finished (returncode=0)
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] smt2: starting process "cd formal/fifo_async/fifo_async_cdc_empty_recovery/model; yosys -ql design_smt2.log design_smt2.ys"
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] smt2: finished (returncode=0)
+SBY 11:27:10 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: starting process "cd formal/fifo_async/fifo_async_cdc_empty_recovery; yosys-smtbmc -s z3 --presat -c --noprogress -t 20  --append 0 --dump-vcd engine_0/trace%.vcd --dump-yw engine_0/trace%.yw --dump-vlogtb engine_0/trace%_tb.v --dump-smtc engine_0/trace%.smtc model/design_smt2.smt2"
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Solver: z3
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 0..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 1..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 2..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 3..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 4..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 5..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 6..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 7..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 8..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 9..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Checking cover reachability in step 10..
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Reached cover statement in step 10 at fifo_async_cdc_recovery_formal: fifo_async_cdc_recovery_formal.sv:276.9-283.10 (_witness_.check_cover_fifo_async_cdc_recovery_formal_sv_276_39)
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Writing trace to VCD file: engine_0/trace0.vcd
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Writing trace to Verilog testbench: engine_0/trace0_tb.v
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Writing trace to constraints file: engine_0/trace0.smtc
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Writing trace to Yosys witness file: engine_0/trace0.yw
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: ##   0:00:00  Status: passed
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: finished (returncode=0)
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] engine_0: Status returned by engine: pass
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] summary: engine_0 (smtbmc z3) returned pass
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] summary: cover trace: formal/fifo_async/fifo_async_cdc_empty_recovery/engine_0/trace0.vcd
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] summary:   reached cover statement fifo_async_cdc_recovery_formal._witness_.check_cover_fifo_async_cdc_recovery_formal_sv_276_39 at fifo_async_cdc_recovery_formal.sv:276.9-283.10 step 10
+SBY 11:27:11 [formal/fifo_async/fifo_async_cdc_empty_recovery] DONE (PASS, rc=0)

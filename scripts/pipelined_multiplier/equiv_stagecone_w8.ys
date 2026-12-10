@@ -1,0 +1,62 @@
+# Gold: elaborate and synthesize RTL to generic logic.
+read_verilog -sv rtl/common/pipelined_multiplier.sv
+chparam -set DATA_WIDTH 8 pipelined_multiplier
+synth -top pipelined_multiplier
+dffunmap
+techmap
+opt
+check -assert
+design -stash gold
+
+# Gate: load functional Liberty models, not blackbox declarations.
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "build/pipelined_multiplier/m0/sky130_restricted/w8.v"
+hierarchy -check -top pipelined_multiplier
+proc
+flatten
+opt
+dffunmap
+techmap
+opt
+check -assert
+select -assert-none t:sky130*
+select *
+design -stash gate
+
+# Compare the complete generic implementations.
+design -reset
+design -copy-from gold -as gold pipelined_multiplier
+design -copy-from gate -as gate pipelined_multiplier
+equiv_make gold gate equiv
+hierarchy -check -top equiv
+
+# First discharge easy correspondence points with full logic selected.
+cd equiv
+select *
+equiv_simple -seq 1
+
+# Identify stage-1 payload obligations.
+select -set stage1 w:partial_low_q w:partial_high_q %u %ci1 t:$equiv %i
+select -assert-any @stage1
+
+# Identify downstream output obligations.
+select -set outputs w:product w:out_valid %u %ci1 t:$equiv %i
+select -assert-any @outputs
+
+# Retain circuit logic and intermediate obligations.
+# Exclude only output equivalence cells from this first proof.
+select -set stage1_logic @outputs %n
+select -count @stage1
+select -count @stage1_logic
+
+equiv_induct -seq 2 @stage1_logic
+
+# Stop immediately unless all stage-1 payload points are proven.
+select @stage1
+equiv_status -assert
+
+# Finish the downstream proof with the entire circuit selected.
+select *
+equiv_simple -seq 1
+equiv_induct -seq 4
+equiv_status -assert

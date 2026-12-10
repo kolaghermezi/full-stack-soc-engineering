@@ -1,0 +1,17 @@
+[options]
+mode prove
+multiclock on
+timeout 180
+
+[engines]
+abc pdr
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_rd_basic_formal.sv
+chparam -set DATA_WIDTH 32 -set DEPTH 16 fifo_async_rd_basic_formal
+prep -top fifo_async_rd_basic_formal
+
+[files]
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/read_pdr_32x16_cbl7g5qg/fifo_async.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/read_pdr_32x16_cbl7g5qg/fifo_async_rd_basic_formal.sv

@@ -1,0 +1,1532 @@
+OpenROAD 41a51eaf4ca2171c92ff38afb91eb37bbd3f36da 
+This program is licensed under the BSD-3 license. See the LICENSE file for details.
+Components of this program may be licensed under more restrictive licenses which must be honored.
+===== PVT INPUTS =====
+Case: ss_n40C_1v60_rc_max
+Cell Liberty: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__ss_n40C_1v60.lib
+SPEF: /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/fifo_async/review/rcx_max/fifo_async_max.spef
+===== PARASITIC ANNOTATION COVERAGE =====
+Found 0 unannotated drivers.
+Found 0 partially unannotated drivers.
+===== PVT TIMING =====
+===== PATH crossing $auto$ff.cc:266:slice$637 $auto$ff.cc:266:slice$1170 max =====
+Startpoint: $auto$ff.cc:266:slice$637
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1170
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$637/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    0.62 v $auto$ff.cc:266:slice$637/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.36    0.98 v $abc$2805$auto$blifparse.cc:396:parse_blif$2883/X (sky130_fd_sc_hd__and2_2)
+   0.00    0.98 v $auto$ff.cc:266:slice$1170/D (sky130_fd_sc_hd__dfxtp_2)
+           0.98   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -0.98   data arrival time
+---------------------------------------------------------
+           8.67   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 max =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.08 v $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.49 v $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.49 v $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           1.49   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.45   14.45   clock network delay (propagated)
+   0.00   14.45   clock reconvergence pessimism
+          14.45 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.10   library setup time
+          14.10   data required time
+---------------------------------------------------------
+          14.10   data required time
+          -1.49   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1170 $auto$ff.cc:266:slice$904 min =====
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.13 ^ $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.36 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.36 ^ $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           1.36   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45   clock reconvergence pessimism
+           0.45 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.36   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$638 $auto$ff.cc:266:slice$1171 max =====
+Startpoint: $auto$ff.cc:266:slice$638
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1171
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$638/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    0.62 v $auto$ff.cc:266:slice$638/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2884/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1171/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 max =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.06 v $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.47 v $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.47 v $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           1.47   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.43   14.43   clock network delay (propagated)
+   0.00   14.43   clock reconvergence pessimism
+          14.43 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.08   library setup time
+          14.08   data required time
+---------------------------------------------------------
+          14.08   data required time
+          -1.47   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1171 $auto$ff.cc:266:slice$905 min =====
+Startpoint: $auto$ff.cc:266:slice$1171
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$905
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$1171/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.11 ^ $auto$ff.cc:266:slice$1171/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.35 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3357/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.35 ^ $auto$ff.cc:266:slice$905/D (sky130_fd_sc_hd__dfxtp_2)
+           1.35   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43   clock reconvergence pessimism
+           0.43 ^ $auto$ff.cc:266:slice$905/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.06    0.38   library hold time
+           0.38   data required time
+---------------------------------------------------------
+           0.38   data required time
+          -1.35   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$639 $auto$ff.cc:266:slice$1172 max =====
+Startpoint: $auto$ff.cc:266:slice$639
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1172
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$639/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$639/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.05 v $abc$2805$auto$blifparse.cc:396:parse_blif$2885/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.05 v $auto$ff.cc:266:slice$1172/D (sky130_fd_sc_hd__dfxtp_2)
+           1.05   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.05   data arrival time
+---------------------------------------------------------
+           8.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 max =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.08 v $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.49 v $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.49 v $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           1.49   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.45   14.45   clock network delay (propagated)
+   0.00   14.45   clock reconvergence pessimism
+          14.45 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.10   library setup time
+          14.10   data required time
+---------------------------------------------------------
+          14.10   data required time
+          -1.49   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1172 $auto$ff.cc:266:slice$906 min =====
+Startpoint: $auto$ff.cc:266:slice$1172
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$906
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1172/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.14 ^ $auto$ff.cc:266:slice$1172/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.37 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3358/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.37 ^ $auto$ff.cc:266:slice$906/D (sky130_fd_sc_hd__dfxtp_2)
+           1.37   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45   clock reconvergence pessimism
+           0.45 ^ $auto$ff.cc:266:slice$906/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.37   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$640 $auto$ff.cc:266:slice$1173 max =====
+Startpoint: $auto$ff.cc:266:slice$640
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1173
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$640/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.64    0.64 v $auto$ff.cc:266:slice$640/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.06 v $abc$2805$auto$blifparse.cc:396:parse_blif$2886/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.06 v $auto$ff.cc:266:slice$1173/D (sky130_fd_sc_hd__dfxtp_2)
+           1.06   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.06   data arrival time
+---------------------------------------------------------
+           8.59   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 max =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.08 v $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.49 v $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.49 v $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           1.49   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.45   14.45   clock network delay (propagated)
+   0.00   14.45   clock reconvergence pessimism
+          14.45 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.10   library setup time
+          14.10   data required time
+---------------------------------------------------------
+          14.10   data required time
+          -1.49   data arrival time
+---------------------------------------------------------
+          12.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1173 $auto$ff.cc:266:slice$907 min =====
+Startpoint: $auto$ff.cc:266:slice$1173
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$907
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1173/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.14 ^ $auto$ff.cc:266:slice$1173/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.37 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3359/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.37 ^ $auto$ff.cc:266:slice$907/D (sky130_fd_sc_hd__dfxtp_2)
+           1.37   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45   clock reconvergence pessimism
+           0.45 ^ $auto$ff.cc:266:slice$907/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.37   data arrival time
+---------------------------------------------------------
+           0.98   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$641 $auto$ff.cc:266:slice$1174 max =====
+Startpoint: $auto$ff.cc:266:slice$641
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1174
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$641/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    0.69 v $auto$ff.cc:266:slice$641/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.44    1.13 v $abc$2805$auto$blifparse.cc:396:parse_blif$2887/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.13 v $auto$ff.cc:266:slice$1174/D (sky130_fd_sc_hd__dfxtp_2)
+           1.13   data arrival time
+
+  10.00   10.00   max_delay
+  -0.35    9.65   library setup time
+           9.65   data required time
+---------------------------------------------------------
+           9.65   data required time
+          -1.13   data arrival time
+---------------------------------------------------------
+           8.52   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 max =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.08 v $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.50 v $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.50 v $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           1.50   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.45   14.45   clock network delay (propagated)
+   0.00   14.45   clock reconvergence pessimism
+          14.45 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   14.09   library setup time
+          14.09   data required time
+---------------------------------------------------------
+          14.09   data required time
+          -1.50   data arrival time
+---------------------------------------------------------
+          12.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1174 $auto$ff.cc:266:slice$908 min =====
+Startpoint: $auto$ff.cc:266:slice$1174
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$908
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1174/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.13 ^ $auto$ff.cc:266:slice$1174/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.24    1.37 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3360/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.37 ^ $auto$ff.cc:266:slice$908/D (sky130_fd_sc_hd__dfxtp_2)
+           1.37   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45   clock reconvergence pessimism
+           0.45 ^ $auto$ff.cc:266:slice$908/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.37   data arrival time
+---------------------------------------------------------
+           0.98   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$567 $auto$ff.cc:266:slice$1190 max =====
+Startpoint: $auto$ff.cc:266:slice$567
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1190
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$567/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$567/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2893/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1190/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 max =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.87 v $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.36    2.23 v $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.23 v $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           2.23   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.25   11.25   clock network delay (propagated)
+   0.00   11.25   clock reconvergence pessimism
+          11.25 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.90   library setup time
+          10.90   data required time
+---------------------------------------------------------
+          10.90   data required time
+          -2.23   data arrival time
+---------------------------------------------------------
+           8.67   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1190 $auto$ff.cc:266:slice$1180 min =====
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.93 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.22    2.15 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.15 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           2.15   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25   clock reconvergence pessimism
+           1.25 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.20   library hold time
+           1.20   data required time
+---------------------------------------------------------
+           1.20   data required time
+          -2.15   data arrival time
+---------------------------------------------------------
+           0.95   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$568 $auto$ff.cc:266:slice$1191 max =====
+Startpoint: $auto$ff.cc:266:slice$568
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1191
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$568/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$568/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.42    1.05 v $abc$2805$auto$blifparse.cc:396:parse_blif$2894/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.05 v $auto$ff.cc:266:slice$1191/D (sky130_fd_sc_hd__dfxtp_2)
+           1.05   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.05   data arrival time
+---------------------------------------------------------
+          12.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 max =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.87 v $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.29 v $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.29 v $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           2.29   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.25   11.25   clock network delay (propagated)
+   0.00   11.25   clock reconvergence pessimism
+          11.25 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.90   library setup time
+          10.90   data required time
+---------------------------------------------------------
+          10.90   data required time
+          -2.29   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1191 $auto$ff.cc:266:slice$1181 min =====
+Startpoint: $auto$ff.cc:266:slice$1191
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1181
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1191/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.93 ^ $auto$ff.cc:266:slice$1191/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.16 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2889/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.16 ^ $auto$ff.cc:266:slice$1181/D (sky130_fd_sc_hd__dfxtp_2)
+           2.16   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25   clock reconvergence pessimism
+           1.25 ^ $auto$ff.cc:266:slice$1181/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.20   library hold time
+           1.20   data required time
+---------------------------------------------------------
+           1.20   data required time
+          -2.16   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$569 $auto$ff.cc:266:slice$1192 max =====
+Startpoint: $auto$ff.cc:266:slice$569
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1192
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$569/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$569/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.05 v $abc$2805$auto$blifparse.cc:396:parse_blif$2895/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.05 v $auto$ff.cc:266:slice$1192/D (sky130_fd_sc_hd__dfxtp_2)
+           1.05   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.05   data arrival time
+---------------------------------------------------------
+          12.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 max =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.87 v $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.29 v $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.29 v $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           2.29   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.25   11.25   clock network delay (propagated)
+   0.00   11.25   clock reconvergence pessimism
+          11.25 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.90   library setup time
+          10.90   data required time
+---------------------------------------------------------
+          10.90   data required time
+          -2.29   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1192 $auto$ff.cc:266:slice$1182 min =====
+Startpoint: $auto$ff.cc:266:slice$1192
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1182
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1192/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.93 ^ $auto$ff.cc:266:slice$1192/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.16 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2890/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.16 ^ $auto$ff.cc:266:slice$1182/D (sky130_fd_sc_hd__dfxtp_2)
+           2.16   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25   clock reconvergence pessimism
+           1.25 ^ $auto$ff.cc:266:slice$1182/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.19   library hold time
+           1.19   data required time
+---------------------------------------------------------
+           1.19   data required time
+          -2.16   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$570 $auto$ff.cc:266:slice$1193 max =====
+Startpoint: $auto$ff.cc:266:slice$570
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1193
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$570/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    0.63 v $auto$ff.cc:266:slice$570/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    1.04 v $abc$2805$auto$blifparse.cc:396:parse_blif$2896/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.04 v $auto$ff.cc:266:slice$1193/D (sky130_fd_sc_hd__dfxtp_2)
+           1.04   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.04   data arrival time
+---------------------------------------------------------
+          12.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 max =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.24    1.24   clock network delay (propagated)
+   0.00    1.24 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.62    1.86 v $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.27 v $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.27 v $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           2.27   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.24   11.24   clock network delay (propagated)
+   0.00   11.24   clock reconvergence pessimism
+          11.24 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.89   library setup time
+          10.89   data required time
+---------------------------------------------------------
+          10.89   data required time
+          -2.27   data arrival time
+---------------------------------------------------------
+           8.61   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1193 $auto$ff.cc:266:slice$1183 min =====
+Startpoint: $auto$ff.cc:266:slice$1193
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1183
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.24    1.24   clock network delay (propagated)
+   0.00    1.24 ^ $auto$ff.cc:266:slice$1193/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.92 ^ $auto$ff.cc:266:slice$1193/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.15 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2891/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.15 ^ $auto$ff.cc:266:slice$1183/D (sky130_fd_sc_hd__dfxtp_2)
+           2.15   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.24    1.24   clock network delay (propagated)
+   0.00    1.24   clock reconvergence pessimism
+           1.24 ^ $auto$ff.cc:266:slice$1183/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.19   library hold time
+           1.19   data required time
+---------------------------------------------------------
+           1.19   data required time
+          -2.15   data arrival time
+---------------------------------------------------------
+           0.96   slack (MET)
+
+
+===== PATH crossing $auto$ff.cc:266:slice$571 $auto$ff.cc:266:slice$1194 max =====
+Startpoint: $auto$ff.cc:266:slice$571
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$1194
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: path delay
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00 ^ $auto$ff.cc:266:slice$571/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    0.69 v $auto$ff.cc:266:slice$571/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.45    1.14 v $abc$2805$auto$blifparse.cc:396:parse_blif$2897/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.14 v $auto$ff.cc:266:slice$1194/D (sky130_fd_sc_hd__dfxtp_2)
+           1.14   data arrival time
+
+  14.00   14.00   max_delay
+  -0.35   13.65   library setup time
+          13.65   data required time
+---------------------------------------------------------
+          13.65   data required time
+          -1.14   data arrival time
+---------------------------------------------------------
+          12.51   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 max =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.63    1.88 v $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.41    2.29 v $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.29 v $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           2.29   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.24   11.24   clock network delay (propagated)
+   0.00   11.24   clock reconvergence pessimism
+          11.24 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.35   10.89   library setup time
+          10.89   data required time
+---------------------------------------------------------
+          10.89   data required time
+          -2.29   data arrival time
+---------------------------------------------------------
+           8.60   slack (MET)
+
+
+===== PATH interstage $auto$ff.cc:266:slice$1194 $auto$ff.cc:266:slice$1184 min =====
+Startpoint: $auto$ff.cc:266:slice$1194
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1184
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1194/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.93 ^ $auto$ff.cc:266:slice$1194/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    2.16 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2892/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.16 ^ $auto$ff.cc:266:slice$1184/D (sky130_fd_sc_hd__dfxtp_2)
+           2.16   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.24    1.24   clock network delay (propagated)
+   0.00    1.24   clock reconvergence pessimism
+           1.24 ^ $auto$ff.cc:266:slice$1184/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.19   library hold time
+           1.19   data required time
+---------------------------------------------------------
+           1.19   data required time
+          -2.16   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== LOCAL DOMAIN TIMING =====
+Domain wr_clk / max
+Startpoint: $auto$ff.cc:266:slice$839
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$602
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.24    1.24   clock network delay (propagated)
+   0.00    1.24 ^ $auto$ff.cc:266:slice$839/CLK (sky130_fd_sc_hd__dfxtp_4)
+   0.78    2.02 v $auto$ff.cc:266:slice$839/Q (sky130_fd_sc_hd__dfxtp_4)
+   0.55    2.57 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2814/X (sky130_fd_sc_hd__and2b_2)
+   1.19    3.76 v $abc$2805$auto$blifparse.cc:396:parse_blif$2849/X (sky130_fd_sc_hd__or3b_4)
+   1.90    5.66 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3057/Y (sky130_fd_sc_hd__nor2_8)
+   1.41    7.08 v $abc$2805$auto$blifparse.cc:396:parse_blif$3088/X (sky130_fd_sc_hd__mux2_1)
+   0.00    7.08 v $auto$ff.cc:266:slice$602/D (sky130_fd_sc_hd__dfxtp_2)
+           7.08   data arrival time
+
+  10.00   10.00   clock wr_clk (rise edge)
+   1.25   11.25   clock network delay (propagated)
+   0.00   11.25   clock reconvergence pessimism
+          11.25 ^ $auto$ff.cc:266:slice$602/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.38   10.87   library setup time
+          10.87   data required time
+---------------------------------------------------------
+          10.87   data required time
+          -7.08   data arrival time
+---------------------------------------------------------
+           3.80   slack (MET)
+
+
+Domain wr_clk / min
+Startpoint: $auto$ff.cc:266:slice$1190
+            (rising edge-triggered flip-flop clocked by wr_clk)
+Endpoint: $auto$ff.cc:266:slice$1180
+          (rising edge-triggered flip-flop clocked by wr_clk)
+Path Group: wr_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25 ^ $auto$ff.cc:266:slice$1190/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.68    1.93 ^ $auto$ff.cc:266:slice$1190/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.22    2.15 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$2888/X (sky130_fd_sc_hd__and2_2)
+   0.00    2.15 ^ $auto$ff.cc:266:slice$1180/D (sky130_fd_sc_hd__dfxtp_2)
+           2.15   data arrival time
+
+   0.00    0.00   clock wr_clk (rise edge)
+   1.25    1.25   clock network delay (propagated)
+   0.00    1.25   clock reconvergence pessimism
+           1.25 ^ $auto$ff.cc:266:slice$1180/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    1.20   library hold time
+           1.20   data required time
+---------------------------------------------------------
+           1.20   data required time
+          -2.15   data arrival time
+---------------------------------------------------------
+           0.95   slack (MET)
+
+
+Domain rd_clk / max
+Startpoint: $auto$ff.cc:266:slice$563
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: out_data[20] (output port clocked by rd_clk)
+Path Group: rd_clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.43    0.43   clock network delay (propagated)
+   0.00    0.43 ^ $auto$ff.cc:266:slice$563/CLK (sky130_fd_sc_hd__dfxtp_4)
+   2.46    2.89 ^ $auto$ff.cc:266:slice$563/Q (sky130_fd_sc_hd__dfxtp_4)
+   2.14    5.03 v $abc$2805$auto$blifparse.cc:396:parse_blif$3540/X (sky130_fd_sc_hd__mux4_1)
+   0.78    5.81 v $abc$2805$auto$blifparse.cc:396:parse_blif$3542/X (sky130_fd_sc_hd__mux2_1)
+   0.92    6.73 v $abc$2805$auto$blifparse.cc:396:parse_blif$3543/X (sky130_fd_sc_hd__mux2_1)
+   0.00    6.73 v out_data[20] (out)
+           6.73   data arrival time
+
+  14.00   14.00   clock rd_clk (rise edge)
+   0.00   14.00   clock network delay (propagated)
+   0.00   14.00   clock reconvergence pessimism
+  -2.00   12.00   output external delay
+          12.00   data required time
+---------------------------------------------------------
+          12.00   data required time
+          -6.73   data arrival time
+---------------------------------------------------------
+           5.27   slack (MET)
+
+
+Domain rd_clk / min
+Startpoint: $auto$ff.cc:266:slice$1170
+            (rising edge-triggered flip-flop clocked by rd_clk)
+Endpoint: $auto$ff.cc:266:slice$904
+          (rising edge-triggered flip-flop clocked by rd_clk)
+Path Group: rd_clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45 ^ $auto$ff.cc:266:slice$1170/CLK (sky130_fd_sc_hd__dfxtp_2)
+   0.69    1.13 ^ $auto$ff.cc:266:slice$1170/Q (sky130_fd_sc_hd__dfxtp_2)
+   0.23    1.36 ^ $abc$2805$auto$blifparse.cc:396:parse_blif$3356/X (sky130_fd_sc_hd__and2_2)
+   0.00    1.36 ^ $auto$ff.cc:266:slice$904/D (sky130_fd_sc_hd__dfxtp_2)
+           1.36   data arrival time
+
+   0.00    0.00   clock rd_clk (rise edge)
+   0.45    0.45   clock network delay (propagated)
+   0.00    0.45   clock reconvergence pessimism
+           0.45 ^ $auto$ff.cc:266:slice$904/CLK (sky130_fd_sc_hd__dfxtp_2)
+  -0.05    0.39   library hold time
+           0.39   data required time
+---------------------------------------------------------
+           0.39   data required time
+          -1.36   data arrival time
+---------------------------------------------------------
+           0.97   slack (MET)
+
+
+===== PVT ELECTRICAL VIOLATIONS =====
+max slew
+
+Pin                                    Limit    Slew   Slack
+------------------------------------------------------------
+$abc$2805$auto$blifparse.cc:396:parse_blif$3594/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3536/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3484/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3485/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3584/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3599/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3604/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3483/S    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3560/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3438/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3443/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3448/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3453/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3458/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3579/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3475/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3461/S    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3570/S    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3571/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3572/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3565/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3564/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3563/S    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3589/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3470/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3462/S0    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3463/S1    1.50    2.49   -0.99 (VIOLATED)
+$auto$ff.cc:266:slice$563/Q             1.50    2.48   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3497/S1    1.50    2.49   -0.99 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3496/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3495/S    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3504/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3541/S1    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3540/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3539/S    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3555/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3548/S1    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3547/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3546/S    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3480/S1    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3521/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3509/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3492/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3431/S1    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3526/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3531/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3513/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3514/S1    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3512/S    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3429/S    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3430/S0    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3046/A    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3037/D    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3038/A    1.50    2.48   -0.98 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3061/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3085/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3088/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3081/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3083/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3059/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3062/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3060/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3063/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3082/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3086/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3065/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3064/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3070/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3071/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3069/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3066/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3084/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3057/Y    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3087/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3089/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3072/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3077/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3068/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3067/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3078/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3080/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3079/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3074/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3075/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3058/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3076/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3073/S    1.50    2.25   -0.75 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2820/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2844/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2847/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2848/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2846/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2837/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2836/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2840/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2827/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2818/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2828/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2822/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2819/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2825/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2843/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2821/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2842/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2841/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2817/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2845/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2824/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2833/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2839/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2838/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2823/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2826/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2829/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2832/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2816/Y    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2830/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2831/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2834/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2835/S    1.50    2.14   -0.64 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3173/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3172/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3176/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3177/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3179/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3155/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3178/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3175/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3154/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3151/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3152/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3171/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3158/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3150/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3160/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3153/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3149/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3156/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3161/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3159/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3147/Y    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3174/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3167/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3168/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3170/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3162/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3169/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3148/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3157/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3164/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3165/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3166/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3163/S    1.50    2.13   -0.63 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3424/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3415/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3414/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3426/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3418/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3405/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3396/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3406/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3403/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3425/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3420/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3422/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3399/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3398/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3397/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3400/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3419/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3423/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3402/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3401/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3407/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3408/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3409/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3394/Y    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3417/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3416/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3404/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3411/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3421/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3412/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3413/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3395/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3410/S    1.50    2.12   -0.62 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3574/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3567/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3589/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3470/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3458/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3453/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3594/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3536/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3604/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3448/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3584/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3599/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3560/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3443/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3438/S0    1.50    1.98   -0.48 (VIOLATED)
+$auto$ff.cc:266:slice$565/Q             1.50    1.97   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3492/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3487/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3480/S0    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3521/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3433/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3543/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3555/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3550/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3526/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3531/S1    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3516/S    1.50    1.98   -0.48 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3465/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3475/S0    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3579/S1    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3050/A    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3499/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3043/A    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3504/S1    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3044/A    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3509/S1    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3099/Y    1.50    1.96   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3125/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3131/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3104/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3130/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3103/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3127/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3102/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3105/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3108/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3101/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3111/S    1.50    1.97   -0.47 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3124/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3128/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3129/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3107/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3119/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3123/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3106/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3110/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3112/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3120/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3122/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3109/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3121/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3113/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3126/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3117/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3116/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3114/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3100/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3118/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3143/B    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3115/S    1.50    1.96   -0.46 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3391/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3366/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3365/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3393/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3389/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3392/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3364/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3385/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3372/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3363/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3387/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3386/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3390/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3367/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3373/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3370/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3388/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3381/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3371/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3382/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3369/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3384/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3368/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3374/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3362/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3383/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3375/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3378/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3376/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3379/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3380/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3377/S    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3361/X    1.50    1.83   -0.33 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3247/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3249/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3248/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3245/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3243/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3221/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3222/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3241/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3220/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3223/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3219/S    1.50    1.75   -0.25 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3229/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3242/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3217/X    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3246/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3225/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3224/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3226/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3230/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3231/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3244/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3232/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3238/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3240/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3239/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3237/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3228/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3235/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3227/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3234/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3236/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3218/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3233/S    1.50    1.74   -0.24 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3031/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3033/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3032/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3021/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3006/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3005/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3025/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3029/S    1.50    1.72   -0.22 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3004/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3010/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3003/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3013/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3012/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3011/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3022/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3024/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3023/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3027/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3026/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3018/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3030/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3007/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3009/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3008/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3014/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3015/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3002/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3028/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3016/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3019/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3020/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3017/S    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3001/X    1.50    1.71   -0.21 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3276/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3279/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3258/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3275/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3256/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3255/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3252/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3253/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3254/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3278/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3281/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3280/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3274/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3282/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3270/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3261/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3260/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3262/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3264/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3265/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3263/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3259/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3257/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3277/S    1.50    1.68   -0.18 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3251/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3271/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3273/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3272/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3268/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3269/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3267/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3266/S    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3250/X    1.50    1.67   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3193/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3187/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3188/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3186/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3209/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3205/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3206/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3185/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3184/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3208/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3183/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3204/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3180/X    1.49    1.65   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3211/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3212/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3210/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3200/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3192/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3182/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3191/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3190/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3203/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3201/S    1.50    1.66   -0.16 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3202/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3199/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3198/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3197/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3189/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3207/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3194/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3181/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3195/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3196/S    1.50    1.65   -0.15 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2931/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2928/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2904/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2926/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2925/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2929/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2905/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2906/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2908/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2932/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2930/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2909/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2921/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2920/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2907/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2924/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2913/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2914/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2915/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2903/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2927/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2902/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2912/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2901/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2923/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2922/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2918/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2919/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2917/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2911/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2910/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2916/S    1.50    1.64   -0.14 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2900/X    1.50    1.64   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3290/X    1.49    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3320/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3321/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3322/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3295/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3294/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3310/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3318/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3293/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3314/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3311/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3312/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3313/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3300/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3316/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3315/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3301/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3319/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3296/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3292/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3298/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3297/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3303/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3304/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3305/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3317/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3302/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3299/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3291/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3308/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3309/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3307/S    1.50    1.63   -0.13 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3306/S    1.50    1.63   -0.13 (VIOLATED)
+
+max capacitance
+
+Pin                                    Limit     Cap   Slack
+------------------------------------------------------------
+$auto$ff.cc:266:slice$563/Q             0.25    0.42   -0.17 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3057/Y    0.19    0.29   -0.10 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2816/Y    0.19    0.28   -0.08 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3147/Y    0.19    0.27   -0.08 (VIOLATED)
+$auto$ff.cc:266:slice$565/Q             0.25    0.33   -0.08 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3394/Y    0.19    0.27   -0.08 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3099/Y    0.23    0.31   -0.08 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3361/X    0.22    0.27   -0.05 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3217/X    0.24    0.28   -0.04 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3001/X    0.24    0.27   -0.03 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3250/X    0.22    0.25   -0.02 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3180/X    0.24    0.26   -0.02 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$3290/X    0.24    0.26   -0.02 (VIOLATED)
+$abc$2805$auto$blifparse.cc:396:parse_blif$2900/X    0.22    0.24   -0.02 (VIOLATED)
+
+COMPLETED: FIFO PVT STA ss_n40C_1v60_rc_max

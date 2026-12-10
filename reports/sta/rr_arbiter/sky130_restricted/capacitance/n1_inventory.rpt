@@ -1,0 +1,300 @@
+OpenSTA 2.0.17 GITDIR-NOT Copyright (c) 2019, Parallax Software, Inc.
+License GPLv3: GNU GPL version 3 <http://gnu.org/licenses/gpl.html>
+
+This is free software, and you are free to change and redistribute it
+under certain conditions; type `show_copying' for details. 
+This program comes with ABSOLUTELY NO WARRANTY; for details type `show_warranty'.
+Warning: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib, line 31 default_operating_condition tt_025C_1v80 not found.
+
+=====================================
+RR ARBITER - SKY130 PRE-LAYOUT STA
+=====================================
+Clock: 10 ns, ideal
+Input delay: min=0, max=1 ns
+Output delay: min=0, max=1 ns
+Output load: 0.01 pF
+No extracted interconnect parasitics
+
+===== MAX DELAY / SETUP =====
+Startpoint: req (input port clocked by clk)
+Endpoint: grant (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ req (in)
+   0.00    1.00 ^ grant (out)
+           1.00   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -1.00   data arrival time
+---------------------------------------------------------
+           8.00   slack (MET)
+
+
+
+===== MIN DELAY / HOLD =====
+Startpoint: req (input port clocked by clk)
+Endpoint: grant (output port clocked by clk)
+Path Group: clk
+Path Type: min
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00 ^ input external delay
+   0.00    0.00 ^ req (in)
+   0.00    0.00 ^ grant (out)
+           0.00   data arrival time
+
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   0.00    0.00   clock reconvergence pessimism
+   0.00    0.00   output external delay
+           0.00   data required time
+---------------------------------------------------------
+           0.00   data required time
+          -0.00   data arrival time
+---------------------------------------------------------
+           0.00   slack (MET)
+
+
+
+===== UNCONSTRAINED PATH CHECK =====
+Startpoint: req (input port clocked by clk)
+Endpoint: grant (output port clocked by clk)
+Path Group: clk
+Path Type: max
+
+  Delay    Time   Description
+---------------------------------------------------------
+   0.00    0.00   clock clk (rise edge)
+   0.00    0.00   clock network delay (ideal)
+   1.00    1.00 ^ input external delay
+   0.00    1.00 ^ req (in)
+   0.00    1.00 ^ grant (out)
+           1.00   data arrival time
+
+  10.00   10.00   clock clk (rise edge)
+   0.00   10.00   clock network delay (ideal)
+   0.00   10.00   clock reconvergence pessimism
+  -1.00    9.00   output external delay
+           9.00   data required time
+---------------------------------------------------------
+           9.00   data required time
+          -1.00   data arrival time
+---------------------------------------------------------
+           8.00   slack (MET)
+
+
+
+===== STA COMPLETE =====
+
+===== NET INVENTORY BEGIN =====
+NET_COUNT 13
+===== NET_BEGIN advance =====
+Net advance
+ Pin capacitance: 0.000000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.000000
+ Number of drivers: 1
+ Number of loads: 0
+ Number of pins: 1
+
+Driver pins
+ advance input port
+
+Load pins
+===== NET_END advance =====
+===== NET_BEGIN clk =====
+Net clk
+ Pin capacitance: 0.000000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.000000
+ Number of drivers: 1
+ Number of loads: 0
+ Number of pins: 1
+
+Driver pins
+ clk input port
+
+Load pins
+===== NET_END clk =====
+===== NET_BEGIN eligible =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END eligible =====
+===== NET_BEGIN first_any =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END first_any =====
+===== NET_BEGIN first_eligible =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END first_eligible =====
+===== NET_BEGIN grant =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END grant =====
+===== NET_BEGIN grant_valid =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END grant_valid =====
+===== NET_BEGIN has_eligible =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END has_eligible =====
+===== NET_BEGIN priority_ptr =====
+Net zero_
+ Pin capacitance: 0.000000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.000000
+ Number of drivers: 0
+ Number of loads: 0
+ Number of pins: 0
+
+Driver pins
+
+Load pins
+===== NET_END priority_ptr =====
+===== NET_BEGIN req =====
+Net req
+ Pin capacitance: 0.020000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.020000
+ Number of drivers: 1
+ Number of loads: 2
+ Number of pins: 3
+
+Driver pins
+ req input port
+
+Load pins
+ grant output port pin 0.010000
+ grant_valid output port pin 0.010000
+===== NET_END req =====
+===== NET_BEGIN rst_n =====
+Net rst_n
+ Pin capacitance: 0.000000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.000000
+ Number of drivers: 1
+ Number of loads: 0
+ Number of pins: 1
+
+Driver pins
+ rst_n input port
+
+Load pins
+===== NET_END rst_n =====
+===== NET_BEGIN winner_idx =====
+Net zero_
+ Pin capacitance: 0.000000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.000000
+ Number of drivers: 0
+ Number of loads: 0
+ Number of pins: 0
+
+Driver pins
+
+Load pins
+===== NET_END winner_idx =====
+===== NET_BEGIN zero_ =====
+Net zero_
+ Pin capacitance: 0.000000
+ Wire capacitance: 0.000000
+ Total capacitance: 0.000000
+ Number of drivers: 0
+ Number of loads: 0
+ Number of pins: 0
+
+Driver pins
+
+Load pins
+===== NET_END zero_ =====
+NETS_COMPLETED 13
+===== NET INVENTORY COMPLETE =====

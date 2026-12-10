@@ -1,0 +1,16 @@
+[options]
+mode cover
+depth 80
+multiclock on
+
+[engines]
+smtbmc z3
+
+[script]
+read -formal -sv fifo_sync.sv
+read -formal -sv fifo_sync_formal_split_w8_d1_cover.sv
+prep -top fifo_sync_formal
+
+[files]
+rtl/common/fifo_sync.sv
+formal/fifo_sync/fifo_sync_formal_split_w8_d1_cover.sv

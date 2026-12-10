@@ -1,0 +1,150 @@
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+===== scripts/pipelined_multiplier/sky130_restricted_w16.ys =====
+read_liberty -lib "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog -sv rtl/common/pipelined_multiplier.sv
+chparam -set DATA_WIDTH 16 pipelined_multiplier
+hierarchy -check -top pipelined_multiplier
+
+synth -top pipelined_multiplier
+dffunmap
+dfflibmap -liberty "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" -dont_use sky130_fd_sc_hd__a2111o_1 -dont_use sky130_fd_sc_hd__a2111oi_0 -dont_use sky130_fd_sc_hd__a2111oi_1 -dont_use sky130_fd_sc_hd__a211o_1 -dont_use sky130_fd_sc_hd__a211oi_1 -dont_use sky130_fd_sc_hd__a21bo_1 -dont_use sky130_fd_sc_hd__a21boi_0 -dont_use sky130_fd_sc_hd__a21boi_1 -dont_use sky130_fd_sc_hd__a21o_1 -dont_use sky130_fd_sc_hd__a21oi_1 -dont_use sky130_fd_sc_hd__a221o_1 -dont_use sky130_fd_sc_hd__a221oi_1 -dont_use sky130_fd_sc_hd__a222oi_1 -dont_use sky130_fd_sc_hd__a22o_1 -dont_use sky130_fd_sc_hd__a22oi_1 -dont_use sky130_fd_sc_hd__a2bb2o_1 -dont_use sky130_fd_sc_hd__a2bb2oi_1 -dont_use sky130_fd_sc_hd__a311o_1 -dont_use sky130_fd_sc_hd__a311oi_1 -dont_use sky130_fd_sc_hd__a31o_1 -dont_use sky130_fd_sc_hd__a31oi_1 -dont_use sky130_fd_sc_hd__a32o_1 -dont_use sky130_fd_sc_hd__a32oi_1 -dont_use sky130_fd_sc_hd__a41o_1 -dont_use sky130_fd_sc_hd__a41oi_1 -dont_use sky130_fd_sc_hd__and2_0 -dont_use sky130_fd_sc_hd__and2_1 -dont_use sky130_fd_sc_hd__and2b_1 -dont_use sky130_fd_sc_hd__and3_1 -dont_use sky130_fd_sc_hd__and3b_1 -dont_use sky130_fd_sc_hd__and4_1 -dont_use sky130_fd_sc_hd__and4b_1 -dont_use sky130_fd_sc_hd__and4bb_1 -dont_use sky130_fd_sc_hd__buf_16 -dont_use sky130_fd_sc_hd__clkbuf_1 -dont_use sky130_fd_sc_hd__clkbuf_16 -dont_use sky130_fd_sc_hd__clkbuf_2 -dont_use sky130_fd_sc_hd__clkbuf_4 -dont_use sky130_fd_sc_hd__clkbuf_8 -dont_use sky130_fd_sc_hd__clkdlybuf4s15_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s15_2 -dont_use sky130_fd_sc_hd__clkdlybuf4s18_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s18_2 -dont_use sky130_fd_sc_hd__clkdlybuf4s25_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s25_2 -dont_use sky130_fd_sc_hd__clkdlybuf4s50_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s50_2 -dont_use sky130_fd_sc_hd__clkinv_1 -dont_use sky130_fd_sc_hd__clkinv_16 -dont_use sky130_fd_sc_hd__clkinv_2 -dont_use sky130_fd_sc_hd__clkinv_4 -dont_use sky130_fd_sc_hd__clkinv_8 -dont_use sky130_fd_sc_hd__clkinvlp_2 -dont_use sky130_fd_sc_hd__clkinvlp_4 -dont_use sky130_fd_sc_hd__decap_12 -dont_use sky130_fd_sc_hd__decap_3 -dont_use sky130_fd_sc_hd__decap_4 -dont_use sky130_fd_sc_hd__decap_6 -dont_use sky130_fd_sc_hd__decap_8 -dont_use sky130_fd_sc_hd__dfbbn_1 -dont_use sky130_fd_sc_hd__dfbbp_1 -dont_use sky130_fd_sc_hd__dfrbp_1 -dont_use sky130_fd_sc_hd__dfrtn_1 -dont_use sky130_fd_sc_hd__dfrtp_1 -dont_use sky130_fd_sc_hd__dfsbp_1 -dont_use sky130_fd_sc_hd__dfstp_1 -dont_use sky130_fd_sc_hd__dfxbp_1 -dont_use sky130_fd_sc_hd__dfxtp_1 -dont_use sky130_fd_sc_hd__diode_2 -dont_use sky130_fd_sc_hd__dlclkp_1 -dont_use sky130_fd_sc_hd__dlclkp_2 -dont_use sky130_fd_sc_hd__dlclkp_4 -dont_use sky130_fd_sc_hd__dlrbn_1 -dont_use sky130_fd_sc_hd__dlrbn_2 -dont_use sky130_fd_sc_hd__dlrbp_1 -dont_use sky130_fd_sc_hd__dlrbp_2 -dont_use sky130_fd_sc_hd__dlrtn_1 -dont_use sky130_fd_sc_hd__dlrtn_2 -dont_use sky130_fd_sc_hd__dlrtn_4 -dont_use sky130_fd_sc_hd__dlrtp_1 -dont_use sky130_fd_sc_hd__dlrtp_2 -dont_use sky130_fd_sc_hd__dlrtp_4 -dont_use sky130_fd_sc_hd__dlxbn_1 -dont_use sky130_fd_sc_hd__dlxbn_2 -dont_use sky130_fd_sc_hd__dlxbp_1 -dont_use sky130_fd_sc_hd__dlygate4sd1_1 -dont_use sky130_fd_sc_hd__dlygate4sd2_1 -dont_use sky130_fd_sc_hd__dlygate4sd3_1 -dont_use sky130_fd_sc_hd__dlymetal6s2s_1 -dont_use sky130_fd_sc_hd__dlymetal6s4s_1 -dont_use sky130_fd_sc_hd__dlymetal6s6s_1 -dont_use sky130_fd_sc_hd__ebufn_1 -dont_use sky130_fd_sc_hd__edfxbp_1 -dont_use sky130_fd_sc_hd__edfxtp_1 -dont_use sky130_fd_sc_hd__einvn_0 -dont_use sky130_fd_sc_hd__einvn_1 -dont_use sky130_fd_sc_hd__einvn_2 -dont_use sky130_fd_sc_hd__einvn_4 -dont_use sky130_fd_sc_hd__einvn_8 -dont_use sky130_fd_sc_hd__einvp_1 -dont_use sky130_fd_sc_hd__einvp_2 -dont_use sky130_fd_sc_hd__einvp_4 -dont_use sky130_fd_sc_hd__einvp_8 -dont_use sky130_fd_sc_hd__fa_4 -dont_use sky130_fd_sc_hd__fah_1 -dont_use sky130_fd_sc_hd__fahcin_1 -dont_use sky130_fd_sc_hd__fahcon_1 -dont_use sky130_fd_sc_hd__ha_1 -dont_use sky130_fd_sc_hd__ha_2 -dont_use sky130_fd_sc_hd__ha_4 -dont_use sky130_fd_sc_hd__inv_1 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -dont_use sky130_fd_sc_hd__macro_sparecell -dont_use sky130_fd_sc_hd__maj3_1 -dont_use sky130_fd_sc_hd__maj3_2 -dont_use sky130_fd_sc_hd__maj3_4 -dont_use sky130_fd_sc_hd__mux2i_1 -dont_use sky130_fd_sc_hd__mux2i_2 -dont_use sky130_fd_sc_hd__mux2i_4 -dont_use sky130_fd_sc_hd__mux4_4 -dont_use sky130_fd_sc_hd__nand2_1 -dont_use sky130_fd_sc_hd__nand2b_1 -dont_use sky130_fd_sc_hd__nand3_1 -dont_use sky130_fd_sc_hd__nand3b_1 -dont_use sky130_fd_sc_hd__nand4_1 -dont_use sky130_fd_sc_hd__nand4b_1 -dont_use sky130_fd_sc_hd__nand4bb_1 -dont_use sky130_fd_sc_hd__nor2_1 -dont_use sky130_fd_sc_hd__nor2b_1 -dont_use sky130_fd_sc_hd__nor3_1 -dont_use sky130_fd_sc_hd__nor3b_1 -dont_use sky130_fd_sc_hd__nor4_1 -dont_use sky130_fd_sc_hd__nor4b_1 -dont_use sky130_fd_sc_hd__nor4bb_1 -dont_use sky130_fd_sc_hd__o2111a_1 -dont_use sky130_fd_sc_hd__o2111ai_1 -dont_use sky130_fd_sc_hd__o211a_1 -dont_use sky130_fd_sc_hd__o211ai_1 -dont_use sky130_fd_sc_hd__o21a_1 -dont_use sky130_fd_sc_hd__o21ai_0 -dont_use sky130_fd_sc_hd__o21ai_1 -dont_use sky130_fd_sc_hd__o21ba_1 -dont_use sky130_fd_sc_hd__o21bai_1 -dont_use sky130_fd_sc_hd__o221a_1 -dont_use sky130_fd_sc_hd__o221ai_1 -dont_use sky130_fd_sc_hd__o22a_1 -dont_use sky130_fd_sc_hd__o22ai_1 -dont_use sky130_fd_sc_hd__o2bb2a_1 -dont_use sky130_fd_sc_hd__o2bb2ai_1 -dont_use sky130_fd_sc_hd__o311a_1 -dont_use sky130_fd_sc_hd__o311ai_0 -dont_use sky130_fd_sc_hd__o311ai_1 -dont_use sky130_fd_sc_hd__o31a_1 -dont_use sky130_fd_sc_hd__o31ai_1 -dont_use sky130_fd_sc_hd__o32a_1 -dont_use sky130_fd_sc_hd__o32ai_1 -dont_use sky130_fd_sc_hd__o41a_1 -dont_use sky130_fd_sc_hd__o41ai_1 -dont_use sky130_fd_sc_hd__or2_0 -dont_use sky130_fd_sc_hd__or2_1 -dont_use sky130_fd_sc_hd__or2b_1 -dont_use sky130_fd_sc_hd__or3_1 -dont_use sky130_fd_sc_hd__or3b_1 -dont_use sky130_fd_sc_hd__or4_1 -dont_use sky130_fd_sc_hd__or4b_1 -dont_use sky130_fd_sc_hd__or4bb_1 -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__sdfbbn_1 -dont_use sky130_fd_sc_hd__sdfbbn_2 -dont_use sky130_fd_sc_hd__sdfbbp_1 -dont_use sky130_fd_sc_hd__sdfrbp_1 -dont_use sky130_fd_sc_hd__sdfrbp_2 -dont_use sky130_fd_sc_hd__sdfrtn_1 -dont_use sky130_fd_sc_hd__sdfrtp_1 -dont_use sky130_fd_sc_hd__sdfrtp_2 -dont_use sky130_fd_sc_hd__sdfrtp_4 -dont_use sky130_fd_sc_hd__sdfsbp_1 -dont_use sky130_fd_sc_hd__sdfsbp_2 -dont_use sky130_fd_sc_hd__sdfstp_1 -dont_use sky130_fd_sc_hd__sdfstp_2 -dont_use sky130_fd_sc_hd__sdfstp_4 -dont_use sky130_fd_sc_hd__sdfxbp_1 -dont_use sky130_fd_sc_hd__sdfxbp_2 -dont_use sky130_fd_sc_hd__sdfxtp_1 -dont_use sky130_fd_sc_hd__sdfxtp_2 -dont_use sky130_fd_sc_hd__sdfxtp_4 -dont_use sky130_fd_sc_hd__sdlclkp_1 -dont_use sky130_fd_sc_hd__sdlclkp_2 -dont_use sky130_fd_sc_hd__sdlclkp_4 -dont_use sky130_fd_sc_hd__sedfxbp_1 -dont_use sky130_fd_sc_hd__sedfxbp_2 -dont_use sky130_fd_sc_hd__sedfxtp_1 -dont_use sky130_fd_sc_hd__sedfxtp_2 -dont_use sky130_fd_sc_hd__sedfxtp_4 -dont_use sky130_fd_sc_hd__xnor2_1 -dont_use sky130_fd_sc_hd__xnor3_1 -dont_use sky130_fd_sc_hd__xnor3_2 -dont_use sky130_fd_sc_hd__xnor3_4 -dont_use sky130_fd_sc_hd__xor2_1 -dont_use sky130_fd_sc_hd__xor3_1 -dont_use sky130_fd_sc_hd__xor3_2 -dont_use sky130_fd_sc_hd__xor3_4
+abc -liberty "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib" -dont_use sky130_fd_sc_hd__a2111o_1 -dont_use sky130_fd_sc_hd__a2111oi_0 -dont_use sky130_fd_sc_hd__a2111oi_1 -dont_use sky130_fd_sc_hd__a211o_1 -dont_use sky130_fd_sc_hd__a211oi_1 -dont_use sky130_fd_sc_hd__a21bo_1 -dont_use sky130_fd_sc_hd__a21boi_0 -dont_use sky130_fd_sc_hd__a21boi_1 -dont_use sky130_fd_sc_hd__a21o_1 -dont_use sky130_fd_sc_hd__a21oi_1 -dont_use sky130_fd_sc_hd__a221o_1 -dont_use sky130_fd_sc_hd__a221oi_1 -dont_use sky130_fd_sc_hd__a222oi_1 -dont_use sky130_fd_sc_hd__a22o_1 -dont_use sky130_fd_sc_hd__a22oi_1 -dont_use sky130_fd_sc_hd__a2bb2o_1 -dont_use sky130_fd_sc_hd__a2bb2oi_1 -dont_use sky130_fd_sc_hd__a311o_1 -dont_use sky130_fd_sc_hd__a311oi_1 -dont_use sky130_fd_sc_hd__a31o_1 -dont_use sky130_fd_sc_hd__a31oi_1 -dont_use sky130_fd_sc_hd__a32o_1 -dont_use sky130_fd_sc_hd__a32oi_1 -dont_use sky130_fd_sc_hd__a41o_1 -dont_use sky130_fd_sc_hd__a41oi_1 -dont_use sky130_fd_sc_hd__and2_0 -dont_use sky130_fd_sc_hd__and2_1 -dont_use sky130_fd_sc_hd__and2b_1 -dont_use sky130_fd_sc_hd__and3_1 -dont_use sky130_fd_sc_hd__and3b_1 -dont_use sky130_fd_sc_hd__and4_1 -dont_use sky130_fd_sc_hd__and4b_1 -dont_use sky130_fd_sc_hd__and4bb_1 -dont_use sky130_fd_sc_hd__buf_16 -dont_use sky130_fd_sc_hd__clkbuf_1 -dont_use sky130_fd_sc_hd__clkbuf_16 -dont_use sky130_fd_sc_hd__clkbuf_2 -dont_use sky130_fd_sc_hd__clkbuf_4 -dont_use sky130_fd_sc_hd__clkbuf_8 -dont_use sky130_fd_sc_hd__clkdlybuf4s15_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s15_2 -dont_use sky130_fd_sc_hd__clkdlybuf4s18_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s18_2 -dont_use sky130_fd_sc_hd__clkdlybuf4s25_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s25_2 -dont_use sky130_fd_sc_hd__clkdlybuf4s50_1 -dont_use sky130_fd_sc_hd__clkdlybuf4s50_2 -dont_use sky130_fd_sc_hd__clkinv_1 -dont_use sky130_fd_sc_hd__clkinv_16 -dont_use sky130_fd_sc_hd__clkinv_2 -dont_use sky130_fd_sc_hd__clkinv_4 -dont_use sky130_fd_sc_hd__clkinv_8 -dont_use sky130_fd_sc_hd__clkinvlp_2 -dont_use sky130_fd_sc_hd__clkinvlp_4 -dont_use sky130_fd_sc_hd__decap_12 -dont_use sky130_fd_sc_hd__decap_3 -dont_use sky130_fd_sc_hd__decap_4 -dont_use sky130_fd_sc_hd__decap_6 -dont_use sky130_fd_sc_hd__decap_8 -dont_use sky130_fd_sc_hd__dfbbn_1 -dont_use sky130_fd_sc_hd__dfbbp_1 -dont_use sky130_fd_sc_hd__dfrbp_1 -dont_use sky130_fd_sc_hd__dfrtn_1 -dont_use sky130_fd_sc_hd__dfrtp_1 -dont_use sky130_fd_sc_hd__dfsbp_1 -dont_use sky130_fd_sc_hd__dfstp_1 -dont_use sky130_fd_sc_hd__dfxbp_1 -dont_use sky130_fd_sc_hd__dfxtp_1 -dont_use sky130_fd_sc_hd__diode_2 -dont_use sky130_fd_sc_hd__dlclkp_1 -dont_use sky130_fd_sc_hd__dlclkp_2 -dont_use sky130_fd_sc_hd__dlclkp_4 -dont_use sky130_fd_sc_hd__dlrbn_1 -dont_use sky130_fd_sc_hd__dlrbn_2 -dont_use sky130_fd_sc_hd__dlrbp_1 -dont_use sky130_fd_sc_hd__dlrbp_2 -dont_use sky130_fd_sc_hd__dlrtn_1 -dont_use sky130_fd_sc_hd__dlrtn_2 -dont_use sky130_fd_sc_hd__dlrtn_4 -dont_use sky130_fd_sc_hd__dlrtp_1 -dont_use sky130_fd_sc_hd__dlrtp_2 -dont_use sky130_fd_sc_hd__dlrtp_4 -dont_use sky130_fd_sc_hd__dlxbn_1 -dont_use sky130_fd_sc_hd__dlxbn_2 -dont_use sky130_fd_sc_hd__dlxbp_1 -dont_use sky130_fd_sc_hd__dlygate4sd1_1 -dont_use sky130_fd_sc_hd__dlygate4sd2_1 -dont_use sky130_fd_sc_hd__dlygate4sd3_1 -dont_use sky130_fd_sc_hd__dlymetal6s2s_1 -dont_use sky130_fd_sc_hd__dlymetal6s4s_1 -dont_use sky130_fd_sc_hd__dlymetal6s6s_1 -dont_use sky130_fd_sc_hd__ebufn_1 -dont_use sky130_fd_sc_hd__edfxbp_1 -dont_use sky130_fd_sc_hd__edfxtp_1 -dont_use sky130_fd_sc_hd__einvn_0 -dont_use sky130_fd_sc_hd__einvn_1 -dont_use sky130_fd_sc_hd__einvn_2 -dont_use sky130_fd_sc_hd__einvn_4 -dont_use sky130_fd_sc_hd__einvn_8 -dont_use sky130_fd_sc_hd__einvp_1 -dont_use sky130_fd_sc_hd__einvp_2 -dont_use sky130_fd_sc_hd__einvp_4 -dont_use sky130_fd_sc_hd__einvp_8 -dont_use sky130_fd_sc_hd__fa_4 -dont_use sky130_fd_sc_hd__fah_1 -dont_use sky130_fd_sc_hd__fahcin_1 -dont_use sky130_fd_sc_hd__fahcon_1 -dont_use sky130_fd_sc_hd__ha_1 -dont_use sky130_fd_sc_hd__ha_2 -dont_use sky130_fd_sc_hd__ha_4 -dont_use sky130_fd_sc_hd__inv_1 -dont_use sky130_fd_sc_hd__lpflow_bleeder_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkbufkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_1 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_16 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_2 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_clkinvkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_12 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_3 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_4 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_6 -dont_use sky130_fd_sc_hd__lpflow_decapkapwr_8 -dont_use sky130_fd_sc_hd__lpflow_inputiso0n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso0p_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1n_1 -dont_use sky130_fd_sc_hd__lpflow_inputiso1p_1 -dont_use sky130_fd_sc_hd__lpflow_inputisolatch_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_1 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_16 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_2 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_4 -dont_use sky130_fd_sc_hd__lpflow_isobufsrc_8 -dont_use sky130_fd_sc_hd__lpflow_isobufsrckapwr_16 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_hl_isowell_tap_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_4 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_1 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_2 -dont_use sky130_fd_sc_hd__lpflow_lsbuf_lh_isowell_tap_4 -dont_use sky130_fd_sc_hd__macro_sparecell -dont_use sky130_fd_sc_hd__maj3_1 -dont_use sky130_fd_sc_hd__maj3_2 -dont_use sky130_fd_sc_hd__maj3_4 -dont_use sky130_fd_sc_hd__mux2i_1 -dont_use sky130_fd_sc_hd__mux2i_2 -dont_use sky130_fd_sc_hd__mux2i_4 -dont_use sky130_fd_sc_hd__mux4_4 -dont_use sky130_fd_sc_hd__nand2_1 -dont_use sky130_fd_sc_hd__nand2b_1 -dont_use sky130_fd_sc_hd__nand3_1 -dont_use sky130_fd_sc_hd__nand3b_1 -dont_use sky130_fd_sc_hd__nand4_1 -dont_use sky130_fd_sc_hd__nand4b_1 -dont_use sky130_fd_sc_hd__nand4bb_1 -dont_use sky130_fd_sc_hd__nor2_1 -dont_use sky130_fd_sc_hd__nor2b_1 -dont_use sky130_fd_sc_hd__nor3_1 -dont_use sky130_fd_sc_hd__nor3b_1 -dont_use sky130_fd_sc_hd__nor4_1 -dont_use sky130_fd_sc_hd__nor4b_1 -dont_use sky130_fd_sc_hd__nor4bb_1 -dont_use sky130_fd_sc_hd__o2111a_1 -dont_use sky130_fd_sc_hd__o2111ai_1 -dont_use sky130_fd_sc_hd__o211a_1 -dont_use sky130_fd_sc_hd__o211ai_1 -dont_use sky130_fd_sc_hd__o21a_1 -dont_use sky130_fd_sc_hd__o21ai_0 -dont_use sky130_fd_sc_hd__o21ai_1 -dont_use sky130_fd_sc_hd__o21ba_1 -dont_use sky130_fd_sc_hd__o21bai_1 -dont_use sky130_fd_sc_hd__o221a_1 -dont_use sky130_fd_sc_hd__o221ai_1 -dont_use sky130_fd_sc_hd__o22a_1 -dont_use sky130_fd_sc_hd__o22ai_1 -dont_use sky130_fd_sc_hd__o2bb2a_1 -dont_use sky130_fd_sc_hd__o2bb2ai_1 -dont_use sky130_fd_sc_hd__o311a_1 -dont_use sky130_fd_sc_hd__o311ai_0 -dont_use sky130_fd_sc_hd__o311ai_1 -dont_use sky130_fd_sc_hd__o31a_1 -dont_use sky130_fd_sc_hd__o31ai_1 -dont_use sky130_fd_sc_hd__o32a_1 -dont_use sky130_fd_sc_hd__o32ai_1 -dont_use sky130_fd_sc_hd__o41a_1 -dont_use sky130_fd_sc_hd__o41ai_1 -dont_use sky130_fd_sc_hd__or2_0 -dont_use sky130_fd_sc_hd__or2_1 -dont_use sky130_fd_sc_hd__or2b_1 -dont_use sky130_fd_sc_hd__or3_1 -dont_use sky130_fd_sc_hd__or3b_1 -dont_use sky130_fd_sc_hd__or4_1 -dont_use sky130_fd_sc_hd__or4b_1 -dont_use sky130_fd_sc_hd__or4bb_1 -dont_use sky130_fd_sc_hd__probe_p_8 -dont_use sky130_fd_sc_hd__probec_p_8 -dont_use sky130_fd_sc_hd__sdfbbn_1 -dont_use sky130_fd_sc_hd__sdfbbn_2 -dont_use sky130_fd_sc_hd__sdfbbp_1 -dont_use sky130_fd_sc_hd__sdfrbp_1 -dont_use sky130_fd_sc_hd__sdfrbp_2 -dont_use sky130_fd_sc_hd__sdfrtn_1 -dont_use sky130_fd_sc_hd__sdfrtp_1 -dont_use sky130_fd_sc_hd__sdfrtp_2 -dont_use sky130_fd_sc_hd__sdfrtp_4 -dont_use sky130_fd_sc_hd__sdfsbp_1 -dont_use sky130_fd_sc_hd__sdfsbp_2 -dont_use sky130_fd_sc_hd__sdfstp_1 -dont_use sky130_fd_sc_hd__sdfstp_2 -dont_use sky130_fd_sc_hd__sdfstp_4 -dont_use sky130_fd_sc_hd__sdfxbp_1 -dont_use sky130_fd_sc_hd__sdfxbp_2 -dont_use sky130_fd_sc_hd__sdfxtp_1 -dont_use sky130_fd_sc_hd__sdfxtp_2 -dont_use sky130_fd_sc_hd__sdfxtp_4 -dont_use sky130_fd_sc_hd__sdlclkp_1 -dont_use sky130_fd_sc_hd__sdlclkp_2 -dont_use sky130_fd_sc_hd__sdlclkp_4 -dont_use sky130_fd_sc_hd__sedfxbp_1 -dont_use sky130_fd_sc_hd__sedfxbp_2 -dont_use sky130_fd_sc_hd__sedfxtp_1 -dont_use sky130_fd_sc_hd__sedfxtp_2 -dont_use sky130_fd_sc_hd__sedfxtp_4 -dont_use sky130_fd_sc_hd__xnor2_1 -dont_use sky130_fd_sc_hd__xnor3_1 -dont_use sky130_fd_sc_hd__xnor3_2 -dont_use sky130_fd_sc_hd__xnor3_4 -dont_use sky130_fd_sc_hd__xor2_1 -dont_use sky130_fd_sc_hd__xor3_1 -dont_use sky130_fd_sc_hd__xor3_2 -dont_use sky130_fd_sc_hd__xor3_4
+clean
+check -assert
+select -assert-none t:$*
+select *
+stat -liberty "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+
+write_verilog -noattr -noexpr build/pipelined_multiplier/m0/sky130_restricted/w16.v
+write_json build/pipelined_multiplier/m0/sky130_restricted/w16.json
+
+===== scripts/pipelined_multiplier/equiv_normalized_w16.ys =====
+# Gold: elaborate and synthesize RTL to generic logic.
+read_verilog -sv rtl/common/pipelined_multiplier.sv
+chparam -set DATA_WIDTH 16 pipelined_multiplier
+synth -top pipelined_multiplier
+dffunmap
+techmap
+opt
+check -assert
+design -stash gold
+
+# Gate: load functional Liberty models, not blackbox declarations.
+read_liberty -ignore_miss_func "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib"
+read_verilog "build/pipelined_multiplier/m0/sky130_restricted/w16.v"
+hierarchy -check -top pipelined_multiplier
+proc
+flatten
+opt
+dffunmap
+techmap
+opt
+check -assert
+select -assert-none t:sky130*
+select *
+design -stash gate
+
+# Compare the complete generic implementations.
+design -reset
+design -copy-from gold -as gold pipelined_multiplier
+design -copy-from gate -as gate pipelined_multiplier
+equiv_make gold gate equiv
+hierarchy -check -top equiv
+
+equiv_struct
+equiv_simple -seq 2
+equiv_induct -seq 4
+equiv_status -assert
+
+===== formal/pipelined_multiplier/mapped_equiv_invariants.sv =====
+`default_nettype none
+
+module mapped_equiv_smt #(
+    parameter integer DATA_WIDTH = 8
+) (
+    input wire clk,
+    input wire rst_n,
+    input wire in_valid,
+    input wire [DATA_WIDTH-1:0] a,
+    input wire [DATA_WIDTH-1:0] b
+);
+    wire gold_valid, gate_valid;
+    wire [2*DATA_WIDTH-1:0] gold_product, gate_product;
+
+    // Both modules are prepared at the selected width in the .sby script.
+    gold reference_design (
+        .clk(clk), .rst_n(rst_n), .in_valid(in_valid),
+        .a(a), .b(b), .out_valid(gold_valid), .product(gold_product),
+        .partial_valid_q(gold_partial_valid),
+        .partial_low_q(gold_low),
+        .partial_high_q(gold_high)
+    );
+
+    gate mapped_design (
+        .clk(clk), .rst_n(rst_n), .in_valid(in_valid),
+        .a(a), .b(b), .out_valid(gate_valid), .product(gate_product),
+        .partial_valid_q(gate_partial_valid),
+        .partial_low_q(gate_low),
+        .partial_high_q(gate_high)
+    );
+
+    wire gold_partial_valid, gate_partial_valid;
+    wire [2*DATA_WIDTH-1:0] gold_low, gold_high;
+    wire [2*DATA_WIDTH-1:0] gate_low, gate_high;
+
+    reg initialized = 0;
+
+    always @(posedge clk) begin
+        if (!initialized)
+            assume (!rst_n);
+
+        if (initialized) begin
+            assert (gold_partial_valid == gate_partial_valid);
+            if (gold_partial_valid) begin
+                assert (gold_low == gate_low);
+                assert (gold_high == gate_high);
+            end
+            assert (gold_valid == gate_valid);
+            if (gold_valid)
+                assert (gold_product == gate_product);
+        end
+
+        initialized <= 1;
+    end
+endmodule
+
+`default_nettype wire
+
+===== formal/pipelined_multiplier/mapped_equiv_invariants_w16.sby =====
+[options]
+mode prove
+depth 4
+timeout 120
+
+[engines]
+smtbmc z3
+
+[script]
+read_verilog -formal -sv pipelined_multiplier.sv
+chparam -set DATA_WIDTH 16 pipelined_multiplier
+rename pipelined_multiplier gold
+expose gold/w:partial_valid_q gold/w:partial_low_q gold/w:partial_high_q
+
+read_liberty -ignore_miss_func cells.lib
+read_verilog mapped.v
+rename pipelined_multiplier gate
+expose gate/w:partial_valid_q gate/w:partial_low_q gate/w:partial_high_q
+
+read_verilog -formal -sv mapped_equiv_invariants.sv
+chparam -set DATA_WIDTH 16 mapped_equiv_smt
+prep -top mapped_equiv_smt -flatten
+select -assert-none t:sky130*
+select *
+check -assert
+
+[files]
+pipelined_multiplier.sv /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/pipelined_multiplier.sv
+mapped.v /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/build/pipelined_multiplier/m0/sky130_restricted/w16.v
+mapped_equiv_invariants.sv /home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/pipelined_multiplier/mapped_equiv_invariants.sv
+cells.lib /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib

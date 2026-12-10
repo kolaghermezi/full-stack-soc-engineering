@@ -1,0 +1,81 @@
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/pipelined_multiplier/m0/equivalence/eqy_w16/strategies/pipelined_multiplier.partial_high_q.9/pdr/pipelined_multiplier.partial_high_q.9'.
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] engine_0: abc pdr
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] base: starting process "cd pipelined_multiplier.partial_high_q.9/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] base: Warning: Unhandled cell __po_partial_high_q[9]__assert ($scopeinfo) during maybe-x marking
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] base: Warning: Unhandled cell gate ($scopeinfo) during maybe-x marking
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] base: Warning: Unhandled cell gold ($scopeinfo) during maybe-x marking
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] base: finished (returncode=0)
+SBY 13:52:40 [pipelined_multiplier.partial_high_q.9] prep: starting process "cd pipelined_multiplier.partial_high_q.9/model; yosys -ql design_prep.log design_prep.ys"
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] prep: finished (returncode=0)
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] aig: starting process "cd pipelined_multiplier.partial_high_q.9/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] aig: finished (returncode=0)
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: starting process "cd pipelined_multiplier.partial_high_q.9; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 119. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 1                                                                 1     2      0.21 sec  T/O =  0  PRV =  0
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: Timing out on output 0 in frame 1 (retrying in next anytime pass).
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 1                                                                 0     2      0.21 sec  T/O =  1  PRV =  0
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~1                                                             0     2      0.21 sec  T/O =  1  PRV =  0
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: All outputs solved or timed out in frame 2.
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: Starting new anytime pass, reusing clauses.
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               1     0      0.20 sec  T/O =  0  PRV =  0
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: Timing out on output 0 in frame 1 (retrying in next anytime pass).
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               0     0      0.20 sec  T/O =  1  PRV =  0
+SBY 13:52:41 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~1                                                             0     0      0.20 sec  T/O =  1  PRV =  0
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: All outputs solved or timed out in frame 2.
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: Starting new anytime pass, reusing clauses.
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               1     0      0.40 sec  T/O =  0  PRV =  0
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: Timing out on output 0 in frame 1 (retrying in next anytime pass).
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               0     0      0.40 sec  T/O =  1  PRV =  0
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~1                                                             0     0      0.40 sec  T/O =  1  PRV =  0
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: All outputs solved or timed out in frame 2.
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: Starting new anytime pass, reusing clauses.
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               1     0      0.81 sec  T/O =  0  PRV =  0
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: Timing out on output 0 in frame 1 (retrying in next anytime pass).
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               0     0      0.81 sec  T/O =  1  PRV =  0
+SBY 13:52:42 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~1                                                             0     0      0.81 sec  T/O =  1  PRV =  0
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: All outputs solved or timed out in frame 2.
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: Starting new anytime pass, reusing clauses.
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               1     0      1.60 sec  T/O =  0  PRV =  0
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: Timing out on output 0 in frame 1 (retrying in next anytime pass).
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               0     0      1.60 sec  T/O =  1  PRV =  0
+SBY 13:52:44 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~1                                                             0     0      1.60 sec  T/O =  1  PRV =  0
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: All outputs solved or timed out in frame 2.
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: Starting new anytime pass, reusing clauses.
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               1     0      3.20 sec  T/O =  0  PRV =  0
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: Timing out on output 0 in frame 1 (retrying in next anytime pass).
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 0 ~1                                                               0     0      3.20 sec  T/O =  1  PRV =  0
+SBY 13:52:47 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~1                                                             0     0      3.20 sec  T/O =  1  PRV =  0
+SBY 13:52:53 [pipelined_multiplier.partial_high_q.9] engine_0: All outputs solved or timed out in frame 2.
+SBY 13:52:53 [pipelined_multiplier.partial_high_q.9] engine_0: Starting new anytime pass, reusing clauses.
+SBY 13:52:53 [pipelined_multiplier.partial_high_q.9] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 13:52:53 [pipelined_multiplier.partial_high_q.9] engine_0: 1 : 0 3 ~1                                                               1     4      5.97 sec  T/O =  0  PRV =  0
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Proved output 0 in frame 1.
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: 2 : 0 0 0 ~4                                                             0     4     10.25 sec  T/O =  0  PRV =  1
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Block =   10  Oblig =    10  Clause =     4  Call =    36 (sat=47.2%)  Cex =   0  Start =   0
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: SAT solving =     5.97 sec ( 35.73 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: unsat     =     5.96 sec ( 35.69 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: sat       =     0.01 sec (  0.03 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Generalize  =     5.97 sec ( 35.73 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Push clause =     0.00 sec (  0.00 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Ternary sim =     0.00 sec (  0.00 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: CNF compute =     0.00 sec (  0.01 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: TOTAL       =    16.71 sec (100.00 %)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Property proved.  Time =    16.71 sec
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Counter-example is not available.
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: finished (returncode=0)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] engine_0: Status returned by engine: PASS
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:17 (17)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:17 (17)
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] summary: engine_0 (abc pdr) returned PASS
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] summary: engine_0 did not produce any traces
+SBY 13:52:58 [pipelined_multiplier.partial_high_q.9] DONE (PASS, rc=0)

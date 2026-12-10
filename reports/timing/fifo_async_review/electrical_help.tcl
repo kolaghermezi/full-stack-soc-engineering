@@ -1,0 +1,2 @@
+help report_check_types
+exit

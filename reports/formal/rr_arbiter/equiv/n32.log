@@ -1,0 +1,42 @@
+SBY 10:11:52 [formal/rr_arbiter/equiv/n32] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/equiv/n32'.
+SBY 10:11:52 [formal/rr_arbiter/equiv/n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/archive/rr_arbiter/rr_arbiter_c0.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/equiv/n32/src/rr_arbiter_c0.sv'.
+SBY 10:11:52 [formal/rr_arbiter/equiv/n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/rr_arbiter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/equiv/n32/src/rr_arbiter.sv'.
+SBY 10:11:52 [formal/rr_arbiter/equiv/n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/equiv/rr_equiv.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/equiv/n32/src/rr_equiv.sv'.
+SBY 10:11:53 [formal/rr_arbiter/equiv/n32] engine_0: abc pdr
+SBY 10:11:53 [formal/rr_arbiter/equiv/n32] base: starting process "cd formal/rr_arbiter/equiv/n32/src; yosys -ql ../model/design.log ../model/design.ys"
+SBY 10:11:53 [formal/rr_arbiter/equiv/n32] base: finished (returncode=0)
+SBY 10:11:53 [formal/rr_arbiter/equiv/n32] prep: starting process "cd formal/rr_arbiter/equiv/n32/model; yosys -ql design_prep.log design_prep.ys"
+SBY 10:11:53 [formal/rr_arbiter/equiv/n32] prep: finished (returncode=0)
+SBY 10:11:53 [formal/rr_arbiter/equiv/n32] aig: starting process "cd formal/rr_arbiter/equiv/n32/model; yosys -ql design_aiger.log design_aiger.ys"
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] aig: finished (returncode=0)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: starting process "cd formal/rr_arbiter/equiv/n32; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'"
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 139. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: 1 : 0 1                                                                 1     1      0.01 sec  T/O =  0  PRV =  0
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: 2 : 0 11 8                                                              9    16      0.03 sec  T/O =  0  PRV =  0
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Proved output 1 in frame 2.
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: 3 : 0 11 12 8 ~2                                                         7    16      0.13 sec  T/O =  0  PRV =  1
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: 4 : 0 11 0 0 11 ~2                                                       0    16      0.19 sec  T/O =  0  PRV =  1
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Proved output 0 in frame 562120528 (converged).
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Block =    4  Oblig =    56  Clause =    33  Call =   302 (sat=46.0%)  Cex =   0  Start =   0
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: SAT solving =     0.16 sec ( 82.34 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: unsat     =     0.14 sec ( 69.11 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: sat       =     0.03 sec ( 13.24 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Generalize  =     0.10 sec ( 49.86 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Push clause =     0.06 sec ( 28.27 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Ternary sim =     0.00 sec (  2.30 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: CNF compute =     0.00 sec (  0.91 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: TOTAL       =     0.20 sec (100.00 %)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Property proved.  Time =     0.20 sec
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Counter-example is not available.
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: finished (returncode=0)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] engine_0: Status returned by engine: PASS
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:01 (1)
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] summary: engine_0 (abc pdr) returned PASS
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] summary: engine_0 did not produce any traces
+SBY 10:11:54 [formal/rr_arbiter/equiv/n32] DONE (PASS, rc=0)

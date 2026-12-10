@@ -1,0 +1,66 @@
+
+-- Running command `
+    read_liberty -lib -ignore_miss_func /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+    read_verilog build/skid_buffer/sky130_fanout_repair_v2/skid_w128_c0.v
+    hierarchy -check -top skid_buffer
+    check -assert
+    stat -liberty /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+  ' --
+
+1. Executing Liberty frontend: /home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib
+Imported 428 cell types from liberty file.
+
+2. Executing Verilog-2005 frontend: build/skid_buffer/sky130_fanout_repair_v2/skid_w128_c0.v
+Parsing Verilog input from `build/skid_buffer/sky130_fanout_repair_v2/skid_w128_c0.v' to AST representation.
+Generating RTLIL representation for module `\skid_buffer'.
+Successfully finished Verilog frontend.
+
+3. Executing HIERARCHY pass (managing design hierarchy).
+
+3.1. Analyzing design hierarchy..
+Top module:  \skid_buffer
+
+3.2. Analyzing design hierarchy..
+Top module:  \skid_buffer
+Removed 0 unused modules.
+
+4. Executing CHECK pass (checking for obvious problems).
+Checking module skid_buffer...
+Found and reported 0 problems.
+
+5. Printing statistics.
+
+=== skid_buffer ===
+
+   Number of wires:                183
+   Number of wire bits:            692
+   Number of public wires:         183
+   Number of public wire bits:     692
+   Number of ports:                  8
+   Number of port bits:            262
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                432
+     sky130_fd_sc_hd__a41o_1         1
+     sky130_fd_sc_hd__and2_1         1
+     sky130_fd_sc_hd__and3_2         1
+     sky130_fd_sc_hd__and3b_1        1
+     sky130_fd_sc_hd__buf_1         16
+     sky130_fd_sc_hd__buf_4         16
+     sky130_fd_sc_hd__dfxtp_1        2
+     sky130_fd_sc_hd__edfxtp_1     256
+     sky130_fd_sc_hd__inv_1          2
+     sky130_fd_sc_hd__maj3_1         1
+     sky130_fd_sc_hd__mux2_2       128
+     sky130_fd_sc_hd__nand3_1        1
+     sky130_fd_sc_hd__nand3b_1       1
+     sky130_fd_sc_hd__nor2b_1        1
+     sky130_fd_sc_hd__o211a_1        1
+     sky130_fd_sc_hd__o211ai_1       1
+     sky130_fd_sc_hd__o21a_1         1
+     sky130_fd_sc_hd__xnor3_1        1
+
+   Chip area for module '\skid_buffer': 9465.328000
+     of which used for sequential elements: 7727.411200 (81.64%)
+

@@ -1,0 +1,18 @@
+[options]
+mode cover
+multiclock on
+timeout 180
+depth 40
+
+[engines]
+smtbmc --unroll z3
+
+[script]
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_watched_order_formal.sv
+chparam -set DATA_WIDTH 32 -set DEPTH 16 fifo_async_watched_order_formal
+prep -top fifo_async_watched_order_formal -flatten
+
+[files]
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/watched_order_32x16_ln1hnord/fifo_async.sv
+/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/watched_order_32x16_ln1hnord/fifo_async_watched_order_formal.sv

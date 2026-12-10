@@ -1,0 +1,29 @@
+{
+  "ownership_proof": "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/ordering_ownership_init_sg2thzso/proof",
+  "ownership_status": [
+    "PASS",
+    "0",
+    "2"
+  ],
+  "ownership_lemmas": [
+    "assert(!ord_watched || ord_init);",
+    "assert(ord_tail!=0);",
+    "assert(ord_tail<=ord_occupancy);",
+    "assert(wr_ptr_bin[ADDR_WIDTH-1:0]!=ord_tag[ADDR_WIDTH-1:0]);"
+  ],
+  "occupancy_dependency": {
+    "occupancy_proof": "/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/reports/formal/fifo_async_review/occupancy_32x16_dmalc665/prove",
+    "status": [
+      "PASS",
+      "0",
+      "74"
+    ],
+    "original_rtl_sha256": "86b1f47ec02c98be816bdd6f9fd5535154984feeb1b669d302c58f9d27fd3a99",
+    "established_lemmas": [
+      "assert(ord_occupancy<=ord_depth);",
+      "assert(ord_occupancy<ord_depth);",
+      "assert(ord_occupancy!=0);"
+    ]
+  },
+  "original_rtl_sha256": "86b1f47ec02c98be816bdd6f9fd5535154984feeb1b669d302c58f9d27fd3a99"
+}
