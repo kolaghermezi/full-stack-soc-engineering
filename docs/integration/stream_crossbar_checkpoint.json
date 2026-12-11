@@ -1,0 +1,68 @@
+{
+  "repository": "kolaghermezi/full-stack-soc-engineering",
+  "branch": "main",
+  "scope": "Stream crossbar and registered reference subsystem checkpoint",
+  "validation_records": {
+    "simulation": "docs/integration/stream_crossbar_system_validation.json",
+    "generic_synthesis": "docs/integration/stream_crossbar_system_synthesis_validation.json",
+    "mapping": "docs/integration/stream_crossbar_system_mapping_validation.json",
+    "equivalence": "docs/integration/stream_crossbar_system_equivalence_validation.json"
+  },
+  "standalone_evidence": {
+    "standalone_safety_cover": {
+      "saved_record": "docs/integration/stream_crossbar_evidence/standalone_safety_cover.json",
+      "sha256": "396585541a3323dc1b415b493f35bd273aae2725013a0a0024fa9dc449af4252"
+    },
+    "standalone_fairness": {
+      "saved_record": "docs/integration/stream_crossbar_evidence/standalone_fairness.json",
+      "sha256": "d94b7a92fadbd2fac486cb92dbdb695e4cc71a9b7669548c889d2f5a9a8235fd"
+    },
+    "standalone_simulation": {
+      "saved_record": "docs/integration/stream_crossbar_evidence/standalone_simulation.json",
+      "sha256": "bb7e661855503ef9dd21be2fe6f9c2fc8bda5c59fa3c4394f8acc25de5975f0a"
+    },
+    "standalone_extracted_pvt": {
+      "saved_record": "docs/integration/stream_crossbar_evidence/standalone_extracted_pvt.json",
+      "sha256": "e68619987fbb24bbd7580076c431cd72bda4ecfb6bafc02d7ccbc92d7280b9b8"
+    },
+    "standalone_pulse_checks": {
+      "saved_record": "docs/integration/stream_crossbar_evidence/standalone_pulse_checks.json",
+      "sha256": "2e86dff92f81de4b62ea8656adcaa7d5a95ce774b996d5ac3da3f873595e21a3"
+    },
+    "standalone_interface_budget": {
+      "saved_record": "docs/integration/stream_crossbar_evidence/standalone_interface_budget.json",
+      "sha256": "61393cb60dada4cd0cf7968ce5c2cde28bd619534509348dc5576f45232d2b18"
+    }
+  },
+  "file_hashes": {
+    "docs/integration/stream_crossbar_checkpoint.md": "f962e246da5a3260a9a5b620aed2747305c04fd4e544fdb472890c558faba0d7",
+    "docs/integration/stream_crossbar_evidence/standalone_extracted_pvt.json": "e68619987fbb24bbd7580076c431cd72bda4ecfb6bafc02d7ccbc92d7280b9b8",
+    "docs/integration/stream_crossbar_evidence/standalone_fairness.json": "d94b7a92fadbd2fac486cb92dbdb695e4cc71a9b7669548c889d2f5a9a8235fd",
+    "docs/integration/stream_crossbar_evidence/standalone_interface_budget.json": "61393cb60dada4cd0cf7968ce5c2cde28bd619534509348dc5576f45232d2b18",
+    "docs/integration/stream_crossbar_evidence/standalone_pulse_checks.json": "2e86dff92f81de4b62ea8656adcaa7d5a95ce774b996d5ac3da3f873595e21a3",
+    "docs/integration/stream_crossbar_evidence/standalone_safety_cover.json": "396585541a3323dc1b415b493f35bd273aae2725013a0a0024fa9dc449af4252",
+    "docs/integration/stream_crossbar_evidence/standalone_simulation.json": "bb7e661855503ef9dd21be2fe6f9c2fc8bda5c59fa3c4394f8acc25de5975f0a",
+    "docs/integration/stream_crossbar_system.md": "2a59c4b7139a4117eb6c873ef377c22590dd894f56f66f345ee56c61fe1a2f34",
+    "docs/integration/stream_crossbar_system_equivalence_validation.json": "be85d1bab665d4bd79e0e7940842ea4cc6090e8b6e9c943d9c3691fd12abac10",
+    "docs/integration/stream_crossbar_system_mapping_validation.json": "4c032e8a4c597df3a932a6b358091304ec358a533e2fe90f600376dd304c452d",
+    "docs/integration/stream_crossbar_system_synthesis_validation.json": "6d61d942045fe3111b777c910637f802ea20c1ab45715d55fa15bf1c6cfe1480",
+    "docs/integration/stream_crossbar_system_validation.json": "14c4bf638e5c16b7183ff350ac89cd48da474e9083e226c84f23c7088cfb3862",
+    "formal/stream_crossbar/stream_crossbar_fairness_formal.sv": "0614abeb64a2edcef9a7b7be5f34327b563a35432baee3571807ae1467f1cbca",
+    "formal/stream_crossbar/stream_crossbar_formal.sv": "495502f3ed330cdc0a9d887c72c0e54a4cbddfd4559cc5fa98f47fe6058bb85d",
+    "reports/integration/stream_crossbar/.gitignore": "a69a5328ff4cc55d91c71301b80440a85436000edd5ce374e9f3f1ca5b75c101",
+    "rtl/common/register_slice.sv": "542c36aca702df21622a7ad5d1b946d35742422d6bbd972375c44f31549a30be",
+    "rtl/common/stream_crossbar.sv": "aa1954288655564889529736f4097541891eae14d7c674890424f90291079af1",
+    "rtl/integration/stream_crossbar_system.sv": "d8fa63b96079e6c333865455e5216790c033d674a2736bcefece7588d0e3680a",
+    "scripts/formal/stream_crossbar/run_fairness.py": "9ee42ec5ba23c117fb2b400d6ef6ef19974bb60c9598a4d2ab52568276f7dac6",
+    "scripts/integration/stream_crossbar/equivalence.py": "2701cbcc55b3bfcff68d77e5c2fd4f5cb220b9e12b8df95f7ac459e19eb8d5fa",
+    "scripts/integration/stream_crossbar/map.py": "de804cc80811acc7ba5cf090b1cd11d16807431fbf0bf0ef6ea2f1741f91760b",
+    "scripts/integration/stream_crossbar/run.py": "d1241daa58e7cb6da2511a39a7563915ce53ba0524e9f8feb4ea4bc1784031cd",
+    "scripts/integration/stream_crossbar/synth.py": "40d65ca56a79c60d01ccd3c28703d89e42f1900e651c9092bf7e43d45bc713b1",
+    "tb/integration/tb_stream_crossbar_system.sv": "5a64307be5218d38c569ee2c5156bd70e18f86530f47ae76c9594f954d272eb9",
+    "tb/stream_crossbar/tb_stream_crossbar.sv": "428061c4cc2c9856e0d17dd1fc00f52974d7f9a729b4cd7ae39edc59c4974ec9"
+  },
+  "subsystem_physical_qualification": false,
+  "subsystem_ppa_complete": false,
+  "full_soc_acceptance": false,
+  "physical_signoff": false
+}

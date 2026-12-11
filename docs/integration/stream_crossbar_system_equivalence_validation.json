@@ -1,0 +1,192 @@
+{
+  "scope": "Reset-aware RTL-to-mapped interface equivalence",
+  "reset_contract": "Initial sampled active-low reset",
+  "comparison": "Ready and valid always outside reset; payload whenever corresponding output valid is asserted",
+  "environment_assumptions": [
+    "Reset asserted on the initial sampled clock edge"
+  ],
+  "tool": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "input_hashes": {
+    "rtl/common/register_slice.sv": "542c36aca702df21622a7ad5d1b946d35742422d6bbd972375c44f31549a30be",
+    "rtl/common/stream_crossbar.sv": "aa1954288655564889529736f4097541891eae14d7c674890424f90291079af1",
+    "rtl/integration/stream_crossbar_system.sv": "d8fa63b96079e6c333865455e5216790c033d674a2736bcefece7588d0e3680a"
+  },
+  "liberty": {
+    "path": "/home/mcjesus_abernathy/.ciel/ciel/sky130/versions/0fe599b2afb6708d281543108caf8310912f54af/sky130A/libs.ref/sky130_fd_sc_hd/lib/sky130_fd_sc_hd__tt_025C_1v80.lib",
+    "sha256": "8e78e14442062dba34d414fca6490b2f6b96038d4510d1438ca44fee31487135"
+  },
+  "jobs": [
+    {
+      "case": "i2_o2_w32",
+      "preparation_exit": 0,
+      "jobs": [
+        {
+          "mode": "prove",
+          "engine": "abc pdr",
+          "exit": 0,
+          "status": "PASS 0 4",
+          "assertion_cells": 4,
+          "cover_traces": 0,
+          "passed": true
+        },
+        {
+          "mode": "cover",
+          "engine": "smtbmc --unroll z3",
+          "exit": 0,
+          "status": "PASS 0 1",
+          "assertion_cells": 4,
+          "cover_traces": 1,
+          "passed": true
+        }
+      ],
+      "problems": [],
+      "changed_snapshots": [],
+      "mapped_verilog_sha256": "7c5cc747700fc9c2db940bdd7a35525cf155ede87d8e90afa5056b04078fbe21",
+      "passed": true
+    },
+    {
+      "case": "i2_o3_w16",
+      "preparation_exit": 0,
+      "jobs": [
+        {
+          "mode": "prove",
+          "engine": "abc pdr",
+          "exit": 0,
+          "status": "PASS 0 3",
+          "assertion_cells": 5,
+          "cover_traces": 0,
+          "passed": true
+        },
+        {
+          "mode": "cover",
+          "engine": "smtbmc --unroll z3",
+          "exit": 0,
+          "status": "PASS 0 2",
+          "assertion_cells": 5,
+          "cover_traces": 2,
+          "passed": true
+        }
+      ],
+      "problems": [],
+      "changed_snapshots": [],
+      "mapped_verilog_sha256": "6d2fb3df2fc5e0d58592980ee96e15ea6a53c09933dbc962c5126fe1f29648ba",
+      "passed": true
+    },
+    {
+      "case": "i3_o2_w32",
+      "preparation_exit": 0,
+      "jobs": [
+        {
+          "mode": "prove",
+          "engine": "abc pdr",
+          "exit": 0,
+          "status": "PASS 0 5",
+          "assertion_cells": 4,
+          "cover_traces": 0,
+          "passed": true
+        },
+        {
+          "mode": "cover",
+          "engine": "smtbmc --unroll z3",
+          "exit": 0,
+          "status": "PASS 0 3",
+          "assertion_cells": 4,
+          "cover_traces": 1,
+          "passed": true
+        }
+      ],
+      "problems": [],
+      "changed_snapshots": [],
+      "mapped_verilog_sha256": "8afa9a78bd149f269996e7b94982605237ec398aba27f0dac1a2456cc9f3f7be",
+      "passed": true
+    },
+    {
+      "case": "i4_o4_w32",
+      "preparation_exit": 0,
+      "jobs": [
+        {
+          "mode": "prove",
+          "engine": "abc pdr",
+          "exit": 0,
+          "status": "PASS 0 21",
+          "assertion_cells": 6,
+          "cover_traces": 0,
+          "passed": true
+        },
+        {
+          "mode": "cover",
+          "engine": "smtbmc --unroll z3",
+          "exit": 0,
+          "status": "PASS 0 10",
+          "assertion_cells": 6,
+          "cover_traces": 2,
+          "passed": true
+        }
+      ],
+      "problems": [],
+      "changed_snapshots": [],
+      "mapped_verilog_sha256": "55ece148fd4ce8390790b864153e5f9341d4d4863640cca2c14ac0f128222426",
+      "passed": true
+    },
+    {
+      "case": "i4_o1_w8",
+      "preparation_exit": 0,
+      "jobs": [
+        {
+          "mode": "prove",
+          "engine": "abc pdr",
+          "exit": 0,
+          "status": "PASS 0 2",
+          "assertion_cells": 3,
+          "cover_traces": 0,
+          "passed": true
+        },
+        {
+          "mode": "cover",
+          "engine": "smtbmc --unroll z3",
+          "exit": 0,
+          "status": "PASS 0 1",
+          "assertion_cells": 3,
+          "cover_traces": 1,
+          "passed": true
+        }
+      ],
+      "problems": [],
+      "changed_snapshots": [],
+      "mapped_verilog_sha256": "3d48c7d179f19da99ff01dbe3333bc5aff2e5b44e208f6a15cc37afbe0d88a11",
+      "passed": true
+    },
+    {
+      "case": "i1_o1_w1",
+      "preparation_exit": 0,
+      "jobs": [
+        {
+          "mode": "prove",
+          "engine": "abc pdr",
+          "exit": 0,
+          "status": "PASS 0 0",
+          "assertion_cells": 3,
+          "cover_traces": 0,
+          "passed": true
+        },
+        {
+          "mode": "cover",
+          "engine": "smtbmc --unroll z3",
+          "exit": 0,
+          "status": "PASS 0 0",
+          "assertion_cells": 3,
+          "cover_traces": 1,
+          "passed": true
+        }
+      ],
+      "problems": [],
+      "changed_snapshots": [],
+      "mapped_verilog_sha256": "5309ba66a175846098f62ff0347d727e607ff90552bd8b90d9f209aadab488d1",
+      "passed": true
+    }
+  ],
+  "changed_inputs": [],
+  "all_six_interface_equivalence_jobs_passed": true,
+  "system_timing_verified": false,
+  "physical_signoff": false
+}

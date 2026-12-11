@@ -1,0 +1,160 @@
+{
+  "scope": "Registered stream-crossbar subsystem generic synthesis",
+  "tool": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "input_hashes": {
+    "rtl/common/register_slice.sv": "542c36aca702df21622a7ad5d1b946d35742422d6bbd972375c44f31549a30be",
+    "rtl/common/stream_crossbar.sv": "aa1954288655564889529736f4097541891eae14d7c674890424f90291079af1",
+    "rtl/integration/stream_crossbar_system.sv": "d8fa63b96079e6c333865455e5216790c033d674a2736bcefece7588d0e3680a"
+  },
+  "jobs": [
+    {
+      "case": "i2_o2_w32",
+      "exit": 0,
+      "total_cells": 286,
+      "flipflop_cells": 140,
+      "cell_types": {
+        "$_ANDNOT_": 24,
+        "$_AND_": 8,
+        "$_DFFE_PP_": 66,
+        "$_MUX_": 88,
+        "$_NAND_": 1,
+        "$_NOR_": 1,
+        "$_NOT_": 11,
+        "$_ORNOT_": 2,
+        "$_OR_": 11,
+        "$_SDFFCE_PN0P_": 64,
+        "$_SDFFE_PN0N_": 2,
+        "$_SDFFE_PN0P_": 8
+      },
+      "problems": [],
+      "netlist_sha256": "74521a8d7c055af765d8da9c8be0950f557a33666685ccf3aae3d2685b28806b",
+      "passed": true
+    },
+    {
+      "case": "i2_o3_w16",
+      "exit": 0,
+      "total_cells": 285,
+      "flipflop_cells": 98,
+      "cell_types": {
+        "$_ANDNOT_": 33,
+        "$_AND_": 11,
+        "$_DFFE_PP_": 36,
+        "$_MUX_": 95,
+        "$_NAND_": 3,
+        "$_NOR_": 2,
+        "$_NOT_": 15,
+        "$_ORNOT_": 5,
+        "$_OR_": 23,
+        "$_SDFFCE_PN0P_": 48,
+        "$_SDFFE_PN0N_": 3,
+        "$_SDFFE_PN0P_": 11
+      },
+      "problems": [],
+      "netlist_sha256": "ee477afcf13eecc9f4e24a9efe9d958b17c29d82857ddc5c4c7ef4268ca16fa8",
+      "passed": true
+    },
+    {
+      "case": "i3_o2_w32",
+      "exit": 0,
+      "total_cells": 602,
+      "flipflop_cells": 178,
+      "cell_types": {
+        "$_ANDNOT_": 114,
+        "$_AND_": 12,
+        "$_DFFE_PP_": 99,
+        "$_MUX_": 180,
+        "$_NAND_": 7,
+        "$_NOR_": 12,
+        "$_NOT_": 22,
+        "$_ORNOT_": 8,
+        "$_OR_": 65,
+        "$_SDFFCE_PN0P_": 64,
+        "$_SDFFE_PN0N_": 2,
+        "$_SDFFE_PN0P_": 13,
+        "$_XNOR_": 1,
+        "$_XOR_": 3
+      },
+      "problems": [],
+      "netlist_sha256": "6412ed0366b1fea9c9c6c150708e06533bd4772fc6d11a5eaa7c1824147be90c",
+      "passed": true
+    },
+    {
+      "case": "i4_o4_w32",
+      "exit": 0,
+      "total_cells": 1288,
+      "flipflop_cells": 292,
+      "cell_types": {
+        "$_ANDNOT_": 119,
+        "$_AND_": 29,
+        "$_DFFE_PP_": 136,
+        "$_MUX_": 598,
+        "$_NAND_": 25,
+        "$_NOR_": 12,
+        "$_NOT_": 54,
+        "$_ORNOT_": 21,
+        "$_OR_": 122,
+        "$_SDFFCE_PN0P_": 128,
+        "$_SDFFE_PN0N_": 4,
+        "$_SDFFE_PN0P_": 24,
+        "$_XNOR_": 8,
+        "$_XOR_": 8
+      },
+      "problems": [],
+      "netlist_sha256": "e1b7402b706d79857ad59efde9401a7fafd64f00d77967f1453126d6098f1bab",
+      "passed": true
+    },
+    {
+      "case": "i4_o1_w8",
+      "exit": 0,
+      "total_cells": 218,
+      "flipflop_cells": 54,
+      "cell_types": {
+        "$_ANDNOT_": 35,
+        "$_AND_": 6,
+        "$_DFFE_PP_": 36,
+        "$_MUX_": 58,
+        "$_NAND_": 8,
+        "$_NOR_": 3,
+        "$_NOT_": 14,
+        "$_ORNOT_": 16,
+        "$_OR_": 20,
+        "$_SDFFCE_PN0P_": 8,
+        "$_SDFFE_PN0N_": 1,
+        "$_SDFFE_PN0P_": 9,
+        "$_XNOR_": 2,
+        "$_XOR_": 2
+      },
+      "problems": [],
+      "netlist_sha256": "29190441012cb1e05ae5ab2381a4860ebed29b490be86d189a551f7f2d434828",
+      "passed": true
+    },
+    {
+      "case": "i1_o1_w1",
+      "exit": 0,
+      "total_cells": 34,
+      "flipflop_cells": 7,
+      "cell_types": {
+        "$_ANDNOT_": 9,
+        "$_AND_": 3,
+        "$_DFFE_PP_": 2,
+        "$_NOR_": 1,
+        "$_NOT_": 4,
+        "$_ORNOT_": 4,
+        "$_OR_": 6,
+        "$_SDFFCE_PP0P_": 1,
+        "$_SDFFE_PN0N_": 2,
+        "$_SDFFE_PN0P_": 2
+      },
+      "problems": [],
+      "netlist_sha256": "06ba3cfe143127f0464d6898c6da0df0c82d8c6320a80e202c6f0cabfa017166",
+      "passed": true
+    }
+  ],
+  "changed_inputs": [],
+  "changed_snapshots": [],
+  "all_six_generic_synthesis_passed": true,
+  "mapped_synthesis_verified": false,
+  "equivalence_verified": false,
+  "system_timing_verified": false,
+  "physical_signoff": false
+}
