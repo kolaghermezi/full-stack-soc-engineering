@@ -1,0 +1,415 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: fifo_async.sv
+Parsing formal SystemVerilog input from `fifo_async.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_async'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: fifo_async_wr_gray_reg_formal.sv
+Parsing formal SystemVerilog input from `fifo_async_wr_gray_reg_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_async_wr_gray_reg_formal'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_async_wr_gray_reg_formal'.
+Generating RTLIL representation for module `\fifo_async_wr_gray_reg_formal'.
+
+3.2.1. Analyzing design hierarchy..
+Top module:  \fifo_async_wr_gray_reg_formal
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 4
+
+3.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_async'.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 4
+Generating RTLIL representation for module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+
+3.2.3. Analyzing design hierarchy..
+Top module:  \fifo_async_wr_gray_reg_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async
+
+3.2.4. Analyzing design hierarchy..
+Top module:  \fifo_async_wr_gray_reg_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async
+Removing unused module `$abstract\fifo_async_wr_gray_reg_formal'.
+Removing unused module `$abstract\fifo_async'.
+Removed 2 unused modules.
+Module fifo_async_wr_gray_reg_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.3. Executing PROC pass (convert processes to netlists).
+
+3.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$49'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$49'.
+Cleaned up 3 empty switches.
+
+3.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:715$47 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:687$45 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:671$38 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:543$31 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:519$29 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:0$25 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async.sv:0$21 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Marked 1 switch rules as full_case in process $proc$fifo_async_wr_gray_reg_formal.sv:64$2 in module fifo_async_wr_gray_reg_formal.
+Removed a total of 0 dead cases.
+
+3.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 10 redundant assignments.
+Promoted 18 assignments to connections.
+
+3.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:62$11'.
+  Set init value: \seen_write_edge = 1'0
+
+3.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~8 debug messages>
+
+3.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:715$47'.
+     1/3: $0\empty[0:0]
+     2/3: $0\rd_ptr_gray[2:0]
+     3/3: $0\rd_ptr_bin[2:0]
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:687$45'.
+     1/3: $0\full[0:0]
+     2/3: $0\wr_ptr_gray[2:0]
+     3/3: $0\wr_ptr_bin[2:0]
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:671$38'.
+     1/3: $1$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$44
+     2/3: $1$memwr$\mem$fifo_async.sv:675$12_DATA[7:0]$43
+     3/3: $1$memwr$\mem$fifo_async.sv:675$12_ADDR[1:0]$42
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$36'.
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$33'.
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:543$31'.
+     1/2: $0\wr_ptr_gray_sync2[2:0]
+     2/2: $0\wr_ptr_gray_sync1[2:0]
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:519$29'.
+     1/2: $0\rd_ptr_gray_sync2[2:0]
+     2/2: $0\rd_ptr_gray_sync1[2:0]
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$25'.
+     1/1: $1\rd_ptr_bin_next[2:0]
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$21'.
+     1/1: $1\wr_ptr_bin_next[2:0]
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$19'.
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$16'.
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$13'.
+Creating decoders for process `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:62$11'.
+Creating decoders for process `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:64$2'.
+     1/3: $1\bin_to_gray$func$fifo_async_wr_gray_reg_formal.sv:67$1.$result[2:0]$5
+     2/3: $1\bin_to_gray$func$fifo_async_wr_gray_reg_formal.sv:67$1.binary_value[2:0]$6
+     3/3: $assert$fifo_async_wr_gray_reg_formal.sv:66$9_EN
+
+3.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\empty_next' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$36'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\full_next' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$33'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\rd_ptr_bin_next' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$25'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\rd_ptr_gray_next' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$25'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\wr_ptr_bin_next' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$21'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\wr_ptr_gray_next' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$21'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\out_data' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$19'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\out_valid' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$16'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\read_fire' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$16'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\in_ready' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$13'.
+No latch inferred for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\write_fire' from process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$13'.
+
+3.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\empty' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:715$47'.
+  created $dff cell `$procdff$104' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\rd_ptr_bin' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:715$47'.
+  created $dff cell `$procdff$105' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\rd_ptr_gray' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:715$47'.
+  created $dff cell `$procdff$106' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\full' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:687$45'.
+  created $dff cell `$procdff$107' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\wr_ptr_bin' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:687$45'.
+  created $dff cell `$procdff$108' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\wr_ptr_gray' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:687$45'.
+  created $dff cell `$procdff$109' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$memwr$\mem$fifo_async.sv:675$12_ADDR' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:671$38'.
+  created $dff cell `$procdff$110' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$memwr$\mem$fifo_async.sv:675$12_DATA' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:671$38'.
+  created $dff cell `$procdff$111' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$memwr$\mem$fifo_async.sv:675$12_EN' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:671$38'.
+  created $dff cell `$procdff$112' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\wr_ptr_gray_sync1' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:543$31'.
+  created $dff cell `$procdff$113' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\wr_ptr_gray_sync2' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:543$31'.
+  created $dff cell `$procdff$114' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\rd_ptr_gray_sync1' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:519$29'.
+  created $dff cell `$procdff$115' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.\rd_ptr_gray_sync2' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:519$29'.
+  created $dff cell `$procdff$116' with positive edge clock.
+Creating register for signal `\fifo_async_wr_gray_reg_formal.\seen_write_edge' using process `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:64$2'.
+  created $dff cell `$procdff$117' with positive edge clock.
+Creating register for signal `\fifo_async_wr_gray_reg_formal.\bin_to_gray$func$fifo_async_wr_gray_reg_formal.sv:67$1.$result' using process `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:64$2'.
+  created $dff cell `$procdff$118' with positive edge clock.
+Creating register for signal `\fifo_async_wr_gray_reg_formal.\bin_to_gray$func$fifo_async_wr_gray_reg_formal.sv:67$1.binary_value' using process `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:64$2'.
+  created $dff cell `$procdff$119' with positive edge clock.
+
+3.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:715$47'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:715$47'.
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:687$45'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:687$45'.
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:671$38'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:671$38'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$36'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$33'.
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:543$31'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:543$31'.
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:519$29'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:519$29'.
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$25'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$25'.
+Found and cleaned up 1 empty switch in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$21'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$21'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$19'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$16'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$proc$fifo_async.sv:0$13'.
+Removing empty process `fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:62$11'.
+Found and cleaned up 1 empty switch in `\fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:64$2'.
+Removing empty process `fifo_async_wr_gray_reg_formal.$proc$fifo_async_wr_gray_reg_formal.sv:64$2'.
+Cleaned up 8 empty switches.
+
+3.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+<suppressed ~12 debug messages>
+Optimizing module fifo_async_wr_gray_reg_formal.
+<suppressed ~1 debug messages>
+
+3.4. Executing FUTURE pass.
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_wr_gray_reg_formal.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_wr_gray_reg_formal..
+Removed 11 unused cells and 79 unused wires.
+<suppressed ~14 debug messages>
+
+3.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async...
+Checking module fifo_async_wr_gray_reg_formal...
+Found and reported 0 problems.
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_wr_gray_reg_formal.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+Finding identical cells in module `\fifo_async_wr_gray_reg_formal'.
+Removed a total of 0 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \fifo_async_wr_gray_reg_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+    Consolidated identical input bits for $mux cell $procmux$69:
+      Old ports: A=8'00000000, B=8'11111111, Y=$0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41
+      New ports: A=1'0, B=1'1, Y=$0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0]
+      New connections: $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [7:1] = { $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] $0$memwr$\mem$fifo_async.sv:675$12_EN[7:0]$41 [0] }
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+  Optimizing cells in module \fifo_async_wr_gray_reg_formal.
+Performed a total of 1 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+Finding identical cells in module `\fifo_async_wr_gray_reg_formal'.
+Removed a total of 0 cells.
+
+3.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_wr_gray_reg_formal..
+
+3.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_wr_gray_reg_formal.
+
+3.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \fifo_async_wr_gray_reg_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~16 debug messages>
+
+3.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+  Optimizing cells in module \fifo_async_wr_gray_reg_formal.
+Performed a total of 0 changes.
+
+3.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+Finding identical cells in module `\fifo_async_wr_gray_reg_formal'.
+Removed a total of 0 cells.
+
+3.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_wr_gray_reg_formal..
+
+3.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_wr_gray_reg_formal.
+
+3.8.14. Finished OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 3) from port A of cell $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$xor$fifo_async.sv:487$24 ($xor).
+Removed top 1 bits (of 3) from port A of cell $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$xor$fifo_async.sv:509$28 ($xor).
+Removed top 1 bits (of 3) from port B of cell fifo_async_wr_gray_reg_formal.$xor$fifo_async_wr_gray_reg_formal.sv:55$8 ($xor).
+
+3.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_wr_gray_reg_formal..
+
+3.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.12. Executing OPT pass (performing simple optimizations).
+
+3.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_wr_gray_reg_formal.
+
+3.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+Finding identical cells in module `\fifo_async_wr_gray_reg_formal'.
+Removed a total of 0 cells.
+
+3.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_wr_gray_reg_formal..
+
+3.12.4. Finished fast OPT passes.
+
+3.13. Printing statistics.
+
+=== $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async ===
+
+   Number of wires:                 49
+   Number of wire bits:            131
+   Number of public wires:          33
+   Number of public wire bits:      79
+   Number of ports:                 17
+   Number of port bits:             39
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 37
+     $add                            2
+     $dff                           10
+     $eq                             2
+     $logic_and                      2
+     $logic_not                      2
+     $mem_v2                         1
+     $mux                           15
+     $not                            1
+     $xor                            2
+
+=== fifo_async_wr_gray_reg_formal ===
+
+   Number of wires:                 18
+   Number of wire bits:             38
+   Number of public wires:          15
+   Number of public wire bits:      33
+   Number of ports:                  6
+   Number of port bits:             13
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  6
+     $check                          1
+     $dff                            1
+     $eq                             1
+     $mux                            1
+     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async      1
+     $xor                            1
+
+=== design hierarchy ===
+
+   fifo_async_wr_gray_reg_formal      1
+     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async      1
+
+   Number of wires:                 67
+   Number of wire bits:            169
+   Number of public wires:          48
+   Number of public wire bits:     112
+   Number of ports:                 23
+   Number of port bits:             52
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 42
+     $add                            2
+     $check                          1
+     $dff                           11
+     $eq                             3
+     $logic_and                      2
+     $logic_not                      2
+     $mem_v2                         1
+     $mux                           16
+     $not                            1
+     $xor                            3
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async...
+Checking module fifo_async_wr_gray_reg_formal...
+Found and reported 0 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fifo_async_wr_gray_reg_formal'. Setting top module to fifo_async_wr_gray_reg_formal.
+
+4.1. Analyzing design hierarchy..
+Top module:  \fifo_async_wr_gray_reg_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async
+
+4.2. Analyzing design hierarchy..
+Top module:  \fifo_async_wr_gray_reg_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async
+Removed 0 unused modules.
+Module fifo_async_wr_gray_reg_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 47f744cfab, CPU: user 0.02s system 0.01s, MEM: 17.16 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 23% 6x opt_expr (0 sec), 18% 5x opt_clean (0 sec), ...

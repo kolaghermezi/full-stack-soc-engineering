@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-01T10:06:06" hostname="Saudado" package="rr_arbiter_n32" id="0" name="default" tests="1" errors="0" failures="0" time="6" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="default" time="6">
+</testcase>
+<system-out>SBY 10:05:59 [formal/rr_arbiter/rr_arbiter_n32] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_n32'.
+SBY 10:05:59 [formal/rr_arbiter/rr_arbiter_n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/rr_arbiter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_n32/src/rr_arbiter.sv'.
+SBY 10:05:59 [formal/rr_arbiter/rr_arbiter_n32] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_n32/src/rr_arbiter_formal.sv'.
+SBY 10:06:00 [formal/rr_arbiter/rr_arbiter_n32] engine_0: abc pdr
+SBY 10:06:00 [formal/rr_arbiter/rr_arbiter_n32] base: starting process &quot;cd formal/rr_arbiter/rr_arbiter_n32/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 10:06:00 [formal/rr_arbiter/rr_arbiter_n32] base: finished (returncode=0)
+SBY 10:06:00 [formal/rr_arbiter/rr_arbiter_n32] prep: starting process &quot;cd formal/rr_arbiter/rr_arbiter_n32/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 10:06:00 [formal/rr_arbiter/rr_arbiter_n32] prep: finished (returncode=0)
+SBY 10:06:00 [formal/rr_arbiter/rr_arbiter_n32] aig: starting process &quot;cd formal/rr_arbiter/rr_arbiter_n32/model; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] aig: finished (returncode=0)
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: starting process &quot;cd formal/rr_arbiter/rr_arbiter_n32; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'&quot;
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: ABC command line: &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;.
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 199. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Proved output 2 in frame 0 (trivial).
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 1 : 0 1                                                                 1     1      0.03 sec  T/O =  0  PRV =  1
+SBY 10:06:04 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 2 : 0 10 11                                                             8    18      0.16 sec  T/O =  0  PRV =  1
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Proved output 0 in frame 2.
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Proved output 1 in frame 2.
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Proved output 4 in frame 2.
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 3 : 0 10 13 1 ~4                                                         8    18      0.28 sec  T/O =  0  PRV =  4
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Timing out on output 3 in frame 3 (retrying in next anytime pass).
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 3 : 0 10 13 1 ~4                                                         0    18      0.28 sec  T/O =  1  PRV =  4
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 4 : 0 10 10 1 0 ~4                                                       0    18      0.32 sec  T/O =  1  PRV =  4
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: All outputs solved or timed out in frame 4.
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Starting new anytime pass, reusing clauses.
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 1 : 0 21 ~4                                                              0     0      0.13 sec  T/O =  0  PRV =  4
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 2 : 0 10 11 ~4                                                           0     0      0.13 sec  T/O =  0  PRV =  4
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 3 : 0 10 10 2 ~4                                                         2     3      0.40 sec  T/O =  0  PRV =  4
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Timing out on output 3 in frame 3 (retrying in next anytime pass).
+SBY 10:06:05 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 3 : 0 10 10 2 ~4                                                         0     3      0.40 sec  T/O =  1  PRV =  4
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 4 : 0 10 0 0 11 ~4                                                       0     3      0.98 sec  T/O =  1  PRV =  4
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: All outputs solved or timed out in frame 4.
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Starting new anytime pass, reusing clauses.
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Proved output 3 in frame 0.
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 1 : 0 6 ~15                                                              0     0      0.01 sec  T/O =  0  PRV =  5
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: 2 : 0 6 0 ~15                                                            0     0      0.01 sec  T/O =  0  PRV =  5
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: All outputs solved or timed out in frame 2.
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Block =    7  Oblig =    59  Clause =    30  Call =   350 (sat=55.4%)  Cex =   0  Start =   0
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: SAT solving =     0.97 sec ( 52.52 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: unsat     =     0.76 sec ( 40.84 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: sat       =     0.22 sec ( 11.68 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Generalize  =     0.18 sec (  9.57 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Push clause =     0.69 sec ( 37.25 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Ternary sim =     0.03 sec (  1.82 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Containment =     0.00 sec (  0.00 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: CNF compute =     0.02 sec (  0.85 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: TOTAL       =     1.85 sec (100.00 %)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Property proved.  Time =     1.85 sec
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Counter-example is not available.
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: finished (returncode=0)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] engine_0: Status returned by engine: PASS
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] summary: engine_0 (abc pdr) returned PASS
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] summary: engine_0 did not produce any traces
+SBY 10:06:06 [formal/rr_arbiter/rr_arbiter_n32] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

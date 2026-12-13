@@ -1,0 +1,17 @@
+input 0 0 advance
+input 1 0 clk
+input 2 0 req
+input 3 1 req
+input 4 0 rst_n
+init 5 0 fairness[0].missed
+init 6 1 fairness[0].missed
+init 7 0 fairness[1].missed
+init 8 1 fairness[1].missed
+init 9 0 dut.priority_ptr
+latch 7 0 f_past_valid
+latch 8 0 fairness[0].missed
+latch 9 1 fairness[0].missed
+latch 10 0 fairness[1].missed
+latch 11 1 fairness[1].missed
+latch 12 0 dut.priority_ptr
+ninitff 13

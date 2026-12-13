@@ -1,0 +1,35 @@
+ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+Warning: The last 4 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 319. MonoCNF = no. SkipGen = no. SolveAll = no.
+Proved output 10 in frame 0 (trivial).
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 7                                                                 1     9      0.01 sec  T/O =  0  PRV =  1
+Proved output 0 in frame 1.
+Proved output 1 in frame 1.
+2 : 0 3 70 ~2                                                            1    74      0.05 sec  T/O =  0  PRV =  3
+3 : 0 3 3 196 ~5                                                         1   106      0.13 sec  T/O =  0  PRV =  3
+Proved output 2 in frame 3.
+Proved output 3 in frame 3.
+Proved output 4 in frame 3.
+Proved output 6 in frame 3.
+Proved output 7 in frame 3.
+Proved output 8 in frame 3.
+Proved output 9 in frame 3.
+Timing out on output  5 in frame 4 (retrying in next anytime pass).
+4 : 0 3 3 64 192 ~73                                                     2   170      0.27 sec  T/O =  1  PRV = 10
+Proved output 5 in frame 4.
+5 : 0 3 3 0 0 13 ~265                                                    0   170      0.30 sec  T/O =  0  PRV = 11
+All outputs solved or timed out in frame 5.
+Block =  271  Oblig =   399  Clause =   335  Call =  2559 (sat=65.5%)  Cex =   0  Start =   6
+SAT solving =     0.19 sec ( 60.84 %)
+unsat     =     0.01 sec (  4.71 %)
+sat       =     0.17 sec ( 56.13 %)
+Generalize  =     0.16 sec ( 52.60 %)
+Push clause =     0.02 sec (  5.00 %)
+Ternary sim =     0.02 sec (  6.41 %)
+Containment =     0.00 sec (  0.15 %)
+CNF compute =     0.01 sec (  2.02 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     0.31 sec (100.00 %)
+Property proved.  Time =     0.31 sec
+Counter-example is not available.

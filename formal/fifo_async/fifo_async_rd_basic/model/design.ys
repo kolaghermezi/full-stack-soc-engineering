@@ -1,0 +1,9 @@
+# running in formal/fifo_async/fifo_async_rd_basic/src/
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_rd_basic_formal.sv
+prep -top fifo_async_rd_basic_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

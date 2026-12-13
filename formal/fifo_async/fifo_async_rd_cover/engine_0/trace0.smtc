@@ -1,0 +1,63 @@
+initial
+assume (= [$auto$async2sync.cc:110:execute$138] true)
+assume (= [dut.empty] true)
+assume (= [dut.full] false)
+assume (= [dut.rd_ptr_bin] #b000)
+assume (= [dut.rd_ptr_gray] #b000)
+assume (= [dut.rd_ptr_gray_sync1] #b000)
+assume (= [dut.rd_ptr_gray_sync2] #b000)
+assume (= [dut.wr_ptr_bin] #b100)
+assume (= [dut.wr_ptr_gray] #b110)
+assume (= [dut.wr_ptr_gray_sync1] #b110)
+assume (= [dut.wr_ptr_gray_sync2] #b110)
+assume (= [initialized] false)
+assume (= [reads_seen] #b000)
+assume (= [writes_seen] #b000)
+assume (= (select [dut.mem] #b00) #x00)
+assume (= (select [dut.mem] #b01) #x00)
+assume (= (select [dut.mem] #b10) #x00)
+assume (= (select [dut.mem] #b11) #x00)
+
+state 0
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 1
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 2
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 3
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 4
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 5
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 6
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 7
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 8
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 9
+assume (= [clk] false)
+assume (= [in_data] #x00)
+
+state 10
+assume (= [clk] false)
+assume (= [in_data] #x00)

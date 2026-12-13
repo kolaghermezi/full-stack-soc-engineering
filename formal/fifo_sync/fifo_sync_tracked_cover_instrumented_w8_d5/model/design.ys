@@ -1,0 +1,9 @@
+# running in formal/fifo_sync/fifo_sync_tracked_cover_instrumented_w8_d5/src/
+read -formal -sv fifo_sync_instrumented.sv
+read -formal -sv fifo_sync_tracked_formal_instrumented_w8_d5.sv
+prep -top fifo_sync_tracked_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

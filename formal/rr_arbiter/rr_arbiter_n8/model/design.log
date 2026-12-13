@@ -1,0 +1,558 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: rr_arbiter.sv
+Parsing formal SystemVerilog input from `rr_arbiter.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_arbiter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rr_arbiter_formal.sv
+Parsing formal SystemVerilog input from `rr_arbiter_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_arbiter_formal'.
+Successfully finished Verilog frontend.
+Parameter \NUM_REQ = 8
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter_formal'.
+Parameter \NUM_REQ = 8
+Generating RTLIL representation for module `$paramod\rr_arbiter_formal\NUM_REQ=32'00000000000000000000000000001000'.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter_formal'.
+Generating RTLIL representation for module `\rr_arbiter_formal'.
+
+4.2.1. Analyzing design hierarchy..
+Top module:  \rr_arbiter_formal
+Parameter \NUM_REQ = 8
+
+4.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter'.
+Parameter \NUM_REQ = 8
+Generating RTLIL representation for module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000'.
+
+4.2.3. Analyzing design hierarchy..
+Top module:  \rr_arbiter_formal
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000
+
+4.2.4. Analyzing design hierarchy..
+Top module:  \rr_arbiter_formal
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000
+Removing unused module `$abstract\rr_arbiter_formal'.
+Removing unused module `$abstract\rr_arbiter'.
+Removed 2 unused modules.
+Module rr_arbiter_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.3. Executing PROC pass (convert processes to netlists).
+
+4.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$rr_arbiter.sv:95$219 in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Marked 1 switch rules as full_case in process $proc$rr_arbiter.sv:0$199 in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Marked 2 switch rules as full_case in process $proc$rr_arbiter_formal.sv:65$144 in module rr_arbiter_formal.
+Marked 16 switch rules as full_case in process $proc$rr_arbiter_formal.sv:0$102 in module rr_arbiter_formal.
+Removed a total of 0 dead cases.
+
+4.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 11 assignments to connections.
+
+4.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:24$197'.
+  Set init value: \f_past_valid = 1'0
+
+4.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~25 debug messages>
+
+4.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:95$219'.
+     1/1: $0\priority_ptr[2:0]
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$201'.
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$199'.
+     1/1: $1\grant[7:0]
+Creating decoders for process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:24$197'.
+Creating decoders for process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:65$144'.
+     1/7: $assert$rr_arbiter_formal.sv:98$195_EN
+     2/7: $assert$rr_arbiter_formal.sv:97$193_EN
+     3/7: $assert$rr_arbiter_formal.sv:94$190_EN
+     4/7: $assert$rr_arbiter_formal.sv:91$186_EN
+     5/7: $assert$rr_arbiter_formal.sv:88$152_EN
+     6/7: $assume$rr_arbiter_formal.sv:69$146_EN
+     7/7: $0\ref_ptr[2:0]
+Creating decoders for process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+     1/54: $8\ref_grant[7:0] [7]
+     2/54: $8\ref_winner[2:0]
+     3/54: $8\ref_valid[0:0]
+     4/54: $8\ref_grant[7:0] [6:0]
+     5/54: $8\reference_model.best_distance[31:0]
+     6/54: $8\reference_model.distance[31:0]
+     7/54: $7\ref_grant[7:0] [7]
+     8/54: $7\ref_grant[7:0] [5:0]
+     9/54: $7\ref_winner[2:0]
+    10/54: $7\ref_valid[0:0]
+    11/54: $7\ref_grant[7:0] [6]
+    12/54: $7\reference_model.best_distance[31:0]
+    13/54: $7\reference_model.distance[31:0]
+    14/54: $6\ref_grant[7:0] [7:6]
+    15/54: $6\ref_grant[7:0] [4:0]
+    16/54: $6\ref_winner[2:0]
+    17/54: $6\ref_valid[0:0]
+    18/54: $6\ref_grant[7:0] [5]
+    19/54: $6\reference_model.best_distance[31:0]
+    20/54: $6\reference_model.distance[31:0]
+    21/54: $5\ref_grant[7:0] [7:5]
+    22/54: $5\ref_grant[7:0] [3:0]
+    23/54: $5\ref_winner[2:0]
+    24/54: $5\ref_valid[0:0]
+    25/54: $5\ref_grant[7:0] [4]
+    26/54: $5\reference_model.best_distance[31:0]
+    27/54: $5\reference_model.distance[31:0]
+    28/54: $4\ref_grant[7:0] [7:4]
+    29/54: $4\ref_grant[7:0] [2:0]
+    30/54: $4\ref_winner[2:0]
+    31/54: $4\ref_valid[0:0]
+    32/54: $4\ref_grant[7:0] [3]
+    33/54: $4\reference_model.best_distance[31:0]
+    34/54: $4\reference_model.distance[31:0]
+    35/54: $3\ref_grant[7:0] [7:3]
+    36/54: $3\ref_grant[7:0] [1:0]
+    37/54: $3\ref_winner[2:0]
+    38/54: $3\ref_valid[0:0]
+    39/54: $3\ref_grant[7:0] [2]
+    40/54: $3\reference_model.best_distance[31:0]
+    41/54: $3\reference_model.distance[31:0]
+    42/54: $2\ref_grant[7:0] [7:2]
+    43/54: $2\ref_grant[7:0] [0]
+    44/54: $2\ref_winner[2:0]
+    45/54: $2\ref_valid[0:0]
+    46/54: $2\ref_grant[7:0] [1]
+    47/54: $2\reference_model.best_distance[31:0]
+    48/54: $2\reference_model.distance[31:0]
+    49/54: $1\ref_grant[7:0] [7:1]
+    50/54: $1\ref_winner[2:0]
+    51/54: $1\ref_valid[0:0]
+    52/54: $1\reference_model.best_distance[31:0]
+    53/54: $1\ref_grant[7:0] [0]
+    54/54: $1\reference_model.distance[31:0]
+
+4.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.\winner_idx' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$201'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$fordecl_block$2.i' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$201'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.\grant' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$199'.
+No latch inferred for signal `\rr_arbiter_formal.\ref_winner' from process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+No latch inferred for signal `\rr_arbiter_formal.\ref_grant' from process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+No latch inferred for signal `\rr_arbiter_formal.\ref_valid' from process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+No latch inferred for signal `\rr_arbiter_formal.\reference_model.distance' from process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+No latch inferred for signal `\rr_arbiter_formal.\reference_model.best_distance' from process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+No latch inferred for signal `\rr_arbiter_formal.\reference_model.$fordecl_block$4.i' from process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+
+4.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.\priority_ptr' using process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:95$219'.
+  created $dff cell `$procdff$473' with positive edge clock.
+Creating register for signal `\rr_arbiter_formal.\ref_ptr' using process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:65$144'.
+  created $dff cell `$procdff$474' with positive edge clock.
+Creating register for signal `\rr_arbiter_formal.\f_past_valid' using process `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:65$144'.
+  created $dff cell `$procdff$475' with positive edge clock.
+
+4.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:95$219'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:95$219'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$201'.
+Found and cleaned up 1 empty switch in `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$199'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$proc$rr_arbiter.sv:0$199'.
+Removing empty process `rr_arbiter_formal.$proc$rr_arbiter_formal.sv:24$197'.
+Found and cleaned up 5 empty switches in `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:65$144'.
+Removing empty process `rr_arbiter_formal.$proc$rr_arbiter_formal.sv:65$144'.
+Found and cleaned up 16 empty switches in `\rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+Removing empty process `rr_arbiter_formal.$proc$rr_arbiter_formal.sv:0$102'.
+Cleaned up 25 empty switches.
+
+4.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+<suppressed ~6 debug messages>
+Optimizing module rr_arbiter_formal.
+<suppressed ~25 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Optimizing module rr_arbiter_formal.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+Finding unused cells or wires in module \rr_arbiter_formal..
+Removed 4 unused cells and 196 unused wires.
+<suppressed ~7 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000...
+Checking module rr_arbiter_formal...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Optimizing module rr_arbiter_formal.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000'.
+Finding identical cells in module `\rr_arbiter_formal'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rr_arbiter_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~35 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+  Optimizing cells in module \rr_arbiter_formal.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000'.
+Finding identical cells in module `\rr_arbiter_formal'.
+<suppressed ~15 debug messages>
+Removed a total of 5 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+Finding unused cells or wires in module \rr_arbiter_formal..
+Removed 0 unused cells and 5 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Optimizing module rr_arbiter_formal.
+
+4.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rr_arbiter_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~32 debug messages>
+
+4.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+  Optimizing cells in module \rr_arbiter_formal.
+Performed a total of 0 changes.
+
+4.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000'.
+Finding identical cells in module `\rr_arbiter_formal'.
+Removed a total of 0 cells.
+
+4.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+Finding unused cells or wires in module \rr_arbiter_formal..
+
+4.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Optimizing module rr_arbiter_formal.
+
+4.8.14. Finished OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 2 bits (of 3) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$ternary$rr_arbiter.sv:86$205 ($mux).
+Removed top 1 bits (of 3) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$ternary$rr_arbiter.sv:86$207 ($mux).
+Removed top 2 bits (of 3) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$208 ($or).
+Removed top 1 bits (of 3) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$208 ($or).
+Removed top 1 bits (of 3) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$208 ($or).
+Removed top 1 bits (of 3) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$ternary$rr_arbiter.sv:86$209 ($mux).
+Removed top 1 bits (of 3) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$210 ($or).
+Removed top 1 bits (of 3) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$210 ($or).
+Removed top 1 bits (of 3) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$210 ($or).
+Removed top 1 bits (of 3) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$212 ($or).
+Removed top 2 bits (of 3) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$le$rr_arbiter.sv:37$224 ($le).
+Removed top 2 bits (of 3) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$le$rr_arbiter.sv:37$226 ($le).
+Removed top 1 bits (of 3) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$le$rr_arbiter.sv:37$234 ($le).
+Removed top 1 bits (of 3) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$le$rr_arbiter.sv:37$242 ($le).
+Removed top 2 bits (of 3) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$206_Y.
+Removed top 1 bits (of 3) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$208_Y.
+Removed top 1 bits (of 3) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$or$rr_arbiter.sv:85$210_Y.
+Removed top 2 bits (of 3) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$ternary$rr_arbiter.sv:86$207_Y.
+Removed top 2 bits (of 3) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.$ternary$rr_arbiter.sv:86$209_Y.
+Removed top 2 bits (of 3) from mux cell rr_arbiter_formal.$procmux$443 ($mux).
+Removed top 31 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$104 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$104 ($ge).
+Removed top 31 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$105 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$105 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$105 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$106 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$106 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$106 ($sub).
+Removed top 27 bits (of 32) from port B of cell rr_arbiter_formal.$lt$rr_arbiter_formal.sv:55$107 ($lt).
+Removed top 31 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$109 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$109 ($ge).
+Removed top 31 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$110 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$110 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$110 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$111 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$111 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$111 ($sub).
+Removed top 30 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$114 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$114 ($ge).
+Removed top 30 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$115 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$115 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$115 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$116 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$116 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$116 ($sub).
+Removed top 30 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$119 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$119 ($ge).
+Removed top 30 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$120 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$120 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$120 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$121 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$121 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$121 ($sub).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$124 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$124 ($ge).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$125 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$125 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$125 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$126 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$126 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$126 ($sub).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$129 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$129 ($ge).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$130 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$130 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$130 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$131 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$131 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$131 ($sub).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$134 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$134 ($ge).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$135 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$135 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$135 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$136 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$136 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$136 ($sub).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$139 ($ge).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$ge$rr_arbiter_formal.sv:50$139 ($ge).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$140 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$140 ($sub).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:51$140 ($sub).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$141 ($sub).
+Removed top 29 bits (of 32) from port B of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$141 ($sub).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$sub$rr_arbiter_formal.sv:53$141 ($sub).
+Removed top 31 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$156 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$156 ($add).
+Removed top 30 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$156 ($add).
+Removed top 30 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$160 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$160 ($add).
+Removed top 29 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$160 ($add).
+Removed top 29 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$164 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$164 ($add).
+Removed top 28 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$164 ($add).
+Removed top 28 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$168 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$168 ($add).
+Removed top 27 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$168 ($add).
+Removed top 27 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$172 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$172 ($add).
+Removed top 26 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$172 ($add).
+Removed top 26 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$176 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$176 ($add).
+Removed top 25 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$176 ($add).
+Removed top 25 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$180 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$180 ($add).
+Removed top 24 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$180 ($add).
+Removed top 24 bits (of 32) from port A of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:88$184 ($add).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:88$184 ($add).
+Removed top 23 bits (of 32) from port Y of cell rr_arbiter_formal.$add$rr_arbiter_formal.sv:88$184 ($add).
+Removed top 23 bits (of 32) from port A of cell rr_arbiter_formal.$le$rr_arbiter_formal.sv:88$185 ($le).
+Removed top 31 bits (of 32) from port B of cell rr_arbiter_formal.$le$rr_arbiter_formal.sv:88$185 ($le).
+Removed top 7 bits (of 8) from wire rr_arbiter_formal.$1\ref_grant[7:0].
+Removed top 6 bits (of 8) from wire rr_arbiter_formal.$2\ref_grant[7:0].
+Removed top 2 bits (of 3) from wire rr_arbiter_formal.$2\ref_winner[2:0].
+Removed top 5 bits (of 8) from wire rr_arbiter_formal.$3\ref_grant[7:0].
+Removed top 4 bits (of 8) from wire rr_arbiter_formal.$4\ref_grant[7:0].
+Removed top 1 bits (of 3) from wire rr_arbiter_formal.$4\ref_winner[2:0].
+Removed top 2 bits (of 32) from wire rr_arbiter_formal.$4\reference_model.distance[31:0].
+Removed top 2 bits (of 8) from wire rr_arbiter_formal.$6\ref_grant[7:0].
+Removed top 1 bits (of 8) from wire rr_arbiter_formal.$7\ref_grant[7:0].
+Removed top 30 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$156_Y.
+Removed top 29 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$160_Y.
+Removed top 28 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$164_Y.
+Removed top 27 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$168_Y.
+Removed top 26 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$172_Y.
+Removed top 25 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$176_Y.
+Removed top 24 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:0$180_Y.
+Removed top 23 bits (of 32) from wire rr_arbiter_formal.$add$rr_arbiter_formal.sv:88$184_Y.
+Removed top 31 bits (of 32) from wire rr_arbiter_formal.$eqx$rr_arbiter_formal.sv:0$159_Y.
+Removed top 31 bits (of 32) from wire rr_arbiter_formal.$eqx$rr_arbiter_formal.sv:0$163_Y.
+Removed top 31 bits (of 32) from wire rr_arbiter_formal.$eqx$rr_arbiter_formal.sv:0$175_Y.
+Removed top 31 bits (of 32) from wire rr_arbiter_formal.$eqx$rr_arbiter_formal.sv:0$179_Y.
+Removed top 31 bits (of 32) from wire rr_arbiter_formal.$eqx$rr_arbiter_formal.sv:0$183_Y.
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+Finding unused cells or wires in module \rr_arbiter_formal..
+Removed 0 unused cells and 25 unused wires.
+<suppressed ~2 debug messages>
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+Optimizing module rr_arbiter_formal.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000'.
+Finding identical cells in module `\rr_arbiter_formal'.
+<suppressed ~3 debug messages>
+Removed a total of 1 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000..
+Finding unused cells or wires in module \rr_arbiter_formal..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Printing statistics.
+
+=== $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000 ===
+
+   Number of wires:                 64
+   Number of wire bits:            135
+   Number of public wires:          12
+   Number of public wire bits:      51
+   Number of ports:                  6
+   Number of port bits:             20
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 79
+     $add                            1
+     $dff                            1
+     $eq                             1
+     $le                             8
+     $logic_and                     23
+     $logic_not                     14
+     $mux                           11
+     $or                             6
+     $reduce_or                     14
+
+=== rr_arbiter_formal ===
+
+   Number of wires:                119
+   Number of wire bits:           1475
+   Number of public wires:          12
+   Number of public wire bits:      68
+   Number of ports:                  4
+   Number of port bits:             11
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                125
+     $add                            9
+     $and                            1
+     $check                          6
+     $dff                            2
+     $eq                             4
+     $eqx                            8
+     $ge                             8
+     $le                             1
+     $logic_and                      9
+     $logic_not                      2
+     $lt                             8
+     $mux                           48
+     $not                            1
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000      1
+     $reduce_or                      1
+     $sub                           16
+
+=== design hierarchy ===
+
+   rr_arbiter_formal                 1
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000      1
+
+   Number of wires:                183
+   Number of wire bits:           1610
+   Number of public wires:          24
+   Number of public wire bits:     119
+   Number of ports:                 10
+   Number of port bits:             31
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                203
+     $add                           10
+     $and                            1
+     $check                          6
+     $dff                            3
+     $eq                             5
+     $eqx                            8
+     $ge                             8
+     $le                             9
+     $logic_and                     32
+     $logic_not                     16
+     $lt                             8
+     $mux                           59
+     $not                            1
+     $or                             6
+     $reduce_or                     15
+     $sub                           16
+
+4.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000...
+Checking module rr_arbiter_formal...
+Found and reported 0 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `rr_arbiter_formal'. Setting top module to rr_arbiter_formal.
+
+5.1. Analyzing design hierarchy..
+Top module:  \rr_arbiter_formal
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000
+
+5.2. Analyzing design hierarchy..
+Top module:  \rr_arbiter_formal
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000
+Removed 0 unused modules.
+Module rr_arbiter_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 67875bdada, CPU: user 0.08s system 0.01s, MEM: 16.86 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 23% 5x opt_clean (0 sec), 17% 6x opt_expr (0 sec), ...

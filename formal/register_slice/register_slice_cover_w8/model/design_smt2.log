@@ -1,0 +1,114 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `register_slice_cover'. Setting top module to register_slice_cover.
+
+2.1. Analyzing design hierarchy..
+Top module:  \register_slice_cover
+Used module:     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000001000
+
+2.2. Analyzing design hierarchy..
+Top module:  \register_slice_cover
+Used module:     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000001000
+Removed 0 unused modules.
+Module register_slice_cover directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== register_slice_cover ===
+
+   Number of wires:                 49
+   Number of wire bits:             73
+   Number of public wires:          12
+   Number of public wire bits:      28
+   Number of ports:                  5
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 49
+     $add                            1
+     $assume                         2
+     $cover                          5
+     $ff                            10
+     $ge                             1
+     $logic_and                     16
+     $logic_not                      4
+     $mux                            7
+     $ne                             1
+     $not                            1
+     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000001000      1
+
+=== $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000001000 ===
+
+   Number of wires:                 17
+   Number of wire bits:             59
+   Number of public wires:          10
+   Number of public wire bits:      31
+   Number of ports:                  8
+   Number of port bits:             22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     $anyinit                        2
+     $assume                         1
+     $logic_not                      1
+     $logic_or                       1
+     $mux                            5
+     $not                            1
+
+=== design hierarchy ===
+
+   register_slice_cover              1
+     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000001000      1
+
+   Number of wires:                 66
+   Number of wire bits:            132
+   Number of public wires:          22
+   Number of public wire bits:      59
+   Number of ports:                 13
+   Number of port bits:             34
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 59
+     $add                            1
+     $anyinit                        2
+     $assume                         3
+     $cover                          5
+     $ff                            10
+     $ge                             1
+     $logic_and                     16
+     $logic_not                      5
+     $logic_or                       1
+     $mux                           12
+     $ne                             1
+     $not                            2
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000001000.
+Creating SMT-LIBv2 representation of module register_slice_cover.
+
+End of script. Logfile hash: 700d5c84a4, CPU: user 0.01s system 0.01s, MEM: 17.21 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 63% 2x write_smt2 (0 sec), 23% 2x read_rtlil (0 sec), ...

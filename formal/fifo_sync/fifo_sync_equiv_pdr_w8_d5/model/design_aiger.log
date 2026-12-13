@@ -1,0 +1,415 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fifo_sync_equiv_miter'. Setting top module to fifo_sync_equiv_miter.
+
+2.1. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented
+
+2.2. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented
+Removed 0 unused modules.
+Module fifo_sync_equiv_miter directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Deleting now unused module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+<suppressed ~2 debug messages>
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync_equiv_miter.
+<suppressed ~12 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+<suppressed ~24 debug messages>
+Removed a total of 8 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_sync_equiv_miter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~31 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_sync_equiv_miter.
+Performed a total of 0 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\production.$procmux$181 in front of them:
+        $flatten\production.$sub$fifo_sync.sv:88$137
+        $flatten\production.$add$fifo_sync.sv:87$136
+
+    Found cells that share an operand and can be merged by moving the $pmux $flatten\instrumented.$procmux$235 in front of them:
+        $flatten\instrumented.$sub$fifo_sync_instrumented.sv:98$112
+        $flatten\instrumented.$add$fifo_sync_instrumented.sv:97$111
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+Removed 20 unused cells and 36 unused wires.
+<suppressed ~24 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync_equiv_miter.
+<suppressed ~4 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_sync_equiv_miter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~27 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_sync_equiv_miter.
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:246:merge_operators$660:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:2916:Pmux$661
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:2916:Pmux$661 [1]
+      New connections: { $auto$rtlil.cc:2916:Pmux$661 [2] $auto$rtlil.cc:2916:Pmux$661 [0] } = { $auto$rtlil.cc:2916:Pmux$661 [1] 1'1 }
+    Consolidated identical input bits for $mux cell $auto$opt_share.cc:246:merge_operators$665:
+      Old ports: A=3'111, B=3'001, Y=$auto$rtlil.cc:2916:Pmux$666
+      New ports: A=1'1, B=1'0, Y=$auto$rtlil.cc:2916:Pmux$666 [1]
+      New connections: { $auto$rtlil.cc:2916:Pmux$666 [2] $auto$rtlil.cc:2916:Pmux$666 [0] } = { $auto$rtlil.cc:2916:Pmux$666 [1] 1'1 }
+    New ctrl vector for $pmux cell $flatten\instrumented.$procmux$235: $auto$opt_reduce.cc:137:opt_pmux$668
+    New ctrl vector for $pmux cell $flatten\production.$procmux$181: $auto$opt_reduce.cc:137:opt_pmux$670
+  Optimizing cells in module \fifo_sync_equiv_miter.
+Performed a total of 4 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync_equiv_miter.
+<suppressed ~2 debug messages>
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \fifo_sync_equiv_miter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~25 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \fifo_sync_equiv_miter.
+Performed a total of 0 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync_equiv_miter.
+
+6.26. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $ff.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $and.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_not.
+Running "alumacc" on wrapper $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$sub:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $logic_and.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using extmapper simplemap for cells of type $eqx.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+Using extmapper simplemap for cells of type $or.
+No more expansions possible.
+<suppressed ~453 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module fifo_sync_equiv_miter.
+<suppressed ~180 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+<suppressed ~138 debug messages>
+Removed a total of 46 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+Removed 18 unused cells and 236 unused wires.
+<suppressed ~19 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+Mapping memory \instrumented.mem in module \fifo_sync_equiv_miter:
+  created 5 $ff cells and 0 static cells of width 8.
+  read interface: 0 $dff and 14 $mux cells.
+  write interface: 5 write mux blocks.
+Mapping memory \production.mem in module \fifo_sync_equiv_miter:
+  created 5 $ff cells and 0 static cells of width 8.
+  read interface: 0 $dff and 7 $mux cells.
+  write interface: 5 write mux blocks.
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1613 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1611 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1609 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wrmux[3][0][0]$1607 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wren[3][0][0]$1605 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1603 ($and).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wrmux[2][0][0]$1601 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wren[2][0][0]$1599 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1597 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1595 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1593 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wrmux[1][0][0]$1591 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wren[1][0][0]$1589 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1587 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1585 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wrmux[0][0][0]$1583 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wren[0][0][0]$1581 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1579 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1577 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1575 ($eq).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1573 ($eq).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1571 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$1568 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$1565 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][1]$1562 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][0]$1559 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][1][1]$1556 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][1][0]$1553 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][0][0]$1550 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wren[4][0][0]$1615 ($and).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wren[4][0][0]$1536 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1534 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1532 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1530 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wrmux[3][0][0]$1528 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wren[3][0][0]$1526 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1524 ($and).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wrmux[2][0][0]$1522 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wren[2][0][0]$1520 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1518 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1516 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1514 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wrmux[1][0][0]$1512 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wren[1][0][0]$1510 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1508 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1506 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wrmux[0][0][0]$1504 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wren[0][0][0]$1502 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1500 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:97:addr_decode$1498 ($and).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1496 ($eq).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1494 ($eq).
+Mapping fifo_sync_equiv_miter.$auto$memory_map.cc:92:addr_decode$1492 ($eq).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][2][3]$1489 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][2][2]$1486 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][2][1]$1483 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][2][0]$1480 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][1][1]$1477 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][1][0]$1474 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[1][0][0]$1471 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$1468 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$1465 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][1]$1462 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][0]$1459 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][1][1]$1456 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][1][0]$1453 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][0][0]$1450 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\instrumented.mem$wrmux[4][0][0]$1538 ($mux).
+Mapping fifo_sync_equiv_miter.$memory\production.mem$wrmux[4][0][0]$1617 ($mux).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing AIGMAP pass (map logic to AIG).
+Module fifo_sync_equiv_miter: replaced 488 cells with 3314 new cells, skipped 200 cells.
+  replaced 3 cell types:
+      34 $_OR_
+      43 $_XOR_
+     411 $_MUX_
+  not replaced 9 cell types:
+       6 $assert
+       2 $assume
+       1 $initstate
+      13 $anyseq
+       2 $scopeinfo
+      18 $anyinit
+      45 $_NOT_
+      42 $_AND_
+      71 $_FF_
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+Removed 393 unused cells and 597 unused wires.
+<suppressed ~398 debug messages>
+
+15. Printing statistics.
+
+=== fifo_sync_equiv_miter ===
+
+   Number of wires:               3063
+   Number of wire bits:           3430
+   Number of public wires:          71
+   Number of public wire bits:     250
+   Number of ports:                  0
+   Number of port bits:              0
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               3121
+     $_AND_                       1270
+     $_FF_                          71
+     $_NOT_                       1739
+     $anyinit                       18
+     $anyseq                        12
+     $assert                         6
+     $assume                         2
+     $initstate                      1
+     $scopeinfo                      2
+
+16. Executing AIGER backend.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [0] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [1] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [2] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [3] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [4] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [5] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [6] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$b$1570 [7] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [0] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [1] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [2] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [3] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [4] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [5] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [6] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][3]$a$1569 [7] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [0] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [1] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [2] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [3] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [4] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [5] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [6] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\production.mem$rdmux[0][2][2]$b$1567 [7] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [0] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [1] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [2] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [3] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [4] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [5] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [6] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$b$1470 [7] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [0] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [1] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [2] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [3] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [4] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [5] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [6] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][3]$a$1469 [7] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [0] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [1] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [2] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [3] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [4] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [5] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [6] like $anyseq.
+Warning: Treating undriven bit fifo_sync_equiv_miter.$memory\instrumented.mem$rdmux[0][2][2]$b$1467 [7] like $anyseq.
+Warning: Treating a total of 48 undriven bits in fifo_sync_equiv_miter like $anyseq.
+
+Warnings: 49 unique messages, 49 total
+End of script. Logfile hash: 1d146a844f, CPU: user 0.09s system 0.00s, MEM: 20.70 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 33% 6x opt_clean (0 sec), 16% 7x opt_expr (0 sec), ...

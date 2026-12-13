@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-11-25T07:21:04" hostname="Saudado" package="fifo_async_rd_next" id="0" name="default" tests="5" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_next_formal at fifo_async_rd_next_formal.sv:141.9-141.55" time="0" type="ASSERT" location="fifo_async_rd_next_formal.sv:141.9-141.55" id="_witness_.check_assert_fifo_async_rd_next_formal_sv_141_6">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_next_formal at fifo_async_rd_next_formal.sv:145.9-145.60" time="0" type="ASSERT" location="fifo_async_rd_next_formal.sv:145.9-145.60" id="_witness_.check_assert_fifo_async_rd_next_formal_sv_145_8">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_next_formal at fifo_async_rd_next_formal.sv:149.9-149.62" time="0" type="ASSERT" location="fifo_async_rd_next_formal.sv:149.9-149.62" id="_witness_.check_assert_fifo_async_rd_next_formal_sv_149_10">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_next_formal at fifo_async_rd_next_formal.sv:154.13-154.64" time="0" type="ASSERT" location="fifo_async_rd_next_formal.sv:154.13-154.64" id="_witness_.check_assert_fifo_async_rd_next_formal_sv_154_13">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_next_formal at fifo_async_rd_next_formal.sv:161.13-164.14" time="0" type="ASSERT" location="fifo_async_rd_next_formal.sv:161.13-164.14" id="_witness_.check_assert_fifo_async_rd_next_formal_sv_161_15">
+</testcase>
+<system-out>SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_next'.
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_next/src/fifo_async.sv'.
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_next_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_next/src/fifo_async_rd_next_formal.sv'.
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0: smtbmc z3
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] base: starting process &quot;cd formal/fifo_async/fifo_async_rd_next/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] base: finished (returncode=0)
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] prep: starting process &quot;cd formal/fifo_async/fifo_async_rd_next/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] prep: finished (returncode=0)
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] smt2: starting process &quot;cd formal/fifo_async/fifo_async_rd_next/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] smt2: finished (returncode=0)
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: starting process &quot;cd formal/fifo_async/fifo_async_rd_next; yosys-smtbmc -s z3 --presat --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: starting process &quot;cd formal/fifo_async/fifo_async_rd_next; yosys-smtbmc -s z3 --presat -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: ##   0:00:00  Status: passed
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: finished (returncode=0)
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.induction: Status returned by engine for induction: pass
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY  7:21:03 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: finished (returncode=0)
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] summary: engine_0 did not produce any traces
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] summary: successful proof by k-induction.
+SBY  7:21:04 [formal/fifo_async/fifo_async_rd_next] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

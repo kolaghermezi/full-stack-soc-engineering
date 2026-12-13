@@ -1,0 +1,9 @@
+# running in formal/register_slice/register_slice_w8/src/
+read -formal -sv register_slice.sv register_slice_formal.sv
+chparam -set DATA_WIDTH 8 register_slice_formal
+prep -top register_slice_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

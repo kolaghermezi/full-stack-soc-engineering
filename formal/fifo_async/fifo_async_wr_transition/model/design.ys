@@ -1,0 +1,15 @@
+# running in formal/fifo_async/fifo_async_wr_transition/src/
+# Read the actual FIFO RTL with formal observation ports enabled.
+read -formal -D FORMAL fifo_async.sv
+
+# Read the registered write-pointer transition harness.
+read -formal -D FORMAL fifo_async_wr_transition_formal.sv
+
+# Set the transition harness as the formal top-level module.
+prep -top fifo_async_wr_transition_formal
+
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

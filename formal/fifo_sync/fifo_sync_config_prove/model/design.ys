@@ -1,0 +1,20 @@
+# running in formal/fifo_sync/fifo_sync_config_prove/src/
+
+# SBY stages this file from rtl/common/ into its source workspace.
+read -formal -sv fifo_sync.sv
+
+# SBY stages this file from formal/fifo_sync/ into its source workspace.
+read -formal -sv fifo_sync_formal.sv
+
+# Use the formal harness, not the DUT itself, as the formal top level.
+prep -top fifo_sync_formal
+
+
+# ============================================================================
+# Source files
+# ============================================================================
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

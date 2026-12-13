@@ -1,0 +1,9 @@
+# running in formal/rr_arbiter/rr_arbiter_fairness_n5/src/
+read -formal -sv rr_arbiter.sv rr_arbiter_fairness.sv
+chparam -set NUM_REQ 5 rr_arbiter_fairness
+prep -top rr_arbiter_fairness
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

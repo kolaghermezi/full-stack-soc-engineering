@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-12-01T10:05:53" hostname="Saudado" package="rr_arbiter_fairness_n5" id="0" name="default" tests="1" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="default" time="0">
+</testcase>
+<system-out>SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n5'.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/rr_arbiter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n5/src/rr_arbiter.sv'.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/rr_arbiter/rr_arbiter_fairness_n5/src/rr_arbiter_fairness.sv'.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: abc pdr
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] base: starting process &quot;cd formal/rr_arbiter/rr_arbiter_fairness_n5/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] base: finished (returncode=0)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] prep: starting process &quot;cd formal/rr_arbiter/rr_arbiter_fairness_n5/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] prep: finished (returncode=0)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] aig: starting process &quot;cd formal/rr_arbiter/rr_arbiter_fairness_n5/model; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] aig: finished (returncode=0)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: starting process &quot;cd formal/rr_arbiter/rr_arbiter_fairness_n5; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'&quot;
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: ABC command line: &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 299. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 1 : 0 6                                                                 1     6      0.01 sec  T/O =  0  PRV =  0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 2 : 0 15 16                                                             4    28      0.02 sec  T/O =  0  PRV =  0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 3 : 0 11 5 14 ~1                                                         0    28      0.02 sec  T/O =  0  PRV =  0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 4 : 0 11 6 10 18 ~1                                                      4    32      0.03 sec  T/O =  0  PRV =  0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 5 : 0 11 5 9 17 25 ~7                                                    5    32      0.05 sec  T/O =  0  PRV =  0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 6 : 0 11 5 7 5 20 33 ~16                                                 4    37      0.08 sec  T/O =  0  PRV =  0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 0 in frame 6.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 5 in frame 6.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 6 in frame 6.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 7 in frame 6.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 8 in frame 6.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: 7 : 0 11 5 5 5 5 0 16 ~42                                                0    37      0.09 sec  T/O =  0  PRV =  5
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 1 in frame -1482602672 (converged).
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 2 in frame 0 (converged).
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 3 in frame 0 (converged).
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 4 in frame 0 (converged).
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Proved output 9 in frame 0 (converged).
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Block =   36  Oblig =   200  Clause =   124  Call =  1023 (sat=61.2%)  Cex =   0  Start =   0
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: SAT solving =     0.04 sec ( 36.33 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: unsat     =     0.00 sec (  4.22 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: sat       =     0.04 sec ( 32.10 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Generalize  =     0.03 sec ( 25.76 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Push clause =     0.01 sec (  8.20 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Ternary sim =     0.00 sec (  1.98 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Containment =     0.00 sec (  0.06 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: CNF compute =     0.00 sec (  1.74 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: TOTAL       =     0.11 sec (100.00 %)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Property proved.  Time =     0.12 sec
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Counter-example is not available.
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: finished (returncode=0)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] engine_0: Status returned by engine: PASS
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] summary: engine_0 (abc pdr) returned PASS
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] summary: engine_0 did not produce any traces
+SBY 10:05:53 [formal/rr_arbiter/rr_arbiter_fairness_n5] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

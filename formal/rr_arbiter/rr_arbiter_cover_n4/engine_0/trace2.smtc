@@ -1,0 +1,28 @@
+initial
+assume (= [$auto$async2sync.cc:101:execute$137] false)
+assume (= [$auto$async2sync.cc:110:execute$141] true)
+assume (= [$auto$async2sync.cc:110:execute$147] true)
+assume (= [$auto$async2sync.cc:110:execute$153] true)
+assume (= [$auto$async2sync.cc:110:execute$159] true)
+assume (= [dut.priority_ptr] #b01)
+assume (= [f_past_valid] false)
+assume (= [rotation_complete] false)
+assume (= [rotation_count] #b000)
+
+state 0
+assume (= [advance] true)
+assume (= [clk] false)
+assume (= [req] #x3)
+assume (= [rst_n] false)
+
+state 1
+assume (= [advance] true)
+assume (= [clk] false)
+assume (= [req] #xf)
+assume (= [rst_n] true)
+
+state 2
+assume (= [advance] false)
+assume (= [clk] false)
+assume (= [req] #x5)
+assume (= [rst_n] false)

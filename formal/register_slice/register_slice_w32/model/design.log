@@ -1,0 +1,342 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: register_slice.sv
+Parsing formal SystemVerilog input from `register_slice.sv' to AST representation.
+Storing AST representation for module `$abstract\register_slice'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: register_slice_formal.sv
+Parsing formal SystemVerilog input from `register_slice_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\register_slice_formal'.
+Successfully finished Verilog frontend.
+Parameter \DATA_WIDTH = 32
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\register_slice_formal'.
+Parameter \DATA_WIDTH = 32
+Generating RTLIL representation for module `$paramod\register_slice_formal\DATA_WIDTH=32'00000000000000000000000000100000'.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\register_slice_formal'.
+Generating RTLIL representation for module `\register_slice_formal'.
+
+4.2.1. Analyzing design hierarchy..
+Top module:  \register_slice_formal
+Parameter \DATA_WIDTH = 32
+
+4.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\register_slice'.
+Parameter \DATA_WIDTH = 32
+Generating RTLIL representation for module `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000'.
+
+4.2.3. Analyzing design hierarchy..
+Top module:  \register_slice_formal
+Used module:     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000
+
+4.2.4. Analyzing design hierarchy..
+Top module:  \register_slice_formal
+Used module:     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000
+Removing unused module `$abstract\register_slice_formal'.
+Removing unused module `$abstract\register_slice'.
+Removed 2 unused modules.
+Module register_slice_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.3. Executing PROC pass (convert processes to netlists).
+
+4.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 1 switch rules as full_case in process $proc$register_slice.sv:33$51 in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+Marked 1 switch rules as full_case in process $proc$register_slice_formal.sv:42$27 in module register_slice_formal.
+Removed a total of 0 dead cases.
+
+4.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 6 assignments to connections.
+
+4.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\register_slice_formal.$proc$register_slice_formal.sv:37$48'.
+  Set init value: \previous_stall = 1'0
+Found init rule in `\register_slice_formal.$proc$register_slice_formal.sv:34$47'.
+  Set init value: \initialized = 1'0
+Found init rule in `\register_slice_formal.$proc$register_slice_formal.sv:31$46'.
+  Set init value: \model_valid = 1'0
+
+4.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~10 debug messages>
+
+4.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.$proc$register_slice.sv:33$51'.
+     1/2: $0\valid_q[0:0]
+     2/2: $0\data_q[31:0]
+Creating decoders for process `\register_slice_formal.$proc$register_slice_formal.sv:37$48'.
+Creating decoders for process `\register_slice_formal.$proc$register_slice_formal.sv:34$47'.
+Creating decoders for process `\register_slice_formal.$proc$register_slice_formal.sv:31$46'.
+Creating decoders for process `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+     1/8: $assert$register_slice_formal.sv:64$39_EN
+     2/8: $assert$register_slice_formal.sv:63$38_EN
+     3/8: $assert$register_slice_formal.sv:58$35_EN
+     4/8: $assert$register_slice_formal.sv:54$33_EN
+     5/8: $assert$register_slice_formal.sv:51$31_EN
+     6/8: $assume$register_slice_formal.sv:46$29_EN
+     7/8: $0\model_data[31:0]
+     8/8: $0\model_valid[0:0]
+
+4.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+4.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.\data_q' using process `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.$proc$register_slice.sv:33$51'.
+  created $dff cell `$procdff$95' with positive edge clock.
+Creating register for signal `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.\valid_q' using process `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.$proc$register_slice.sv:33$51'.
+  created $dff cell `$procdff$96' with positive edge clock.
+Creating register for signal `\register_slice_formal.\model_valid' using process `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+  created $dff cell `$procdff$97' with positive edge clock.
+Creating register for signal `\register_slice_formal.\model_data' using process `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+  created $dff cell `$procdff$98' with positive edge clock.
+Creating register for signal `\register_slice_formal.\initialized' using process `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+  created $dff cell `$procdff$99' with positive edge clock.
+Creating register for signal `\register_slice_formal.\previous_stall' using process `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+  created $dff cell `$procdff$100' with positive edge clock.
+Creating register for signal `\register_slice_formal.\previous_data' using process `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+  created $dff cell `$procdff$101' with positive edge clock.
+
+4.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.$proc$register_slice.sv:33$51'.
+Removing empty process `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.$proc$register_slice.sv:33$51'.
+Removing empty process `register_slice_formal.$proc$register_slice_formal.sv:37$48'.
+Removing empty process `register_slice_formal.$proc$register_slice_formal.sv:34$47'.
+Removing empty process `register_slice_formal.$proc$register_slice_formal.sv:31$46'.
+Found and cleaned up 7 empty switches in `\register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+Removing empty process `register_slice_formal.$proc$register_slice_formal.sv:42$27'.
+Cleaned up 10 empty switches.
+
+4.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+<suppressed ~2 debug messages>
+Optimizing module register_slice_formal.
+<suppressed ~3 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+Optimizing module register_slice_formal.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \register_slice_formal..
+Removed 3 unused cells and 40 unused wires.
+<suppressed ~5 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000...
+Checking module register_slice_formal...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+Optimizing module register_slice_formal.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000'.
+Finding identical cells in module `\register_slice_formal'.
+Removed a total of 0 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_slice_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+  Optimizing cells in module \register_slice_formal.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000'.
+Finding identical cells in module `\register_slice_formal'.
+<suppressed ~9 debug messages>
+Removed a total of 3 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \register_slice_formal..
+Removed 0 unused cells and 3 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+Optimizing module register_slice_formal.
+
+4.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \register_slice_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~8 debug messages>
+
+4.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+  Optimizing cells in module \register_slice_formal.
+Performed a total of 0 changes.
+
+4.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000'.
+Finding identical cells in module `\register_slice_formal'.
+Removed a total of 0 cells.
+
+4.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \register_slice_formal..
+
+4.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+Optimizing module register_slice_formal.
+
+4.8.14. Finished OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \register_slice_formal..
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000.
+Optimizing module register_slice_formal.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000'.
+Finding identical cells in module `\register_slice_formal'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \register_slice_formal..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Printing statistics.
+
+=== $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000 ===
+
+   Number of wires:                 16
+   Number of wire bits:            202
+   Number of public wires:          10
+   Number of public wire bits:     103
+   Number of ports:                  8
+   Number of port bits:             70
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                  9
+     $dff                            2
+     $logic_not                      1
+     $logic_or                       1
+     $mux                            5
+
+=== register_slice_formal ===
+
+   Number of wires:                 36
+   Number of wire bits:            253
+   Number of public wires:          14
+   Number of public wire bits:     138
+   Number of ports:                  5
+   Number of port bits:             36
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 35
+     $check                          6
+     $dff                            5
+     $eq                             4
+     $logic_and                      4
+     $logic_not                      3
+     $logic_or                       1
+     $mux                           11
+     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000      1
+
+=== design hierarchy ===
+
+   register_slice_formal             1
+     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000      1
+
+   Number of wires:                 52
+   Number of wire bits:            455
+   Number of public wires:          24
+   Number of public wire bits:     241
+   Number of ports:                 13
+   Number of port bits:            106
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 43
+     $check                          6
+     $dff                            7
+     $eq                             4
+     $logic_and                      4
+     $logic_not                      4
+     $logic_or                       2
+     $mux                           16
+
+4.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000...
+Checking module register_slice_formal...
+Found and reported 0 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `register_slice_formal'. Setting top module to register_slice_formal.
+
+5.1. Analyzing design hierarchy..
+Top module:  \register_slice_formal
+Used module:     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000
+
+5.2. Analyzing design hierarchy..
+Top module:  \register_slice_formal
+Used module:     $paramod\register_slice\DATA_WIDTH=32'00000000000000000000000000100000
+Removed 0 unused modules.
+Module register_slice_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 32d1333ab5, CPU: user 0.06s system 0.00s, MEM: 17.23 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 22% 6x opt_expr (0 sec), 21% 5x opt_clean (0 sec), ...

@@ -1,0 +1,42 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "latch_count": 13,
+  "input_count": 17,
+  "clocks": [
+    {"edge": "posedge", "input": 1, "offset": 0, "path": ["\\clk"]}
+  ],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\advance"]},
+    {"input": 1, "offset": 0, "path": ["\\clk"]},
+    {"input": 2, "offset": 0, "path": ["\\req"]},
+    {"input": 3, "offset": 1, "path": ["\\req"]},
+    {"input": 4, "offset": 2, "path": ["\\req"]},
+    {"input": 5, "offset": 3, "path": ["\\req"]},
+    {"input": 6, "offset": 4, "path": ["\\req"]},
+    {"input": 7, "offset": 5, "path": ["\\req"]},
+    {"input": 8, "offset": 6, "path": ["\\req"]},
+    {"input": 9, "offset": 7, "path": ["\\req"]},
+    {"input": 10, "offset": 0, "path": ["\\rst_n"]}
+  ],
+  "seqs": [],
+  "inits": [
+    {"input": 13, "offset": 2, "path": ["\\ref_ptr"]},
+    {"input": 12, "offset": 1, "path": ["\\ref_ptr"]},
+    {"input": 11, "offset": 0, "path": ["\\ref_ptr"]},
+    {"input": 16, "offset": 2, "path": ["\\dut", "\\priority_ptr"]},
+    {"input": 15, "offset": 1, "path": ["\\dut", "\\priority_ptr"]},
+    {"input": 14, "offset": 0, "path": ["\\dut", "\\priority_ptr"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_assert_rr_arbiter_formal_sv_88_152"],
+    ["\\_witness_", "\\check_assert_rr_arbiter_formal_sv_91_186"],
+    ["\\_witness_", "\\check_assert_rr_arbiter_formal_sv_94_190"],
+    ["\\_witness_", "\\check_assert_rr_arbiter_formal_sv_97_193"],
+    ["\\_witness_", "\\check_assert_rr_arbiter_formal_sv_98_195"]
+  ],
+  "assumes": [
+    ["$flatten\\dut.$auto$formalff.cc:758:execute$578"],
+    ["\\_witness_", "\\check_assume_rr_arbiter_formal_sv_69_146"]
+  ]
+}

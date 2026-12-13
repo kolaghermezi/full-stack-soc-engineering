@@ -1,0 +1,47 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "latch_count": 17,
+  "input_count": 16,
+  "clocks": [],
+  "inputs": [],
+  "seqs": [
+    {"input": 4, "offset": 0, "path": ["\\clk"]},
+    {"input": 0, "offset": 0, "path": ["\\dut", "\\in_data"]},
+    {"input": 2, "offset": 0, "path": ["\\dut", "\\out_ready"]},
+    {"input": 1, "offset": 0, "path": ["\\dut", "\\in_valid"]},
+    {"input": 3, "offset": 0, "path": ["\\dut", "\\rst_n"]}
+  ],
+  "inits": [
+    {"input": 12, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_336"]},
+    {"input": 11, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_335"]},
+    {"input": 10, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_334"]},
+    {"input": 9, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_333"]},
+    {"input": 8, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_332"]},
+    {"input": 7, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_331"]},
+    {"input": 6, "offset": 0, "path": ["\\_witness_", "\\anyinit_procdff_330"]},
+    {"input": 15, "offset": 1, "path": ["\\dut", "\\occupancy"]},
+    {"input": 14, "offset": 0, "path": ["\\dut", "\\occupancy"]},
+    {"input": 13, "offset": 0, "path": ["\\dut", "\\skid_data"]},
+    {"input": 5, "offset": 0, "path": ["\\dut", "\\head_data"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_101_162"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_102_164"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_60_129"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_62_131"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_65_135"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_71_141"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_75_145"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_79_149"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_85_153"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_86_154"],
+    ["\\_witness_", "\\check_assert_skid_buffer_formal_sv_96_159"]
+  ],
+  "assumes": [
+    ["$flatten\\dut.$auto$formalff.cc:758:execute$431"],
+    ["\\_witness_", "\\check_assume_skid_buffer_formal_sv_47_121"],
+    ["\\_witness_", "\\check_assume_skid_buffer_formal_sv_53_126"],
+    ["\\_witness_", "\\check_assume_skid_buffer_formal_sv_54_127"]
+  ]
+}

@@ -1,0 +1,9 @@
+# running in formal/skid_buffer/sweep_configs/skid_pdr_w1_c1/src/
+read -formal -sv skid_buffer.sv skid_buffer_formal.sv
+chparam -set DATA_WIDTH 1 -set CLEAR_DATA_ON_RESET 1 skid_buffer_formal
+prep -top skid_buffer_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,73 @@
+initial
+assume (= [$auto$async2sync.cc:110:execute$124] true)
+assume (= [dut.empty] false)
+assume (= [dut.full] false)
+assume (= [dut.rd_ptr_bin] #b000)
+assume (= [dut.rd_ptr_gray] #b000)
+assume (= [dut.rd_ptr_gray_sync1] #b000)
+assume (= [dut.rd_ptr_gray_sync2] #b000)
+assume (= [dut.wr_ptr_bin] #b000)
+assume (= [dut.wr_ptr_gray] #b000)
+assume (= [dut.wr_ptr_gray_sync1] #b000)
+assume (= [dut.wr_ptr_gray_sync2] #b000)
+assume (= [past_valid] false)
+assume (= [saw_reset] false)
+assume (= [saw_write] false)
+assume (= (select [dut.mem] #b00) #x00)
+assume (= (select [dut.mem] #b01) #x00)
+
+state 0
+assume (= [in_data] #x00)
+assume (= [in_valid] true)
+assume (= [out_ready] true)
+assume (= [rd_rst_n] true)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] false)
+
+state 1
+assume (= [in_data] #x40)
+assume (= [in_valid] true)
+assume (= [out_ready] true)
+assume (= [rd_rst_n] false)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] true)
+
+state 2
+assume (= [in_data] #x00)
+assume (= [in_valid] true)
+assume (= [out_ready] false)
+assume (= [rd_rst_n] false)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] true)
+
+state 3
+assume (= [in_data] #x00)
+assume (= [in_valid] true)
+assume (= [out_ready] false)
+assume (= [rd_rst_n] false)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] true)
+
+state 4
+assume (= [in_data] #xff)
+assume (= [in_valid] true)
+assume (= [out_ready] false)
+assume (= [rd_rst_n] false)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] true)
+
+state 5
+assume (= [in_data] #x00)
+assume (= [in_valid] false)
+assume (= [out_ready] false)
+assume (= [rd_rst_n] false)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] false)
+
+state 6
+assume (= [in_data] #x00)
+assume (= [in_valid] false)
+assume (= [out_ready] false)
+assume (= [rd_rst_n] false)
+assume (= [wr_clk] false)
+assume (= [wr_rst_n] false)

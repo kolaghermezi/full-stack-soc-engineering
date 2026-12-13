@@ -1,0 +1,212 @@
+`ifndef VERILATOR
+module testbench;
+  reg [4095:0] vcdfile;
+  reg clock;
+`else
+module testbench(input clock, output reg genclock);
+  initial genclock = 1;
+`endif
+  reg genclock = 1;
+  reg [31:0] cycle = 0;
+  reg [0:0] PI_rd_rst_n;
+  reg [0:0] PI_wr_clk;
+  reg [7:0] PI_in_data;
+  reg [0:0] PI_out_ready;
+  reg [0:0] PI_in_valid;
+  reg [0:0] PI_wr_rst_n;
+  reg [0:0] PI_rd_clk;
+  fifo_async_cdc_recovery_formal UUT (
+    .rd_rst_n(PI_rd_rst_n),
+    .wr_clk(PI_wr_clk),
+    .in_data(PI_in_data),
+    .out_ready(PI_out_ready),
+    .in_valid(PI_in_valid),
+    .wr_rst_n(PI_wr_rst_n),
+    .rd_clk(PI_rd_clk)
+  );
+`ifndef VERILATOR
+  initial begin
+    if ($value$plusargs("vcd=%s", vcdfile)) begin
+      $dumpfile(vcdfile);
+      $dumpvars(0, testbench);
+    end
+    #5 clock = 0;
+    while (genclock) begin
+      #5 clock = 0;
+      #5 clock = 1;
+    end
+  end
+`endif
+  initial begin
+`ifndef VERILATOR
+    #1;
+`endif
+    // UUT.$auto$clk2fflogic.\cc:81:sample_control_edge$/rd_clk#sampled$210  = 1'b1;
+    // UUT.$auto$clk2fflogic.\cc:81:sample_control_edge$/wr_clk#sampled$228  = 1'b1;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$0/rd_edges_after_write[3:0]#sampled$266  = 4'b0000;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$0/rd_reset_seen[0:0]#sampled$236  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$0/released_write_gray[2:0]#sampled$246  = 3'b000;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$0/saw_empty[0:0]#sampled$276  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$0/saw_write_while_empty[0:0]#sampled$256  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$0/wr_reset_seen[0:0]#sampled$226  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$$logic_and$fifo_async_cdc_recovery_formal .\sv:277$46_Y#sampled$222  = 1'b1;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$/rd_edges_after_write#sampled$264  = 4'b0000;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$/rd_reset_seen#sampled$234  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$/released_write_gray#sampled$244  = 3'b000;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$/saw_empty#sampled$274  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$/saw_write_while_empty#sampled$254  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$/wr_reset_seen#sampled$224  = 1'b0;
+    // UUT.$auto$clk2fflogic.\cc:95:sample_data$1'1#sampled$216  = 1'b0;
+    // UUT.dut.$auto$clk2fflogic.\cc:180:execute$mem#0#past_clk#/wr_clk$284  = 1'b1;
+    // UUT.dut.$auto$clk2fflogic.\cc:196:execute$mem#0#en_q$288  = 8'b00000000;
+    // UUT.dut.$auto$clk2fflogic.\cc:199:execute$mem#0#addr_q$290  = 2'b00;
+    // UUT.dut.$auto$clk2fflogic.\cc:202:execute$mem#0#data_q$292  = 8'b00000000;
+    // UUT.dut.$auto$clk2fflogic.\cc:81:sample_control_edge$/rd_clk#sampled$320  = 1'b1;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/empty[0:0]#sampled$388  = 1'b0;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/full[0:0]#sampled$358  = 1'b0;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/rd_ptr_bin[2:0]#sampled$378  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/rd_ptr_gray[2:0]#sampled$368  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/rd_ptr_gray_sync1[2:0]#sampled$308  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/rd_ptr_gray_sync2[2:0]#sampled$298  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/wr_ptr_bin[2:0]#sampled$348  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/wr_ptr_gray[2:0]#sampled$338  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/wr_ptr_gray_sync1[2:0]#sampled$328  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$$0/wr_ptr_gray_sync2[2:0]#sampled$318  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/empty#sampled$386  = 1'b0;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/full#sampled$356  = 1'b1;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/rd_ptr_bin#sampled$376  = 3'b010;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/rd_ptr_gray#sampled$366  = 3'b100;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/rd_ptr_gray_sync1#sampled$306  = 3'b000;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/rd_ptr_gray_sync2#sampled$296  = 3'b111;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/wr_ptr_bin#sampled$346  = 3'b100;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/wr_ptr_gray#sampled$336  = 3'b100;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/wr_ptr_gray_sync1#sampled$326  = 3'b100;
+    // UUT.dut.$auto$clk2fflogic.\cc:95:sample_data$/wr_ptr_gray_sync2#sampled$316  = 3'b001;
+    UUT.dut.mem[2'b10] = 8'b10100000;
+    UUT.dut.mem[2'b00] = 8'b00000010;
+    UUT.dut.mem[2'b01] = 8'b00000000;
+
+    // state 0
+    PI_rd_rst_n = 1'b0;
+    PI_wr_clk = 1'b0;
+    PI_in_data = 8'b00000000;
+    PI_out_ready = 1'b0;
+    PI_in_valid = 1'b0;
+    PI_wr_rst_n = 1'b0;
+    PI_rd_clk = 1'b0;
+  end
+  always @(posedge clock) begin
+    // state 1
+    if (cycle == 0) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b1;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b1;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b1;
+    end
+
+    // state 2
+    if (cycle == 1) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b0;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b1;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b1;
+    end
+
+    // state 3
+    if (cycle == 2) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b1;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b0;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b0;
+    end
+
+    // state 4
+    if (cycle == 3) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b0;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b0;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b1;
+    end
+
+    // state 5
+    if (cycle == 4) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b1;
+      PI_in_data <= 8'b00000001;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b0;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b0;
+    end
+
+    // state 6
+    if (cycle == 5) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b0;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b0;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b1;
+    end
+
+    // state 7
+    if (cycle == 6) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b1;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b1;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b0;
+    end
+
+    // state 8
+    if (cycle == 7) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b0;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b0;
+      PI_in_valid <= 1'b0;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b1;
+    end
+
+    // state 9
+    if (cycle == 8) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b1;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b1;
+      PI_in_valid <= 1'b1;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b0;
+    end
+
+    // state 10
+    if (cycle == 9) begin
+      PI_rd_rst_n <= 1'b1;
+      PI_wr_clk <= 1'b0;
+      PI_in_data <= 8'b00000000;
+      PI_out_ready <= 1'b1;
+      PI_in_valid <= 1'b0;
+      PI_wr_rst_n <= 1'b1;
+      PI_rd_clk <= 1'b1;
+    end
+
+    genclock <= cycle < 10;
+    cycle <= cycle + 1;
+  end
+endmodule

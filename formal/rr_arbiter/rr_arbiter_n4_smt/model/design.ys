@@ -1,0 +1,9 @@
+# running in formal/rr_arbiter/rr_arbiter_n4_smt/src/
+read -formal -sv rr_arbiter.sv rr_arbiter_formal.sv
+chparam -set NUM_REQ 4 rr_arbiter_formal
+prep -top rr_arbiter_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

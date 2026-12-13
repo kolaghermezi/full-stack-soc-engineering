@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-09-21T12:40:18" hostname="DESKTOP-8I2AL5L" package="fifo_sync_config" id="0" name="cover" tests="1" errors="1" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="ERROR"/>
+</properties>
+<testcase classname="cover" name="cover" time="0">
+<error type="ERROR"/>
+</testcase>
+<system-out>SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_prove] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_config_prove'.
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_config_cover'.
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_sync.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_config_cover/src/fifo_sync.sv'.
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_config_cover/src/fifo_sync_formal.sv'.
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] engine_0: smtbmc z3
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] base: starting process &quot;cd formal/fifo_sync/fifo_sync_config_cover/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] base: ERROR: Module `fifo_sync_formal' not found!
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] base: finished (returncode=1)
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] base: task failed. ERROR.
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] summary: engine_0 (smtbmc z3) did not return a status
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] summary: engine_0 did not produce any traces
+SBY 12:40:18 [formal/fifo_sync/fifo_sync_config_cover] DONE (ERROR, rc=16)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

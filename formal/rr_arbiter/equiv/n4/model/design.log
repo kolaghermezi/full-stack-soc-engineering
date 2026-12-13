@@ -1,0 +1,462 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: rr_arbiter_c0.sv
+Parsing formal SystemVerilog input from `rr_arbiter_c0.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_arbiter_c0'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rr_arbiter.sv
+Parsing formal SystemVerilog input from `rr_arbiter.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_arbiter'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: rr_equiv.sv
+Parsing formal SystemVerilog input from `rr_equiv.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_equiv'.
+Successfully finished Verilog frontend.
+Parameter \NUM_REQ = 4
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_equiv'.
+Parameter \NUM_REQ = 4
+Generating RTLIL representation for module `$paramod\rr_equiv\NUM_REQ=32'00000000000000000000000000000100'.
+
+5. Executing PREP pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.2. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_equiv'.
+Generating RTLIL representation for module `\rr_equiv'.
+
+5.2.1. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Parameter \NUM_REQ = 4
+
+5.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter'.
+Parameter \NUM_REQ = 4
+Generating RTLIL representation for module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100'.
+Parameter \NUM_REQ = 4
+
+5.2.3. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter_c0'.
+Parameter \NUM_REQ = 4
+Generating RTLIL representation for module `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100'.
+
+5.2.4. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100
+Used module:     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100
+
+5.2.5. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100
+Used module:     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100
+Removing unused module `$abstract\rr_equiv'.
+Removing unused module `$abstract\rr_arbiter'.
+Removing unused module `$abstract\rr_arbiter_c0'.
+Removed 3 unused modules.
+Module rr_equiv directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5.3. Executing PROC pass (convert processes to netlists).
+
+5.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$rr_arbiter_c0.sv:66$105 in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Marked 8 switch rules as full_case in process $proc$rr_arbiter_c0.sv:0$70 in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Marked 2 switch rules as full_case in process $proc$rr_arbiter.sv:95$39 in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Marked 1 switch rules as full_case in process $proc$rr_arbiter.sv:0$27 in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Removed a total of 0 dead cases.
+
+5.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 13 assignments to connections.
+
+5.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\rr_equiv.$proc$rr_equiv.sv:17$25'.
+  Set init value: \f_past_valid = 1'0
+
+5.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~17 debug messages>
+
+5.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:66$105'.
+     1/1: $0\priority_ptr[1:0]
+Creating decoders for process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+     1/24: $8\winner_idx[1:0]
+     2/24: $8\grant_valid[0:0]
+     3/24: $8\grant[3:3]
+     4/24: $7\winner_idx[1:0]
+     5/24: $7\grant_valid[0:0]
+     6/24: $7\grant[2:2]
+     7/24: $6\winner_idx[1:0]
+     8/24: $6\grant_valid[0:0]
+     9/24: $6\grant[1:1]
+    10/24: $5\winner_idx[1:0]
+    11/24: $5\grant_valid[0:0]
+    12/24: $5\grant[0:0]
+    13/24: $4\winner_idx[1:0]
+    14/24: $4\grant_valid[0:0]
+    15/24: $4\grant[3:3]
+    16/24: $3\winner_idx[1:0]
+    17/24: $3\grant_valid[0:0]
+    18/24: $3\grant[2:2]
+    19/24: $2\winner_idx[1:0]
+    20/24: $2\grant_valid[0:0]
+    21/24: $2\grant[1:1]
+    22/24: $1\winner_idx[1:0]
+    23/24: $1\grant_valid[0:0]
+    24/24: $1\grant[0:0]
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:95$39'.
+     1/1: $0\priority_ptr[1:0]
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$29'.
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$27'.
+     1/1: $1\grant[3:0]
+Creating decoders for process `\rr_equiv.$proc$rr_equiv.sv:17$25'.
+Creating decoders for process `\rr_equiv.$proc$rr_equiv.sv:37$17'.
+     1/3: $assert$rr_equiv.sv:45$23_EN
+     2/3: $assert$rr_equiv.sv:44$21_EN
+     3/3: $assume$rr_equiv.sv:39$19_EN
+
+5.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.\grant' from process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+No latch inferred for signal `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.\grant_valid' from process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+No latch inferred for signal `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.\winner_idx' from process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+No latch inferred for signal `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$fordecl_block$3.i' from process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+No latch inferred for signal `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$fordecl_block$1.i' from process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.\winner_idx' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$29'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$fordecl_block$6.i' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$29'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.\grant' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$27'.
+
+5.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.\priority_ptr' using process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:66$105'.
+  created $dff cell `$procdff$206' with positive edge clock.
+Creating register for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.\priority_ptr' using process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:95$39'.
+  created $dff cell `$procdff$207' with positive edge clock.
+Creating register for signal `\rr_equiv.\f_past_valid' using process `\rr_equiv.$proc$rr_equiv.sv:37$17'.
+  created $dff cell `$procdff$208' with positive edge clock.
+
+5.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:66$105'.
+Removing empty process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:66$105'.
+Found and cleaned up 8 empty switches in `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+Removing empty process `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter_c0.sv:0$70'.
+Found and cleaned up 3 empty switches in `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:95$39'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:95$39'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$29'.
+Found and cleaned up 1 empty switch in `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$27'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$proc$rr_arbiter.sv:0$27'.
+Removing empty process `rr_equiv.$proc$rr_equiv.sv:17$25'.
+Found and cleaned up 2 empty switches in `\rr_equiv.$proc$rr_equiv.sv:37$17'.
+Removing empty process `rr_equiv.$proc$rr_equiv.sv:37$17'.
+Cleaned up 17 empty switches.
+
+5.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+<suppressed ~3 debug messages>
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+<suppressed ~6 debug messages>
+Optimizing module rr_equiv.
+<suppressed ~1 debug messages>
+
+5.4. Executing FUTURE pass.
+
+5.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module rr_equiv.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module \rr_equiv..
+Removed 3 unused cells and 106 unused wires.
+<suppressed ~6 debug messages>
+
+5.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100...
+Checking module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100...
+Checking module rr_equiv...
+Found and reported 0 problems.
+
+5.8. Executing OPT pass (performing simple optimizations).
+
+5.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module rr_equiv.
+
+5.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100'.
+Finding identical cells in module `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100'.
+Finding identical cells in module `\rr_equiv'.
+Removed a total of 0 cells.
+
+5.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rr_equiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~22 debug messages>
+
+5.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+  Optimizing cells in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+  Optimizing cells in module \rr_equiv.
+Performed a total of 0 changes.
+
+5.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100'.
+Finding identical cells in module `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\rr_equiv'.
+<suppressed ~3 debug messages>
+Removed a total of 2 cells.
+
+5.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module \rr_equiv..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+5.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module rr_equiv.
+
+5.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rr_equiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~21 debug messages>
+
+5.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+  Optimizing cells in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+  Optimizing cells in module \rr_equiv.
+Performed a total of 0 changes.
+
+5.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100'.
+Finding identical cells in module `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100'.
+Finding identical cells in module `\rr_equiv'.
+Removed a total of 0 cells.
+
+5.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module \rr_equiv..
+
+5.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module rr_equiv.
+
+5.8.14. Finished OPT passes. (There is nothing left to do.)
+
+5.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$ternary$rr_arbiter.sv:86$33 ($mux).
+Removed top 1 bits (of 2) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$or$rr_arbiter.sv:85$36 ($or).
+Removed top 1 bits (of 2) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$le$rr_arbiter.sv:37$44 ($le).
+Removed top 1 bits (of 2) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$le$rr_arbiter.sv:37$46 ($le).
+Removed top 1 bits (of 2) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.$or$rr_arbiter.sv:85$34_Y.
+Removed top 31 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$ge$rr_arbiter_c0.sv:39$74 ($ge).
+Removed top 31 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$ge$rr_arbiter_c0.sv:39$78 ($ge).
+Removed top 30 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$ge$rr_arbiter_c0.sv:39$82 ($ge).
+Removed top 30 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$ge$rr_arbiter_c0.sv:39$86 ($ge).
+Removed top 31 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$lt$rr_arbiter_c0.sv:51$90 ($lt).
+Removed top 31 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$lt$rr_arbiter_c0.sv:51$94 ($lt).
+Removed top 30 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$lt$rr_arbiter_c0.sv:51$98 ($lt).
+Removed top 30 bits (of 32) from port A of cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$lt$rr_arbiter_c0.sv:51$102 ($lt).
+Removed top 1 bits (of 2) from mux cell $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$procmux$173 ($mux).
+Removed top 1 bits (of 2) from wire $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.$2\winner_idx[1:0].
+
+5.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module \rr_equiv..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~2 debug messages>
+
+5.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.12. Executing OPT pass (performing simple optimizations).
+
+5.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100.
+Optimizing module rr_equiv.
+
+5.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100'.
+Finding identical cells in module `$paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100'.
+<suppressed ~3 debug messages>
+Finding identical cells in module `\rr_equiv'.
+Removed a total of 1 cells.
+
+5.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100..
+Finding unused cells or wires in module \rr_equiv..
+Removed 0 unused cells and 1 unused wires.
+<suppressed ~1 debug messages>
+
+5.12.4. Finished fast OPT passes.
+
+5.13. Printing statistics.
+
+=== $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100 ===
+
+   Number of wires:                 36
+   Number of wire bits:             61
+   Number of public wires:          12
+   Number of public wire bits:      29
+   Number of ports:                  6
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 39
+     $add                            1
+     $dff                            1
+     $eq                             1
+     $le                             4
+     $logic_and                     11
+     $logic_not                      6
+     $mux                            7
+     $or                             2
+     $reduce_or                      6
+
+=== $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100 ===
+
+   Number of wires:                 59
+   Number of wire bits:             76
+   Number of public wires:           8
+   Number of public wire bits:      16
+   Number of ports:                  6
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 58
+     $add                            1
+     $dff                            1
+     $eq                             1
+     $ge                             4
+     $logic_and                     16
+     $logic_not                      7
+     $lt                             4
+     $mux                           24
+
+=== rr_equiv ===
+
+   Number of wires:                 14
+   Number of wire bits:             23
+   Number of public wires:           9
+   Number of public wire bits:      18
+   Number of ports:                  4
+   Number of port bits:              7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 11
+     $check                          3
+     $dff                            1
+     $eq                             2
+     $logic_not                      1
+     $mux                            2
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100      1
+     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100      1
+
+=== design hierarchy ===
+
+   rr_equiv                          1
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100      1
+     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100      1
+
+   Number of wires:                109
+   Number of wire bits:            160
+   Number of public wires:          29
+   Number of public wire bits:      63
+   Number of ports:                 16
+   Number of port bits:             31
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                106
+     $add                            2
+     $check                          3
+     $dff                            3
+     $eq                             4
+     $ge                             4
+     $le                             4
+     $logic_and                     27
+     $logic_not                     14
+     $lt                             4
+     $mux                           33
+     $or                             2
+     $reduce_or                      6
+
+5.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100...
+Checking module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100...
+Checking module rr_equiv...
+Found and reported 0 problems.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `rr_equiv'. Setting top module to rr_equiv.
+
+6.1. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100
+Used module:     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100
+
+6.2. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100
+Used module:     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000000100
+Removed 0 unused modules.
+Module rr_equiv directly or indirectly contains formal properties -> setting "keep" attribute.
+
+7. Executing jny backend.
+
+8. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 9752fa2dff, CPU: user 0.05s system 0.01s, MEM: 16.84 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 24% 6x opt_expr (0 sec), 18% 5x opt_clean (0 sec), ...

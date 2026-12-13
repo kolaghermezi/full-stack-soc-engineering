@@ -1,0 +1,100 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module fifo_async_cdc_wr2rd_formal.
+Found 0 SCCs in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing CLK2FFLOGIC pass (convert clocked FFs to generic $ff cells).
+
+5.1. Executing PEEPOPT pass (run peephole optimizers).
+Replacing fifo_async_cdc_wr2rd_formal.$procdff$141 ($dff): CLK=\rd_clk, D=\formal_wr_ptr_gray_sync1, Q=$past$fifo_async_cdc_wr2rd_formal.sv:147$4$0
+Replacing fifo_async_cdc_wr2rd_formal.$procdff$140 ($dff): CLK=\rd_clk, D=\rd_rst_n, Q=$past$fifo_async_cdc_wr2rd_formal.sv:136$3$0
+Replacing fifo_async_cdc_wr2rd_formal.$procdff$139 ($dff): CLK=\rd_clk, D=\formal_wr_ptr_gray, Q=$past$fifo_async_cdc_wr2rd_formal.sv:127$2$0
+Replacing fifo_async_cdc_wr2rd_formal.$procdff$138 ($dff): CLK=\rd_clk, D=\rd_rst_n, Q=$past$fifo_async_cdc_wr2rd_formal.sv:115$1$0
+Replacing fifo_async_cdc_wr2rd_formal.$procdff$137 ($dff): CLK=\rd_clk, D=1'1, Q=\rd_sample_valid
+Modifying write port 0 on memory $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.mem: CLK=\wr_clk, A=$0$memwr$\mem$fifo_async.sv:647$21_ADDR[1:0]$48, D=$0$memwr$\mem$fifo_async.sv:647$21_DATA[7:0]$49
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$136 ($dff): CLK=\wr_clk, D=$0\rd_ptr_gray_sync2[2:0], Q=\rd_ptr_gray_sync2
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$135 ($dff): CLK=\wr_clk, D=$0\rd_ptr_gray_sync1[2:0], Q=\rd_ptr_gray_sync1
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$134 ($dff): CLK=\rd_clk, D=$0\wr_ptr_gray_sync2[2:0], Q=\wr_ptr_gray_sync2
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$133 ($dff): CLK=\rd_clk, D=$0\wr_ptr_gray_sync1[2:0], Q=\wr_ptr_gray_sync1
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$129 ($dff): CLK=\wr_clk, D=$0\wr_ptr_gray[2:0], Q=\wr_ptr_gray
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$128 ($dff): CLK=\wr_clk, D=$0\wr_ptr_bin[2:0], Q=\wr_ptr_bin
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$127 ($dff): CLK=\wr_clk, D=$0\full[0:0], Q=\full
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$126 ($dff): CLK=\rd_clk, D=$0\rd_ptr_gray[2:0], Q=\rd_ptr_gray
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$125 ($dff): CLK=\rd_clk, D=$0\rd_ptr_bin[2:0], Q=\rd_ptr_bin
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$124 ($dff): CLK=\rd_clk, D=$0\empty[0:0], Q=\empty
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_async_cdc_wr2rd_formal..
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Removed 12 unused cells and 27 unused wires.
+<suppressed ~14 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$auto$clk2fflogic.cc:197:execute$254 ($ff) from 8'x to 8'00000000
+Setting unused undefined initial value of $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$auto$clk2fflogic.cc:200:execute$256 ($ff) from 2'x to 2'00
+Setting unused undefined initial value of $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$auto$clk2fflogic.cc:203:execute$258 ($ff) from 8'x to 8'00000000
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_cdc_wr2rd_formal..
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async...
+Checking module fifo_async_cdc_wr2rd_formal...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_cdc_wr2rd_formal.
+<suppressed ~4 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+<suppressed ~51 debug messages>
+Finding identical cells in module `\fifo_async_cdc_wr2rd_formal'.
+<suppressed ~51 debug messages>
+Removed a total of 34 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_cdc_wr2rd_formal..
+Removed 0 unused cells and 38 unused wires.
+<suppressed ~2 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_cdc_wr2rd_formal..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 12f5cac609, CPU: user 0.02s system 0.00s, MEM: 17.12 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 39% 4x opt_clean (0 sec), 11% 1x opt_expr (0 sec), ...

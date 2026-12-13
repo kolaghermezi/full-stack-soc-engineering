@@ -1,0 +1,20 @@
+# running in formal/fifo_sync/fifo_sync_config_cover/src/
+
+# Read the synthesizable synchronous FIFO.
+read -formal -sv rtl/common/fifo_sync.sv
+
+# Read the formal verification harness.
+read -formal -sv formal/fifo_sync/fifo_sync_formal.sv
+
+# Elaborate the formal harness as the top-level module.
+prep -top fifo_sync_formal
+
+
+# ============================================================================
+# Source files
+# ============================================================================
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

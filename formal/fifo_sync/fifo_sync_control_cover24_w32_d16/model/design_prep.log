@@ -1,0 +1,101 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module fifo_sync_formal.
+Found 0 SCCs in module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing CLK2FFLOGIC pass (convert clocked FFs to generic $ff cells).
+
+5.1. Executing PEEPOPT pass (run peephole optimizers).
+Replacing fifo_sync_formal.$procdff$301 ($dff): CLK=\clk, D=1'1, Q=\f_past_valid
+Replacing fifo_sync_formal.$procdff$300 ($dff): CLK=\clk, D=\occupancy, Q=$past$fifo_sync_formal_split_w32_d16.sv:468$7$0
+Replacing fifo_sync_formal.$procdff$299 ($dff): CLK=\clk, D=\occupancy, Q=$past$fifo_sync_formal_split_w32_d16.sv:459$6$0
+Replacing fifo_sync_formal.$procdff$298 ($dff): CLK=\clk, D=\occupancy, Q=$past$fifo_sync_formal_split_w32_d16.sv:449$5$0
+Replacing fifo_sync_formal.$procdff$297 ($dff): CLK=\clk, D=\occupancy, Q=$past$fifo_sync_formal_split_w32_d16.sv:439$4$0
+Replacing fifo_sync_formal.$procdff$296 ($dff): CLK=\clk, D=\write_fire, Q=$past$fifo_sync_formal_split_w32_d16.sv:433$3$0
+Replacing fifo_sync_formal.$procdff$295 ($dff): CLK=\clk, D=\read_fire, Q=$past$fifo_sync_formal_split_w32_d16.sv:433$2$0
+Replacing fifo_sync_formal.$procdff$294 ($dff): CLK=\clk, D=\rst_n, Q=$past$fifo_sync_formal_split_w32_d16.sv:409$1$0
+Replacing fifo_sync_formal.$procdff$293 ($dff): CLK=\clk, D=$0\formal_read_count[4:0], Q=\formal_read_count
+Replacing fifo_sync_formal.$procdff$292 ($dff): CLK=\clk, D=$0\formal_write_count[4:0], Q=\formal_write_count
+Modifying write port 0 on memory $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.mem: CLK=\clk, A=$0$memwr$\mem$fifo_sync.sv:61$100_ADDR[3:0]$108, D=$0$memwr$\mem$fifo_sync.sv:61$100_DATA[31:0]$109
+Replacing $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$procdff$288 ($dff): CLK=\clk, D=$0\rd_ptr[3:0], Q=\rd_ptr
+Replacing $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$procdff$287 ($dff): CLK=\clk, D=$0\wr_ptr[3:0], Q=\wr_ptr
+Replacing $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$procdff$286 ($dff): CLK=\clk, D=$0\occupancy[4:0], Q=\occupancy
+Replacing $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$procdff$285 ($dff): CLK=\clk, D=$0\out_data[31:0], Q=\out_data
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_sync_formal..
+Finding unused cells or wires in module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync..
+Removed 63 unused cells and 77 unused wires.
+<suppressed ~65 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$auto$clk2fflogic.cc:197:execute$627 ($ff) from 32'x to 0
+Setting unused undefined initial value of $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$auto$clk2fflogic.cc:200:execute$629 ($ff) from 4'x to 4'0000
+Setting unused undefined initial value of $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.$auto$clk2fflogic.cc:203:execute$631 ($ff) from 32'x to 0
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+Removed 113 unused cells and 113 unused wires.
+<suppressed ~114 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync...
+Checking module fifo_sync_formal...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync.
+Optimizing module fifo_sync_formal.
+<suppressed ~5 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync'.
+<suppressed ~21 debug messages>
+Finding identical cells in module `\fifo_sync_formal'.
+<suppressed ~105 debug messages>
+Removed a total of 42 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+Removed 0 unused cells and 47 unused wires.
+<suppressed ~2 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$3850637e3d6326c8e74b7c65bea6a11d39d2b14d\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: 594cc2ae59, CPU: user 0.03s system 0.01s, MEM: 17.21 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 45% 4x opt_clean (0 sec), 9% 1x formalff (0 sec), ...

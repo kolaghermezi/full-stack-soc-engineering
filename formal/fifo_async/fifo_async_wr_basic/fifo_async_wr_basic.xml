@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-09-30T02:09:05" hostname="DESKTOP-8I2AL5L" package="fifo_async_wr_basic" id="0" name="default" tests="3" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_wr_basic_formal at fifo_async_wr_basic_formal.sv:146.9-146.35" time="0" type="ASSERT" location="fifo_async_wr_basic_formal.sv:146.9-146.35" id="_witness_.check_assert_fifo_async_wr_basic_formal_sv_146_2">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_wr_basic_formal at fifo_async_wr_basic_formal.sv:157.9-163.10" time="0" type="ASSERT" location="fifo_async_wr_basic_formal.sv:157.9-163.10" id="_witness_.check_assert_fifo_async_wr_basic_formal_sv_157_5">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_wr_basic_formal at fifo_async_wr_basic_formal.sv:176.9-180.10" time="0" type="ASSERT" location="fifo_async_wr_basic_formal.sv:176.9-180.10" id="_witness_.check_assert_fifo_async_wr_basic_formal_sv_176_8">
+</testcase>
+<system-out>SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_basic'.
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_basic/src/fifo_async.sv'.
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_basic_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_wr_basic/src/fifo_async_wr_basic_formal.sv'.
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] engine_0: smtbmc z3
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] base: starting process &quot;cd formal/fifo_async/fifo_async_wr_basic/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] base: finished (returncode=0)
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] prep: starting process &quot;cd formal/fifo_async/fifo_async_wr_basic/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] prep: finished (returncode=0)
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] smt2: starting process &quot;cd formal/fifo_async/fifo_async_wr_basic/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] smt2: finished (returncode=0)
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: starting process &quot;cd formal/fifo_async/fifo_async_wr_basic; yosys-smtbmc -s z3 --presat --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  2:09:04 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: starting process &quot;cd formal/fifo_async/fifo_async_wr_basic; yosys-smtbmc -s z3 --presat -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: ##   0:00:00  Solver: z3
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: ##   0:00:00  Status: passed
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: finished (returncode=0)
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.induction: Status returned by engine for induction: pass
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: ##   0:00:00  Status: passed
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: finished (returncode=0)
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] engine_0.basecase: Status returned by engine for basecase: pass
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] summary: engine_0 did not produce any traces
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] summary: successful proof by k-induction.
+SBY  2:09:05 [formal/fifo_async/fifo_async_wr_basic] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

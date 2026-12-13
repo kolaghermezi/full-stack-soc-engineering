@@ -1,0 +1,15 @@
+# running in formal/fifo_async/fifo_async_wr/src/
+# Define FORMAL so fifo_async exposes its verification-only observation ports.
+read -formal -D FORMAL fifo_async.sv
+
+# Parse the formal harness under the same FORMAL build configuration.
+read -formal -D FORMAL fifo_async_wr_formal.sv
+
+# Elaborate the write-domain formal harness as the top-level module.
+prep -top fifo_async_wr_formal
+
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

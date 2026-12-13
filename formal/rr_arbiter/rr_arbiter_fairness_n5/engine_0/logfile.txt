@@ -1,0 +1,34 @@
+ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+Warning: The last 2 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 299. MonoCNF = no. SkipGen = no. SolveAll = no.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 6                                                                 1     6      0.01 sec  T/O =  0  PRV =  0
+2 : 0 15 16                                                             4    28      0.02 sec  T/O =  0  PRV =  0
+3 : 0 11 5 14 ~1                                                         0    28      0.02 sec  T/O =  0  PRV =  0
+4 : 0 11 6 10 18 ~1                                                      4    32      0.03 sec  T/O =  0  PRV =  0
+5 : 0 11 5 9 17 25 ~7                                                    5    32      0.05 sec  T/O =  0  PRV =  0
+6 : 0 11 5 7 5 20 33 ~16                                                 4    37      0.08 sec  T/O =  0  PRV =  0
+Proved output 0 in frame 6.
+Proved output 5 in frame 6.
+Proved output 6 in frame 6.
+Proved output 7 in frame 6.
+Proved output 8 in frame 6.
+7 : 0 11 5 5 5 5 0 16 ~42                                                0    37      0.09 sec  T/O =  0  PRV =  5
+Proved output 1 in frame -1482602672 (converged).
+Proved output 2 in frame 0 (converged).
+Proved output 3 in frame 0 (converged).
+Proved output 4 in frame 0 (converged).
+Proved output 9 in frame 0 (converged).
+Block =   36  Oblig =   200  Clause =   124  Call =  1023 (sat=61.2%)  Cex =   0  Start =   0
+SAT solving =     0.04 sec ( 36.33 %)
+unsat     =     0.00 sec (  4.22 %)
+sat       =     0.04 sec ( 32.10 %)
+Generalize  =     0.03 sec ( 25.76 %)
+Push clause =     0.01 sec (  8.20 %)
+Ternary sim =     0.00 sec (  1.98 %)
+Containment =     0.00 sec (  0.06 %)
+CNF compute =     0.00 sec (  1.74 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     0.11 sec (100.00 %)
+Property proved.  Time =     0.12 sec
+Counter-example is not available.

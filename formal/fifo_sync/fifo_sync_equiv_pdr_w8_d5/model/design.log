@@ -1,0 +1,529 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: fifo_sync.sv
+Parsing formal SystemVerilog input from `fifo_sync.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_sync'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: fifo_sync_instrumented.sv
+Parsing formal SystemVerilog input from `fifo_sync_instrumented.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_sync_instrumented'.
+Successfully finished Verilog frontend.
+
+3. Executing Verilog-2005 frontend: fifo_sync_equiv_miter.sv
+Parsing formal SystemVerilog input from `fifo_sync_equiv_miter.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_sync_equiv_miter'.
+Successfully finished Verilog frontend.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 5
+
+4. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_sync_equiv_miter'.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 5
+Generating RTLIL representation for module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_equiv_miter'.
+
+5. Executing PREP pass.
+
+5.1. Executing HIERARCHY pass (managing design hierarchy).
+
+5.2. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_sync_equiv_miter'.
+Generating RTLIL representation for module `\fifo_sync_equiv_miter'.
+
+5.2.1. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 5
+
+5.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_sync_instrumented'.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 5
+Generating RTLIL representation for module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented'.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 5
+
+5.2.3. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_sync'.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 5
+Generating RTLIL representation for module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync'.
+
+5.2.4. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync
+
+5.2.5. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync
+Removing unused module `$abstract\fifo_sync_equiv_miter'.
+Removing unused module `$abstract\fifo_sync_instrumented'.
+Removing unused module `$abstract\fifo_sync'.
+Removed 3 unused modules.
+Module fifo_sync_equiv_miter directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5.3. Executing PROC pass (convert processes to netlists).
+
+5.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+5.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$fifo_sync.sv:51$120 in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+Marked 4 switch rules as full_case in process $proc$fifo_sync_instrumented.sv:61$95 in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Marked 1 switch rules as full_case in process $proc$fifo_sync_equiv_miter.sv:82$67 in module fifo_sync_equiv_miter.
+Removed a total of 0 dead cases.
+
+5.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 1 redundant assignment.
+Promoted 15 assignments to connections.
+
+5.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:81$86'.
+  Set init value: \saw_simultaneous = 1'0
+Found init rule in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:80$85'.
+  Set init value: \saw_read = 1'0
+Found init rule in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:79$84'.
+  Set init value: \saw_write = 1'0
+Found init rule in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:57$83'.
+  Set init value: \reset_sampled = 1'0
+Found init rule in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:56$82'.
+  Set init value: \first_edge = 1'1
+Found init rule in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:0$78'.
+  Set init value: \clk = 1'0
+
+5.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+5.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~25 debug messages>
+
+5.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+     1/10: $2$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$130
+     2/10: $2$memwr$\mem$fifo_sync.sv:61$113_DATA[7:0]$129
+     3/10: $2$memwr$\mem$fifo_sync.sv:61$113_ADDR[2:0]$128
+     4/10: $1$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$127
+     5/10: $1$memwr$\mem$fifo_sync.sv:61$113_DATA[7:0]$126
+     6/10: $1$memwr$\mem$fifo_sync.sv:61$113_ADDR[2:0]$125
+     7/10: $0\rd_ptr[2:0]
+     8/10: $0\wr_ptr[2:0]
+     9/10: $0\occupancy[2:0]
+    10/10: $0\out_data[7:0]
+Creating decoders for process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+     1/10: $2$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$105
+     2/10: $2$memwr$\mem$fifo_sync_instrumented.sv:71$87_DATA[7:0]$104
+     3/10: $2$memwr$\mem$fifo_sync_instrumented.sv:71$87_ADDR[2:0]$103
+     4/10: $1$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$102
+     5/10: $1$memwr$\mem$fifo_sync_instrumented.sv:71$87_DATA[7:0]$101
+     6/10: $1$memwr$\mem$fifo_sync_instrumented.sv:71$87_ADDR[2:0]$100
+     7/10: $0\rd_ptr[2:0]
+     8/10: $0\wr_ptr[2:0]
+     9/10: $0\occupancy[2:0]
+    10/10: $0\out_data[7:0]
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:81$86'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:80$85'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:79$84'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:57$83'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:56$82'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:0$79'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:0$78'.
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:82$67'.
+     1/5: $cover$fifo_sync_equiv_miter.sv:97$77_EN
+     2/5: $cover$fifo_sync_equiv_miter.sv:96$75_EN
+     3/5: $0\saw_simultaneous[0:0]
+     4/5: $0\saw_read[0:0]
+     5/5: $0\saw_write[0:0]
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:59$51'.
+     1/8: $assert$fifo_sync_equiv_miter.sv:74$65_EN
+     2/8: $assert$fifo_sync_equiv_miter.sv:71$63_EN
+     3/8: $assert$fifo_sync_equiv_miter.sv:70$61_EN
+     4/8: $assert$fifo_sync_equiv_miter.sv:69$59_EN
+     5/8: $assert$fifo_sync_equiv_miter.sv:68$57_EN
+     6/8: $assert$fifo_sync_equiv_miter.sv:67$55_EN
+     7/8: $assume$fifo_sync_equiv_miter.sv:61$52_EN
+     8/8: $0\reset_sampled[0:0]
+Creating decoders for process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:15$44'.
+
+5.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+5.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.\out_data' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$287' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.\occupancy' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$288' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.\wr_ptr' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$289' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.\rd_ptr' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$290' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$memwr$\mem$fifo_sync.sv:61$113_ADDR' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$291' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$memwr$\mem$fifo_sync.sv:61$113_DATA' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$292' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$memwr$\mem$fifo_sync.sv:61$113_EN' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+  created $dff cell `$procdff$293' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.\out_data' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$294' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.\occupancy' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$295' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.\wr_ptr' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$296' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.\rd_ptr' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$297' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$memwr$\mem$fifo_sync_instrumented.sv:71$87_ADDR' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$298' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$memwr$\mem$fifo_sync_instrumented.sv:71$87_DATA' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$299' with positive edge clock.
+Creating register for signal `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN' using process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+  created $dff cell `$procdff$300' with positive edge clock.
+Creating register for signal `\fifo_sync_equiv_miter.\saw_write' using process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:82$67'.
+  created $dff cell `$procdff$301' with positive edge clock.
+Creating register for signal `\fifo_sync_equiv_miter.\saw_read' using process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:82$67'.
+  created $dff cell `$procdff$302' with positive edge clock.
+Creating register for signal `\fifo_sync_equiv_miter.\saw_simultaneous' using process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:82$67'.
+  created $dff cell `$procdff$303' with positive edge clock.
+Creating register for signal `\fifo_sync_equiv_miter.\first_edge' using process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:59$51'.
+  created $dff cell `$procdff$304' with positive edge clock.
+Creating register for signal `\fifo_sync_equiv_miter.\reset_sampled' using process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:59$51'.
+  created $dff cell `$procdff$305' with positive edge clock.
+Creating register for signal `\fifo_sync_equiv_miter.\clk' using process `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:15$44'.
+  created $ff cell `$procdff$306' with global clock.
+
+5.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+5.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 8 empty switches in `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+Removing empty process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$proc$fifo_sync.sv:51$120'.
+Found and cleaned up 8 empty switches in `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+Removing empty process `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$proc$fifo_sync_instrumented.sv:61$95'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:81$86'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:80$85'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:79$84'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:57$83'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:56$82'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:0$79'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:0$78'.
+Found and cleaned up 6 empty switches in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:82$67'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:82$67'.
+Found and cleaned up 3 empty switches in `\fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:59$51'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:59$51'.
+Removing empty process `fifo_sync_equiv_miter.$proc$fifo_sync_equiv_miter.sv:15$44'.
+Cleaned up 25 empty switches.
+
+5.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+<suppressed ~11 debug messages>
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+<suppressed ~11 debug messages>
+Optimizing module fifo_sync_equiv_miter.
+<suppressed ~4 debug messages>
+
+5.4. Executing FUTURE pass.
+
+5.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Optimizing module fifo_sync_equiv_miter.
+
+5.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+Removed 10 unused cells and 131 unused wires.
+<suppressed ~13 debug messages>
+
+5.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync...
+Checking module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented...
+Checking module fifo_sync_equiv_miter...
+Found and reported 0 problems.
+
+5.8. Executing OPT pass (performing simple optimizations).
+
+5.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Optimizing module fifo_sync_equiv_miter.
+
+5.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync'.
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented'.
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+<suppressed ~6 debug messages>
+Removed a total of 2 cells.
+
+5.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$142.
+    dead port 2/2 on $mux $procmux$148.
+    dead port 2/2 on $mux $procmux$154.
+Running muxtree optimizer on module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$196.
+    dead port 2/2 on $mux $procmux$202.
+    dead port 2/2 on $mux $procmux$208.
+Running muxtree optimizer on module \fifo_sync_equiv_miter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 6 multiplexer ports.
+<suppressed ~27 debug messages>
+
+5.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+    Consolidated identical input bits for $mux cell $procmux$139:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$139_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$139_Y [0]
+      New connections: $procmux$139_Y [7:1] = { $procmux$139_Y [0] $procmux$139_Y [0] $procmux$139_Y [0] $procmux$139_Y [0] $procmux$139_Y [0] $procmux$139_Y [0] $procmux$139_Y [0] }
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+    Consolidated identical input bits for $mux cell $procmux$157:
+      Old ports: A=8'00000000, B=$2$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$130, Y=$0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123
+      New ports: A=1'0, B=$procmux$139_Y [0], Y=$0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0]
+      New connections: $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [7:1] = { $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] $0$memwr$\mem$fifo_sync.sv:61$113_EN[7:0]$123 [0] }
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+    Consolidated identical input bits for $mux cell $procmux$193:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$193_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$193_Y [0]
+      New connections: $procmux$193_Y [7:1] = { $procmux$193_Y [0] $procmux$193_Y [0] $procmux$193_Y [0] $procmux$193_Y [0] $procmux$193_Y [0] $procmux$193_Y [0] $procmux$193_Y [0] }
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+    Consolidated identical input bits for $mux cell $procmux$211:
+      Old ports: A=8'00000000, B=$2$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$105, Y=$0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98
+      New ports: A=1'0, B=$procmux$193_Y [0], Y=$0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0]
+      New connections: $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [7:1] = { $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] $0$memwr$\mem$fifo_sync_instrumented.sv:71$87_EN[7:0]$98 [0] }
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+  Optimizing cells in module \fifo_sync_equiv_miter.
+Performed a total of 4 changes.
+
+5.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync'.
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented'.
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+<suppressed ~18 debug messages>
+Removed a total of 6 cells.
+
+5.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+Removed 0 unused cells and 14 unused wires.
+<suppressed ~3 debug messages>
+
+5.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Optimizing module fifo_sync_equiv_miter.
+
+5.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+5.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \fifo_sync_equiv_miter..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~21 debug messages>
+
+5.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+  Optimizing cells in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+  Optimizing cells in module \fifo_sync_equiv_miter.
+Performed a total of 0 changes.
+
+5.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync'.
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented'.
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+Removed a total of 0 cells.
+
+5.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+
+5.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Optimizing module fifo_sync_equiv_miter.
+
+5.8.14. Finished OPT passes. (There is nothing left to do.)
+
+5.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.$procmux$182_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.$procmux$236_CMP0 ($eq).
+
+5.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+
+5.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+5.12. Executing OPT pass (performing simple optimizations).
+
+5.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync.
+Optimizing module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented.
+Optimizing module fifo_sync_equiv_miter.
+
+5.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync'.
+Finding identical cells in module `$paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented'.
+Finding identical cells in module `\fifo_sync_equiv_miter'.
+Removed a total of 0 cells.
+
+5.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync..
+Finding unused cells or wires in module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented..
+Finding unused cells or wires in module \fifo_sync_equiv_miter..
+
+5.12.4. Finished fast OPT passes.
+
+5.13. Printing statistics.
+
+=== $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync ===
+
+   Number of wires:                 40
+   Number of wire bits:            137
+   Number of public wires:          15
+   Number of public wire bits:      35
+   Number of ports:                 11
+   Number of port bits:             27
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 35
+     $add                            3
+     $dff                            4
+     $eq                             5
+     $logic_and                      2
+     $logic_not                      3
+     $mem_v2                         1
+     $mux                           15
+     $pmux                           1
+     $sub                            1
+
+=== $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented ===
+
+   Number of wires:                 44
+   Number of wire bits:            154
+   Number of public wires:          19
+   Number of public wire bits:      52
+   Number of ports:                 15
+   Number of port bits:             44
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 35
+     $add                            3
+     $dff                            4
+     $eq                             5
+     $logic_and                      2
+     $logic_not                      3
+     $mem_v2                         1
+     $mux                           15
+     $pmux                           1
+     $sub                            1
+
+=== fifo_sync_equiv_miter ===
+
+   Number of wires:                 53
+   Number of wire bits:             91
+   Number of public wires:          26
+   Number of public wire bits:      64
+   Number of ports:                  0
+   Number of port bits:              0
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 50
+     $anyseq                         5
+     $check                         10
+     $dff                            5
+     $eq                             6
+     $ff                             1
+     $logic_and                      6
+     $logic_not                      1
+     $mux                           13
+     $not                            1
+     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync      1
+     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented      1
+
+=== design hierarchy ===
+
+   fifo_sync_equiv_miter             1
+     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync      1
+     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented      1
+
+   Number of wires:                137
+   Number of wire bits:            382
+   Number of public wires:          60
+   Number of public wire bits:     151
+   Number of ports:                 26
+   Number of port bits:             71
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                118
+     $add                            6
+     $anyseq                         5
+     $check                         10
+     $dff                           13
+     $eq                            16
+     $ff                             1
+     $logic_and                     10
+     $logic_not                      7
+     $mem_v2                         2
+     $mux                           43
+     $not                            1
+     $pmux                           2
+     $sub                            2
+
+5.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync...
+Checking module $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented...
+Checking module fifo_sync_equiv_miter...
+Found and reported 0 problems.
+
+6. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fifo_sync_equiv_miter'. Setting top module to fifo_sync_equiv_miter.
+
+6.1. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync
+
+6.2. Analyzing design hierarchy..
+Top module:  \fifo_sync_equiv_miter
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync_instrumented
+Used module:     $paramod$50a336b89c0ed505e0427246704809e88712ee83\fifo_sync
+Removed 0 unused modules.
+Module fifo_sync_equiv_miter directly or indirectly contains formal properties -> setting "keep" attribute.
+
+7. Executing jny backend.
+
+8. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: b9e937ca35, CPU: user 0.03s system 0.01s, MEM: 17.32 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 20% 5x opt_clean (0 sec), 19% 6x opt_expr (0 sec), ...

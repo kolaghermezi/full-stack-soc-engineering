@@ -1,0 +1,48 @@
+initial
+assume (= [$auto$async2sync.cc:101:execute$129] false)
+assume (= [$auto$async2sync.cc:110:execute$133] true)
+assume (= [$auto$async2sync.cc:110:execute$139] true)
+assume (= [$auto$async2sync.cc:110:execute$145] true)
+assume (= [$auto$async2sync.cc:110:execute$151] true)
+assume (= [$auto$async2sync.cc:110:execute$157] true)
+assume (= [dut.data_q] #x00000000000000000000000000000001)
+assume (= [dut.valid_q] false)
+assume (= [initialized] false)
+assume (= [previous_drain] false)
+assume (= [previous_occupied] false)
+assume (= [stall_count] #b000)
+
+state 0
+assume (= [clk] false)
+assume (= [m_ready] false)
+assume (= [rst_n] false)
+assume (= [s_data] #x00000000000000000000000000000000)
+assume (= [s_valid] false)
+
+state 1
+assume (= [clk] false)
+assume (= [m_ready] false)
+assume (= [rst_n] true)
+assume (= [s_data] #x00000000000000000000000000000000)
+assume (= [s_valid] true)
+
+state 2
+assume (= [clk] false)
+assume (= [m_ready] true)
+assume (= [rst_n] true)
+assume (= [s_data] #x04000000000000000000000000000000)
+assume (= [s_valid] false)
+
+state 3
+assume (= [clk] false)
+assume (= [m_ready] false)
+assume (= [rst_n] true)
+assume (= [s_data] #x00000000000000000000000000000000)
+assume (= [s_valid] false)
+
+state 4
+assume (= [clk] false)
+assume (= [m_ready] false)
+assume (= [rst_n] false)
+assume (= [s_data] #x00000000000000000000000000000000)
+assume (= [s_valid] false)

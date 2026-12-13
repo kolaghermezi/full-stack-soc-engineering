@@ -1,0 +1,11 @@
+input 0 0 advance
+input 1 0 clk
+input 2 0 req
+input 3 1 req
+input 4 0 rst_n
+init 5 0 ref_ptr
+init 6 0 dut.priority_ptr
+latch 5 0 f_past_valid
+latch 6 0 ref_ptr
+latch 7 0 dut.priority_ptr
+ninitff 8

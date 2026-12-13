@@ -1,0 +1,120 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fifo_async_cdc_rd2wr_formal'. Setting top module to fifo_async_cdc_rd2wr_formal.
+
+2.1. Analyzing design hierarchy..
+Top module:  \fifo_async_cdc_rd2wr_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async
+
+2.2. Analyzing design hierarchy..
+Top module:  \fifo_async_cdc_rd2wr_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async
+Removed 0 unused modules.
+Module fifo_async_cdc_rd2wr_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== fifo_async_cdc_rd2wr_formal ===
+
+   Number of wires:                 59
+   Number of wire bits:             95
+   Number of public wires:          20
+   Number of public wire bits:      44
+   Number of ports:                  7
+   Number of port bits:             14
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 45
+     $and                            4
+     $anyinit                        4
+     $assert                         4
+     $eq                             2
+     $eqx                            1
+     $ff                            14
+     $logic_not                      2
+     $mux                           13
+     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async      1
+
+=== $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async ===
+
+   Number of wires:                 90
+   Number of wire bits:            250
+   Number of public wires:          45
+   Number of public wire bits:     115
+   Number of ports:                 27
+   Number of port bits:             65
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 68
+     $add                            2
+     $anyinit                       10
+     $anyseq                         2
+     $eq                             2
+     $eqx                            3
+     $ff                            15
+     $logic_and                      2
+     $logic_not                      2
+     $mem_v2                         1
+     $mux                           26
+     $not                            1
+     $xor                            2
+
+=== design hierarchy ===
+
+   fifo_async_cdc_rd2wr_formal       1
+     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async      1
+
+   Number of wires:                149
+   Number of wire bits:            345
+   Number of public wires:          65
+   Number of public wire bits:     159
+   Number of ports:                 34
+   Number of port bits:             79
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                112
+     $add                            2
+     $and                            4
+     $anyinit                       14
+     $anyseq                         2
+     $assert                         4
+     $eq                             4
+     $eqx                            4
+     $ff                            29
+     $logic_and                      2
+     $logic_not                      4
+     $mem_v2                         1
+     $mux                           39
+     $not                            1
+     $xor                            2
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Creating SMT-LIBv2 representation of module fifo_async_cdc_rd2wr_formal.
+
+End of script. Logfile hash: 6cf9cdda17, CPU: user 0.00s system 0.01s, MEM: 17.32 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 63% 2x write_smt2 (0 sec), 25% 2x read_rtlil (0 sec), ...

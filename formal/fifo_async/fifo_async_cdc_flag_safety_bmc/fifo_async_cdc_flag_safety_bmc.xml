@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-11-26T11:45:22" hostname="Saudado" package="fifo_async_cdc_flag_safety_bmc" id="0" name="default" tests="3" errors="0" failures="0" time="321" skipped="1">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_recovery_formal at fifo_async_cdc_recovery_formal.sv:336.17-336.48" time="0" type="ASSERT" location="fifo_async_cdc_recovery_formal.sv:336.17-336.48" id="_witness_.check_assert_fifo_async_cdc_recovery_formal_sv_336_51">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_recovery_formal at fifo_async_cdc_recovery_formal.sv:376.17-376.50" time="0" type="ASSERT" location="fifo_async_cdc_recovery_formal.sv:376.17-376.50" id="_witness_.check_assert_fifo_async_cdc_recovery_formal_sv_376_56">
+</testcase>
+<testcase classname="default" name="Property COVER in fifo_async_cdc_recovery_formal at fifo_async_cdc_recovery_formal.sv:276.9-283.10" time="0" type="COVER" location="fifo_async_cdc_recovery_formal.sv:276.9-283.10" id="_witness_.check_cover_fifo_async_cdc_recovery_formal_sv_276_39">
+<skipped />
+</testcase>
+<system-out>SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_flag_safety_bmc'.
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_flag_safety_bmc/src/fifo_async.sv'.
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_recovery_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_flag_safety_bmc/src/fifo_async_cdc_recovery_formal.sv'.
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: smtbmc z3
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] base: starting process &quot;cd formal/fifo_async/fifo_async_cdc_flag_safety_bmc/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] base: finished (returncode=0)
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] prep: starting process &quot;cd formal/fifo_async/fifo_async_cdc_flag_safety_bmc/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] prep: finished (returncode=0)
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] smt2: starting process &quot;cd formal/fifo_async/fifo_async_cdc_flag_safety_bmc/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] smt2: finished (returncode=0)
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: starting process &quot;cd formal/fifo_async/fifo_async_cdc_flag_safety_bmc; yosys-smtbmc -s z3 --presat --noprogress -t 30  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 11:40:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Solver: z3
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY 11:40:01 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY 11:40:02 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:01  Checking assumptions in step 10..
+SBY 11:40:02 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:01  Checking assertions in step 10..
+SBY 11:40:02 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:01  Checking assumptions in step 11..
+SBY 11:40:02 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:01  Checking assertions in step 11..
+SBY 11:40:03 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:02  Checking assumptions in step 12..
+SBY 11:40:03 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:02  Checking assertions in step 12..
+SBY 11:40:04 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:03  Checking assumptions in step 13..
+SBY 11:40:04 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:03  Checking assertions in step 13..
+SBY 11:40:06 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:05  Checking assumptions in step 14..
+SBY 11:40:06 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:05  Checking assertions in step 14..
+SBY 11:40:08 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:07  Checking assumptions in step 15..
+SBY 11:40:08 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:07  Checking assertions in step 15..
+SBY 11:40:10 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:09  Checking assumptions in step 16..
+SBY 11:40:10 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:09  Checking assertions in step 16..
+SBY 11:40:12 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:11  Checking assumptions in step 17..
+SBY 11:40:13 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:12  Checking assertions in step 17..
+SBY 11:40:15 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:14  Checking assumptions in step 18..
+SBY 11:40:16 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:15  Checking assertions in step 18..
+SBY 11:40:23 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:22  Checking assumptions in step 19..
+SBY 11:40:24 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:23  Checking assertions in step 19..
+SBY 11:40:28 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:27  Checking assumptions in step 20..
+SBY 11:40:30 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:29  Checking assertions in step 20..
+SBY 11:40:39 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:39  Checking assumptions in step 21..
+SBY 11:40:49 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:00:48  Checking assertions in step 21..
+SBY 11:41:04 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:03  Checking assumptions in step 22..
+SBY 11:41:06 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:05  Checking assertions in step 22..
+SBY 11:41:18 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:17  Checking assumptions in step 23..
+SBY 11:41:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:21  Checking assertions in step 23..
+SBY 11:41:33 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:32  Checking assumptions in step 24..
+SBY 11:41:37 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:36  Checking assertions in step 24..
+SBY 11:41:48 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:47  Checking assumptions in step 25..
+SBY 11:41:57 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:01:56  Checking assertions in step 25..
+SBY 11:42:19 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:02:18  Checking assumptions in step 26..
+SBY 11:42:23 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:02:22  Checking assertions in step 26..
+SBY 11:42:47 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:02:46  Checking assumptions in step 27..
+SBY 11:43:00 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:02:59  Checking assertions in step 27..
+SBY 11:43:34 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:03:33  Checking assumptions in step 28..
+SBY 11:43:38 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:03:37  Checking assertions in step 28..
+SBY 11:44:24 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:04:23  Checking assumptions in step 29..
+SBY 11:44:42 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:04:41  Checking assertions in step 29..
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: ##   0:05:21  Status: passed
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: finished (returncode=0)
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] engine_0: Status returned by engine: pass
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] summary: Elapsed clock time [H:MM:SS (secs)]: 0:05:22 (322)
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] summary: Elapsed process time [H:MM:SS (secs)]: 0:05:21 (321)
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] summary: engine_0 (smtbmc z3) returned pass
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] summary: engine_0 did not produce any traces
+SBY 11:45:22 [formal/fifo_async/fifo_async_cdc_flag_safety_bmc] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

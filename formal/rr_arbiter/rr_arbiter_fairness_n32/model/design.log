@@ -1,0 +1,761 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: rr_arbiter.sv
+Parsing formal SystemVerilog input from `rr_arbiter.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_arbiter'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: rr_arbiter_fairness.sv
+Parsing formal SystemVerilog input from `rr_arbiter_fairness.sv' to AST representation.
+Storing AST representation for module `$abstract\rr_arbiter_fairness'.
+Successfully finished Verilog frontend.
+Parameter \NUM_REQ = 32
+
+3. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter_fairness'.
+Parameter \NUM_REQ = 32
+Generating RTLIL representation for module `$paramod\rr_arbiter_fairness\NUM_REQ=32'00000000000000000000000000100000'.
+
+4. Executing PREP pass.
+
+4.1. Executing HIERARCHY pass (managing design hierarchy).
+
+4.2. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter_fairness'.
+Generating RTLIL representation for module `\rr_arbiter_fairness'.
+
+4.2.1. Analyzing design hierarchy..
+Top module:  \rr_arbiter_fairness
+Parameter \NUM_REQ = 32
+
+4.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\rr_arbiter'.
+Parameter \NUM_REQ = 32
+Generating RTLIL representation for module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000'.
+
+4.2.3. Analyzing design hierarchy..
+Top module:  \rr_arbiter_fairness
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000
+
+4.2.4. Analyzing design hierarchy..
+Top module:  \rr_arbiter_fairness
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000
+Removing unused module `$abstract\rr_arbiter_fairness'.
+Removing unused module `$abstract\rr_arbiter'.
+Removed 2 unused modules.
+Module rr_arbiter_fairness directly or indirectly contains formal properties -> setting "keep" attribute.
+
+4.3. Executing PROC pass (convert processes to netlists).
+
+4.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+4.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 2 switch rules as full_case in process $proc$rr_arbiter.sv:95$980 in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Marked 1 switch rules as full_case in process $proc$rr_arbiter.sv:0$912 in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$896 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$882 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$868 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$854 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$840 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$826 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$812 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$798 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$784 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$770 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$756 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$742 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$728 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$714 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$700 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$686 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$672 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$658 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$644 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$630 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$616 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$602 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$588 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$574 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$560 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$546 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$532 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$518 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$504 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$490 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$476 in module rr_arbiter_fairness.
+Marked 3 switch rules as full_case in process $proc$rr_arbiter_fairness.sv:43$462 in module rr_arbiter_fairness.
+Removed a total of 0 dead cases.
+
+4.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 5 assignments to connections.
+
+4.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:18$910'.
+  Set init value: \f_past_valid = 1'0
+
+4.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+4.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~197 debug messages>
+
+4.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:95$980'.
+     1/1: $0\priority_ptr[4:0]
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$914'.
+Creating decoders for process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$912'.
+     1/1: $1\grant[31:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:18$910'.
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$896'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$909_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$903_EN
+     3/3: $0\fairness[31].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$882'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$895_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$889_EN
+     3/3: $0\fairness[30].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$868'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$881_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$875_EN
+     3/3: $0\fairness[29].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$854'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$867_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$861_EN
+     3/3: $0\fairness[28].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$840'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$853_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$847_EN
+     3/3: $0\fairness[27].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$826'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$839_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$833_EN
+     3/3: $0\fairness[26].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$812'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$825_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$819_EN
+     3/3: $0\fairness[25].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$798'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$811_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$805_EN
+     3/3: $0\fairness[24].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$784'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$797_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$791_EN
+     3/3: $0\fairness[23].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$770'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$783_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$777_EN
+     3/3: $0\fairness[22].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$756'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$769_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$763_EN
+     3/3: $0\fairness[21].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$742'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$755_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$749_EN
+     3/3: $0\fairness[20].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$728'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$741_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$735_EN
+     3/3: $0\fairness[19].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$714'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$727_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$721_EN
+     3/3: $0\fairness[18].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$700'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$713_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$707_EN
+     3/3: $0\fairness[17].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$686'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$699_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$693_EN
+     3/3: $0\fairness[16].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$672'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$685_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$679_EN
+     3/3: $0\fairness[15].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$658'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$671_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$665_EN
+     3/3: $0\fairness[14].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$644'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$657_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$651_EN
+     3/3: $0\fairness[13].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$630'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$643_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$637_EN
+     3/3: $0\fairness[12].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$616'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$629_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$623_EN
+     3/3: $0\fairness[11].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$602'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$615_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$609_EN
+     3/3: $0\fairness[10].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$588'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$601_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$595_EN
+     3/3: $0\fairness[9].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$574'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$587_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$581_EN
+     3/3: $0\fairness[8].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$560'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$573_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$567_EN
+     3/3: $0\fairness[7].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$546'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$559_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$553_EN
+     3/3: $0\fairness[6].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$532'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$545_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$539_EN
+     3/3: $0\fairness[5].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$518'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$531_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$525_EN
+     3/3: $0\fairness[4].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$504'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$517_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$511_EN
+     3/3: $0\fairness[3].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$490'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$503_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$497_EN
+     3/3: $0\fairness[2].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$476'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$489_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$483_EN
+     3/3: $0\fairness[1].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$462'.
+     1/3: $assert$rr_arbiter_fairness.sv:67$475_EN
+     2/3: $assert$rr_arbiter_fairness.sv:61$469_EN
+     3/3: $0\fairness[0].missed[5:0]
+Creating decoders for process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:31$458'.
+     1/1: $assume$rr_arbiter_fairness.sv:33$460_EN
+
+4.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.\winner_idx' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$914'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$fordecl_block$2.i' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$914'.
+No latch inferred for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.\grant' from process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$912'.
+
+4.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.\priority_ptr' using process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:95$980'.
+  created $dff cell `$procdff$1792' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[31].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$896'.
+  created $dff cell `$procdff$1793' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[30].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$882'.
+  created $dff cell `$procdff$1794' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[29].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$868'.
+  created $dff cell `$procdff$1795' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[28].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$854'.
+  created $dff cell `$procdff$1796' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[27].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$840'.
+  created $dff cell `$procdff$1797' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[26].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$826'.
+  created $dff cell `$procdff$1798' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[25].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$812'.
+  created $dff cell `$procdff$1799' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[24].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$798'.
+  created $dff cell `$procdff$1800' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[23].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$784'.
+  created $dff cell `$procdff$1801' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[22].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$770'.
+  created $dff cell `$procdff$1802' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[21].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$756'.
+  created $dff cell `$procdff$1803' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[20].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$742'.
+  created $dff cell `$procdff$1804' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[19].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$728'.
+  created $dff cell `$procdff$1805' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[18].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$714'.
+  created $dff cell `$procdff$1806' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[17].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$700'.
+  created $dff cell `$procdff$1807' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[16].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$686'.
+  created $dff cell `$procdff$1808' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[15].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$672'.
+  created $dff cell `$procdff$1809' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[14].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$658'.
+  created $dff cell `$procdff$1810' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[13].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$644'.
+  created $dff cell `$procdff$1811' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[12].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$630'.
+  created $dff cell `$procdff$1812' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[11].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$616'.
+  created $dff cell `$procdff$1813' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[10].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$602'.
+  created $dff cell `$procdff$1814' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[9].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$588'.
+  created $dff cell `$procdff$1815' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[8].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$574'.
+  created $dff cell `$procdff$1816' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[7].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$560'.
+  created $dff cell `$procdff$1817' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[6].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$546'.
+  created $dff cell `$procdff$1818' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[5].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$532'.
+  created $dff cell `$procdff$1819' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[4].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$518'.
+  created $dff cell `$procdff$1820' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[3].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$504'.
+  created $dff cell `$procdff$1821' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[2].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$490'.
+  created $dff cell `$procdff$1822' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[1].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$476'.
+  created $dff cell `$procdff$1823' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\fairness[0].missed' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$462'.
+  created $dff cell `$procdff$1824' with positive edge clock.
+Creating register for signal `\rr_arbiter_fairness.\f_past_valid' using process `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:31$458'.
+  created $dff cell `$procdff$1825' with positive edge clock.
+
+4.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+4.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 3 empty switches in `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:95$980'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:95$980'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$914'.
+Found and cleaned up 1 empty switch in `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$912'.
+Removing empty process `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$proc$rr_arbiter.sv:0$912'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:18$910'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$896'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$896'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$882'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$882'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$868'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$868'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$854'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$854'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$840'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$840'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$826'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$826'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$812'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$812'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$798'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$798'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$784'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$784'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$770'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$770'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$756'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$756'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$742'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$742'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$728'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$728'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$714'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$714'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$700'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$700'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$686'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$686'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$672'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$672'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$658'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$658'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$644'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$644'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$630'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$630'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$616'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$616'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$602'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$602'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$588'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$588'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$574'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$574'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$560'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$560'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$546'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$546'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$532'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$532'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$518'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$518'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$504'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$504'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$490'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$490'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$476'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$476'.
+Found and cleaned up 6 empty switches in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$462'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:43$462'.
+Found and cleaned up 1 empty switch in `\rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:31$458'.
+Removing empty process `rr_arbiter_fairness.$proc$rr_arbiter_fairness.sv:31$458'.
+Cleaned up 197 empty switches.
+
+4.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+<suppressed ~6 debug messages>
+Optimizing module rr_arbiter_fairness.
+<suppressed ~65 debug messages>
+
+4.4. Executing FUTURE pass.
+
+4.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Optimizing module rr_arbiter_fairness.
+
+4.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \rr_arbiter_fairness..
+Removed 66 unused cells and 503 unused wires.
+<suppressed ~68 debug messages>
+
+4.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000...
+Checking module rr_arbiter_fairness...
+Found and reported 0 problems.
+
+4.8. Executing OPT pass (performing simple optimizations).
+
+4.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Optimizing module rr_arbiter_fairness.
+
+4.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000'.
+Finding identical cells in module `\rr_arbiter_fairness'.
+<suppressed ~186 debug messages>
+Removed a total of 62 cells.
+
+4.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rr_arbiter_fairness..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~130 debug messages>
+
+4.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+  Optimizing cells in module \rr_arbiter_fairness.
+Performed a total of 0 changes.
+
+4.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000'.
+Finding identical cells in module `\rr_arbiter_fairness'.
+<suppressed ~93 debug messages>
+Removed a total of 31 cells.
+
+4.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \rr_arbiter_fairness..
+Removed 0 unused cells and 93 unused wires.
+<suppressed ~1 debug messages>
+
+4.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Optimizing module rr_arbiter_fairness.
+
+4.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+4.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \rr_arbiter_fairness..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~99 debug messages>
+
+4.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+  Optimizing cells in module \rr_arbiter_fairness.
+Performed a total of 0 changes.
+
+4.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000'.
+Finding identical cells in module `\rr_arbiter_fairness'.
+Removed a total of 0 cells.
+
+4.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \rr_arbiter_fairness..
+
+4.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Optimizing module rr_arbiter_fairness.
+
+4.8.14. Finished OPT passes. (There is nothing left to do.)
+
+4.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 4 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$918 ($mux).
+Removed top 3 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$920 ($mux).
+Removed top 4 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$921 ($or).
+Removed top 3 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$921 ($or).
+Removed top 3 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$921 ($or).
+Removed top 3 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$922 ($mux).
+Removed top 3 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$923 ($or).
+Removed top 3 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$923 ($or).
+Removed top 3 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$923 ($or).
+Removed top 2 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$924 ($mux).
+Removed top 3 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$925 ($or).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$925 ($or).
+Removed top 2 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$925 ($or).
+Removed top 2 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$926 ($mux).
+Removed top 2 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$927 ($or).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$927 ($or).
+Removed top 2 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$927 ($or).
+Removed top 2 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$928 ($mux).
+Removed top 2 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$929 ($or).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$929 ($or).
+Removed top 2 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$929 ($or).
+Removed top 2 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$930 ($mux).
+Removed top 2 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$931 ($or).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$931 ($or).
+Removed top 2 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$931 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$932 ($mux).
+Removed top 2 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$933 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$933 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$933 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$934 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$935 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$935 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$935 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$936 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$937 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$937 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$937 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$938 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$939 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$939 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$939 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$940 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$941 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$941 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$941 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$942 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$943 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$943 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$943 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$944 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$945 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$945 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$945 ($or).
+Removed top 1 bits (of 5) from mux cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$946 ($mux).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$947 ($or).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$947 ($or).
+Removed top 1 bits (of 5) from port Y of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$947 ($or).
+Removed top 1 bits (of 5) from port A of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$949 ($or).
+Removed top 4 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$985 ($le).
+Removed top 4 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$987 ($le).
+Removed top 3 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$995 ($le).
+Removed top 3 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1003 ($le).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1011 ($le).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1019 ($le).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1027 ($le).
+Removed top 2 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1035 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1043 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1051 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1059 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1067 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1075 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1083 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1091 ($le).
+Removed top 1 bits (of 5) from port B of cell $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$le$rr_arbiter.sv:37$1099 ($le).
+Removed top 4 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$919_Y.
+Removed top 3 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$921_Y.
+Removed top 3 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$923_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$925_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$927_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$929_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$931_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$933_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$935_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$937_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$939_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$941_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$943_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$945_Y.
+Removed top 1 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$or$rr_arbiter.sv:85$947_Y.
+Removed top 4 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$920_Y.
+Removed top 4 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$922_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$924_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$926_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$928_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$930_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$932_Y.
+Removed top 4 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$934_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$936_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$938_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$940_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$942_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$944_Y.
+Removed top 2 bits (of 5) from wire $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.$ternary$rr_arbiter.sv:86$946_Y.
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$473 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$487 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$501 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$515 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$529 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$543 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$557 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$571 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$585 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$599 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$613 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$627 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$641 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$655 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$669 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$683 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$697 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$711 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$725 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$739 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$753 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$767 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$781 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$795 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$809 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$823 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$837 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$851 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$865 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$879 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$893 ($eq).
+Removed top 1 bits (of 6) from port B of cell rr_arbiter_fairness.$eq$rr_arbiter_fairness.sv:66$907 ($eq).
+
+4.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \rr_arbiter_fairness..
+Removed 0 unused cells and 29 unused wires.
+<suppressed ~1 debug messages>
+
+4.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+4.12. Executing OPT pass (performing simple optimizations).
+
+4.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000.
+Optimizing module rr_arbiter_fairness.
+
+4.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000'.
+Finding identical cells in module `\rr_arbiter_fairness'.
+Removed a total of 0 cells.
+
+4.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000..
+Finding unused cells or wires in module \rr_arbiter_fairness..
+
+4.12.4. Finished fast OPT passes.
+
+4.13. Printing statistics.
+
+=== $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000 ===
+
+   Number of wires:                232
+   Number of wire bits:            651
+   Number of public wires:          12
+   Number of public wire bits:     175
+   Number of ports:                  6
+   Number of port bits:             68
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                319
+     $add                            1
+     $dff                            1
+     $eq                             1
+     $le                            32
+     $logic_and                     95
+     $logic_not                     62
+     $mux                           35
+     $or                            30
+     $reduce_or                     62
+
+=== rr_arbiter_fairness ===
+
+   Number of wires:                460
+   Number of wire bits:           1482
+   Number of public wires:          39
+   Number of public wire bits:     261
+   Number of ports:                  4
+   Number of port bits:             35
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                520
+     $add                           32
+     $check                         65
+     $dff                           33
+     $eq                            32
+     $logic_and                    130
+     $logic_not                      1
+     $lt                            32
+     $mux                          194
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000      1
+
+=== design hierarchy ===
+
+   rr_arbiter_fairness               1
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000      1
+
+   Number of wires:                692
+   Number of wire bits:           2133
+   Number of public wires:          51
+   Number of public wire bits:     436
+   Number of ports:                 10
+   Number of port bits:            103
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                838
+     $add                           33
+     $check                         65
+     $dff                           34
+     $eq                            33
+     $le                            32
+     $logic_and                    225
+     $logic_not                     63
+     $lt                            32
+     $mux                          229
+     $or                            30
+     $reduce_or                     62
+
+4.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000...
+Checking module rr_arbiter_fairness...
+Found and reported 0 problems.
+
+5. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `rr_arbiter_fairness'. Setting top module to rr_arbiter_fairness.
+
+5.1. Analyzing design hierarchy..
+Top module:  \rr_arbiter_fairness
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000
+
+5.2. Analyzing design hierarchy..
+Top module:  \rr_arbiter_fairness
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000100000
+Removed 0 unused modules.
+Module rr_arbiter_fairness directly or indirectly contains formal properties -> setting "keep" attribute.
+
+6. Executing jny backend.
+
+7. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 9b6d050307, CPU: user 0.24s system 0.02s, MEM: 18.68 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 21% 5x opt_clean (0 sec), 15% 2x hierarchy (0 sec), ...

@@ -1,0 +1,9 @@
+# running in formal/rr_arbiter/equiv/n32/src/
+read -formal -sv rr_arbiter_c0.sv rr_arbiter.sv rr_equiv.sv
+chparam -set NUM_REQ 32 rr_equiv
+prep -top rr_equiv
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

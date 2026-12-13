@@ -1,0 +1,104 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_prep.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design.il
+
+2. Executing SCC pass (detecting logic loops).
+Found 0 SCCs in module fifo_async_cdc_occupancy_formal.
+Found 0 SCCs in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Found 0 SCCs.
+
+3. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+4. Executing MEMORY_NORDFF pass (extracting $dff cells from memories).
+
+5. Executing CLK2FFLOGIC pass (convert clocked FFs to generic $ff cells).
+
+5.1. Executing PEEPOPT pass (run peephole optimizers).
+Replacing fifo_async_cdc_occupancy_formal.$procdff$267 ($dff): CLK=\wr_clk, D=$0\wr_reset_seen[0:0], Q=\wr_reset_seen
+Replacing fifo_async_cdc_occupancy_formal.$procdff$266 ($dff): CLK=\rd_clk, D=$0\rd_reset_seen[0:0], Q=\rd_reset_seen
+Replacing fifo_async_cdc_occupancy_formal.$procdff$265 ($dff): CLK=\wr_clk, D=$0\full_observed[0:0], Q=\full_observed
+Replacing fifo_async_cdc_occupancy_formal.$procdff$264 ($dff): CLK=\wr_clk, D=$0\wr_edges[7:0], Q=\wr_edges
+Replacing fifo_async_cdc_occupancy_formal.$procdff$263 ($dff): CLK=\wr_clk, D=$0\writes_observed[2:0], Q=\writes_observed
+Replacing fifo_async_cdc_occupancy_formal.$procdff$262 ($dff): CLK=\rd_clk, D=$0\rd_edges[7:0], Q=\rd_edges
+Replacing fifo_async_cdc_occupancy_formal.$procdff$261 ($dff): CLK=\rd_clk, D=$0\reads_observed[2:0], Q=\reads_observed
+Modifying write port 0 on memory $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.mem: CLK=\wr_clk, A=$0$memwr$\mem$fifo_async.sv:647$85_ADDR[1:0]$112, D=$0$memwr$\mem$fifo_async.sv:647$85_DATA[7:0]$113
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$260 ($dff): CLK=\wr_clk, D=$0\rd_ptr_gray_sync2[2:0], Q=\rd_ptr_gray_sync2
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$259 ($dff): CLK=\wr_clk, D=$0\rd_ptr_gray_sync1[2:0], Q=\rd_ptr_gray_sync1
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$258 ($dff): CLK=\rd_clk, D=$0\wr_ptr_gray_sync2[2:0], Q=\wr_ptr_gray_sync2
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$257 ($dff): CLK=\rd_clk, D=$0\wr_ptr_gray_sync1[2:0], Q=\wr_ptr_gray_sync1
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$253 ($dff): CLK=\wr_clk, D=$0\wr_ptr_gray[2:0], Q=\wr_ptr_gray
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$252 ($dff): CLK=\wr_clk, D=$0\wr_ptr_bin[2:0], Q=\wr_ptr_bin
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$251 ($dff): CLK=\wr_clk, D=$0\full[0:0], Q=\full
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$250 ($dff): CLK=\rd_clk, D=$0\rd_ptr_gray[2:0], Q=\rd_ptr_gray
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$249 ($dff): CLK=\rd_clk, D=$0\rd_ptr_bin[2:0], Q=\rd_ptr_bin
+Replacing $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$procdff$248 ($dff): CLK=\rd_clk, D=$0\empty[0:0], Q=\empty
+
+6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \fifo_async_cdc_occupancy_formal..
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Removed 40 unused cells and 57 unused wires.
+<suppressed ~42 debug messages>
+
+7. Executing FORMALFF pass.
+Setting unused undefined initial value of $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$auto$clk2fflogic.cc:197:execute$358 ($ff) from 8'x to 8'00000000
+Setting unused undefined initial value of $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$auto$clk2fflogic.cc:200:execute$360 ($ff) from 2'x to 2'00
+Setting unused undefined initial value of $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.$auto$clk2fflogic.cc:203:execute$362 ($ff) from 8'x to 8'00000000
+
+8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_cdc_occupancy_formal..
+Removed 23 unused cells and 23 unused wires.
+<suppressed ~24 debug messages>
+
+9. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async...
+Checking module fifo_async_cdc_occupancy_formal...
+Found and reported 0 problems.
+
+10. Executing SETUNDEF pass (replace undef values with defined constants).
+
+11. Executing OPT pass (performing simple optimizations).
+
+11.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async.
+Optimizing module fifo_async_cdc_occupancy_formal.
+<suppressed ~1 debug messages>
+
+11.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async'.
+<suppressed ~51 debug messages>
+Finding identical cells in module `\fifo_async_cdc_occupancy_formal'.
+<suppressed ~36 debug messages>
+Removed a total of 29 cells.
+
+11.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+11.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_cdc_occupancy_formal..
+Removed 0 unused cells and 30 unused wires.
+<suppressed ~2 debug messages>
+
+11.5. Finished fast OPT passes.
+
+12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_async..
+Finding unused cells or wires in module \fifo_async_cdc_occupancy_formal..
+Removed 0 unused cells and 2 unused wires.
+<suppressed ~1 debug messages>
+
+13. Executing RTLIL backend.
+Output filename: ../model/design_prep.il
+
+End of script. Logfile hash: f7cbe4090f, CPU: user 0.01s system 0.01s, MEM: 17.28 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 40% 4x opt_clean (0 sec), 10% 1x opt_expr (0 sec), ...

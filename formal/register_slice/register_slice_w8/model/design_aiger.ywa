@@ -1,0 +1,62 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "latch_count": 37,
+  "input_count": 37,
+  "clocks": [
+    {"edge": "posedge", "input": 0, "offset": 0, "path": ["\\clk"]}
+  ],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\clk"]},
+    {"input": 1, "offset": 0, "path": ["\\m_ready"]},
+    {"input": 2, "offset": 0, "path": ["\\rst_n"]},
+    {"input": 3, "offset": 0, "path": ["\\s_data"]},
+    {"input": 4, "offset": 1, "path": ["\\s_data"]},
+    {"input": 5, "offset": 2, "path": ["\\s_data"]},
+    {"input": 6, "offset": 3, "path": ["\\s_data"]},
+    {"input": 7, "offset": 4, "path": ["\\s_data"]},
+    {"input": 8, "offset": 5, "path": ["\\s_data"]},
+    {"input": 9, "offset": 6, "path": ["\\s_data"]},
+    {"input": 10, "offset": 7, "path": ["\\s_data"]},
+    {"input": 11, "offset": 0, "path": ["\\s_valid"]}
+  ],
+  "seqs": [],
+  "inits": [
+    {"input": 28, "offset": 7, "path": ["\\model_data"]},
+    {"input": 27, "offset": 6, "path": ["\\model_data"]},
+    {"input": 26, "offset": 5, "path": ["\\model_data"]},
+    {"input": 25, "offset": 4, "path": ["\\model_data"]},
+    {"input": 24, "offset": 3, "path": ["\\model_data"]},
+    {"input": 23, "offset": 2, "path": ["\\model_data"]},
+    {"input": 22, "offset": 1, "path": ["\\model_data"]},
+    {"input": 21, "offset": 0, "path": ["\\model_data"]},
+    {"input": 36, "offset": 7, "path": ["\\previous_data"]},
+    {"input": 35, "offset": 6, "path": ["\\previous_data"]},
+    {"input": 34, "offset": 5, "path": ["\\previous_data"]},
+    {"input": 33, "offset": 4, "path": ["\\previous_data"]},
+    {"input": 32, "offset": 3, "path": ["\\previous_data"]},
+    {"input": 31, "offset": 2, "path": ["\\previous_data"]},
+    {"input": 30, "offset": 1, "path": ["\\previous_data"]},
+    {"input": 29, "offset": 0, "path": ["\\previous_data"]},
+    {"input": 20, "offset": 0, "path": ["\\dut", "\\valid_q"]},
+    {"input": 19, "offset": 7, "path": ["\\dut", "\\data_q"]},
+    {"input": 18, "offset": 6, "path": ["\\dut", "\\data_q"]},
+    {"input": 17, "offset": 5, "path": ["\\dut", "\\data_q"]},
+    {"input": 16, "offset": 4, "path": ["\\dut", "\\data_q"]},
+    {"input": 15, "offset": 3, "path": ["\\dut", "\\data_q"]},
+    {"input": 14, "offset": 2, "path": ["\\dut", "\\data_q"]},
+    {"input": 13, "offset": 1, "path": ["\\dut", "\\data_q"]},
+    {"input": 12, "offset": 0, "path": ["\\dut", "\\data_q"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_assert_register_slice_formal_sv_51_31"],
+    ["\\_witness_", "\\check_assert_register_slice_formal_sv_54_33"],
+    ["\\_witness_", "\\check_assert_register_slice_formal_sv_58_35"],
+    ["\\_witness_", "\\check_assert_register_slice_formal_sv_63_38"],
+    ["\\_witness_", "\\check_assert_register_slice_formal_sv_64_39"]
+  ],
+  "assumes": [
+    ["$flatten\\dut.$auto$formalff.cc:758:execute$177"],
+    ["\\_witness_", "\\check_assume_register_slice_formal_sv_46_29"]
+  ]
+}

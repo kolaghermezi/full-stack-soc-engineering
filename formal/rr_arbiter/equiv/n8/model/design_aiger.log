@@ -1,0 +1,326 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_aiger.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `rr_equiv'. Setting top module to rr_equiv.
+
+2.1. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Used module:     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000001000
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000
+
+2.2. Analyzing design hierarchy..
+Top module:  \rr_equiv
+Used module:     $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000001000
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000
+Removed 0 unused modules.
+Module rr_equiv directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing FLATTEN pass (flatten design).
+Deleting now unused module $paramod\rr_arbiter_c0\NUM_REQ=32'00000000000000000000000000001000.
+Deleting now unused module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000001000.
+<suppressed ~2 debug messages>
+
+5. Executing SETUNDEF pass (replace undef values with defined constants).
+
+6. Executing OPT pass (performing simple optimizations).
+
+6.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rr_equiv.
+<suppressed ~52 debug messages>
+
+6.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rr_equiv'.
+<suppressed ~10 debug messages>
+Removed a total of 4 cells.
+
+6.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rr_equiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~10 debug messages>
+
+6.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rr_equiv.
+    Consolidated identical input bits for $mux cell $flatten\old_dut.$procmux$308:
+      Old ports: A={ 2'00 $flatten\old_dut.$2\grant[1:1] }, B=3'010, Y=$flatten\old_dut.$3\winner_idx[2:0]
+      New ports: A={ 1'0 $flatten\old_dut.$logic_and$rr_arbiter_c0.sv:38$120_Y }, B=2'10, Y=$flatten\old_dut.$3\winner_idx[2:0] [1:0]
+      New connections: $flatten\old_dut.$3\winner_idx[2:0] [2] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$ternary$rr_arbiter.sv:86$35:
+      Old ports: A=2'00, B=2'10, Y=$flatten\new_dut.$auto$wreduce.cc:514:run$356 [1:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\new_dut.$auto$wreduce.cc:514:run$356 [1]
+      New connections: $flatten\new_dut.$auto$wreduce.cc:514:run$356 [0] = 1'0
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$ternary$rr_arbiter.sv:86$37:
+      Old ports: A=2'00, B=2'11, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$37_Y [1:0]
+      New ports: A=1'0, B=1'1, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$37_Y [0]
+      New connections: $flatten\new_dut.$ternary$rr_arbiter.sv:86$37_Y [1] = $flatten\new_dut.$ternary$rr_arbiter.sv:86$37_Y [0]
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$ternary$rr_arbiter.sv:86$39:
+      Old ports: A=3'000, B=3'100, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$39_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$39_Y [2]
+      New connections: $flatten\new_dut.$ternary$rr_arbiter.sv:86$39_Y [1:0] = 2'00
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$ternary$rr_arbiter.sv:86$41:
+      Old ports: A=3'000, B=3'101, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$41_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$41_Y [0]
+      New connections: $flatten\new_dut.$ternary$rr_arbiter.sv:86$41_Y [2:1] = { $flatten\new_dut.$ternary$rr_arbiter.sv:86$41_Y [0] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$ternary$rr_arbiter.sv:86$43:
+      Old ports: A=3'000, B=3'110, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$43_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$43_Y [1]
+      New connections: { $flatten\new_dut.$ternary$rr_arbiter.sv:86$43_Y [2] $flatten\new_dut.$ternary$rr_arbiter.sv:86$43_Y [0] } = { $flatten\new_dut.$ternary$rr_arbiter.sv:86$43_Y [1] 1'0 }
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$ternary$rr_arbiter.sv:86$45:
+      Old ports: A=3'000, B=3'111, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$45_Y
+      New ports: A=1'0, B=1'1, Y=$flatten\new_dut.$ternary$rr_arbiter.sv:86$45_Y [0]
+      New connections: $flatten\new_dut.$ternary$rr_arbiter.sv:86$45_Y [2:1] = { $flatten\new_dut.$ternary$rr_arbiter.sv:86$45_Y [0] $flatten\new_dut.$ternary$rr_arbiter.sv:86$45_Y [0] }
+  Optimizing cells in module \rr_equiv.
+    Consolidated identical input bits for $mux cell $flatten\old_dut.$procmux$299:
+      Old ports: A=$flatten\old_dut.$3\winner_idx[2:0], B=3'011, Y=$flatten\old_dut.$4\winner_idx[2:0]
+      New ports: A=$flatten\old_dut.$3\winner_idx[2:0] [1:0], B=2'11, Y=$flatten\old_dut.$4\winner_idx[2:0] [1:0]
+      New connections: $flatten\old_dut.$4\winner_idx[2:0] [2] = 1'0
+  Optimizing cells in module \rr_equiv.
+Performed a total of 8 changes.
+
+6.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rr_equiv'.
+Removed a total of 0 cells.
+
+6.6. Executing OPT_SHARE pass.
+    Found cells that share an operand and can be merged by moving the $mux $flatten\new_dut.$procmux$342 in front of them:
+        $flatten\new_dut.$logic_and$rr_arbiter.sv:53$106
+        $flatten\new_dut.$logic_and$rr_arbiter.sv:56$109
+
+6.7. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.8. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rr_equiv..
+Removed 1 unused cells and 26 unused wires.
+<suppressed ~2 debug messages>
+
+6.9. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rr_equiv.
+<suppressed ~20 debug messages>
+
+6.10. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.11. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rr_equiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~5 debug messages>
+
+6.12. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rr_equiv.
+    Consolidated identical input bits for $mux cell $flatten\new_dut.$procmux$342:
+      Old ports: A={ $auto$opt_share.cc:222:merge_operators$414 \new_dut.first_any [6:1] \req [0] }, B={ $auto$opt_share.cc:222:merge_operators$414 \new_dut.first_eligible [6:1] \new_dut.eligible [0] }, Y=\grant_c1
+      New ports: A={ \new_dut.first_any [6:1] \req [0] }, B={ \new_dut.first_eligible [6:1] \new_dut.eligible [0] }, Y=\grant_c1 [6:0]
+      New connections: \grant_c1 [7] = $auto$opt_share.cc:222:merge_operators$414
+  Optimizing cells in module \rr_equiv.
+Performed a total of 1 changes.
+
+6.13. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rr_equiv'.
+Removed a total of 0 cells.
+
+6.14. Executing OPT_SHARE pass.
+
+6.15. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.16. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rr_equiv..
+Removed 0 unused cells and 13 unused wires.
+<suppressed ~1 debug messages>
+
+6.17. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rr_equiv.
+
+6.18. Rerunning OPT passes. (Maybe there is more to do..)
+
+6.19. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module \rr_equiv..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~5 debug messages>
+
+6.20. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module \rr_equiv.
+Performed a total of 0 changes.
+
+6.21. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rr_equiv'.
+Removed a total of 0 cells.
+
+6.22. Executing OPT_SHARE pass.
+
+6.23. Executing OPT_DFF pass (perform DFF optimizations).
+
+6.24. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rr_equiv..
+
+6.25. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rr_equiv.
+
+6.26. Finished OPT passes. (There is nothing left to do.)
+
+7. Executing TECHMAP pass (map to technology primitives).
+
+7.1. Executing Verilog-2005 frontend: /usr/bin/../share/yosys/techmap.v
+Parsing Verilog input from `/usr/bin/../share/yosys/techmap.v' to AST representation.
+Generating RTLIL representation for module `\_90_simplemap_bool_ops'.
+Generating RTLIL representation for module `\_90_simplemap_reduce_ops'.
+Generating RTLIL representation for module `\_90_simplemap_logic_ops'.
+Generating RTLIL representation for module `\_90_simplemap_compare_ops'.
+Generating RTLIL representation for module `\_90_simplemap_various'.
+Generating RTLIL representation for module `\_90_simplemap_registers'.
+Generating RTLIL representation for module `\_90_shift_ops_shr_shl_sshl_sshr'.
+Generating RTLIL representation for module `\_90_shift_shiftx'.
+Generating RTLIL representation for module `\_90_fa'.
+Generating RTLIL representation for module `\_90_lcu_brent_kung'.
+Generating RTLIL representation for module `\_90_alu'.
+Generating RTLIL representation for module `\_90_macc'.
+Generating RTLIL representation for module `\_90_alumacc'.
+Generating RTLIL representation for module `\$__div_mod_u'.
+Generating RTLIL representation for module `\$__div_mod_trunc'.
+Generating RTLIL representation for module `\_90_div'.
+Generating RTLIL representation for module `\_90_mod'.
+Generating RTLIL representation for module `\$__div_mod_floor'.
+Generating RTLIL representation for module `\_90_divfloor'.
+Generating RTLIL representation for module `\_90_modfloor'.
+Generating RTLIL representation for module `\_90_pow'.
+Generating RTLIL representation for module `\_90_pmux'.
+Generating RTLIL representation for module `\_90_demux'.
+Generating RTLIL representation for module `\_90_lut'.
+Successfully finished Verilog frontend.
+
+7.2. Continuing TECHMAP pass.
+Using extmapper simplemap for cells of type $ff.
+Using extmapper simplemap for cells of type $eq.
+Using extmapper simplemap for cells of type $logic_not.
+Using extmapper simplemap for cells of type $not.
+Using extmapper simplemap for cells of type $mux.
+Using extmapper simplemap for cells of type $or.
+Using extmapper simplemap for cells of type $reduce_or.
+Using extmapper simplemap for cells of type $logic_and.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=2:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$le:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$add:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=1:Y_WIDTH=3:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$lt:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=3:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=2:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Running "alumacc" on wrapper $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47 for cells of type $extern:wrap:$ge:A_SIGNED=0:A_WIDTH=1:B_SIGNED=0:B_WIDTH=3:Y_WIDTH=1:394426c56d1a028ba8fdd5469b163e04011def47.
+Using template $paramod$2116a631f856d4d4902c2618dca73dafa3b8c9c0\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $reduce_and.
+Using template $paramod$78e969f2586efcf3a5b0b0440bcca0db83d5cca2\_90_alu for cells of type $alu.
+Using template $paramod$b8c0a997bce700f23568a5ada79cc6781d1f5ca0\_90_alu for cells of type $alu.
+Using template $paramod$3ef7d3dd227da7627a99c5e5a6a4deb817573e39\_90_alu for cells of type $alu.
+Using template $paramod$79fc7abbb3333dbd5736999d565fd903198fb1eb\_90_alu for cells of type $alu.
+Using extmapper simplemap for cells of type $xor.
+Using extmapper simplemap for cells of type $and.
+Using template $paramod\_90_lcu_brent_kung\WIDTH=32'00000000000000000000000000000011 for cells of type $lcu.
+Using extmapper simplemap for cells of type $pos.
+No more expansions possible.
+<suppressed ~1008 debug messages>
+
+8. Executing OPT pass (performing simple optimizations).
+
+8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module rr_equiv.
+<suppressed ~436 debug messages>
+
+8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `\rr_equiv'.
+<suppressed ~453 debug messages>
+Removed a total of 151 cells.
+
+8.3. Executing OPT_DFF pass (perform DFF optimizations).
+
+8.4. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rr_equiv..
+Removed 19 unused cells and 935 unused wires.
+<suppressed ~20 debug messages>
+
+8.5. Finished fast OPT passes.
+
+9. Executing MEMORY_MAP pass (converting memories to logic and flip-flops).
+
+10. Executing FORMALFF pass.
+
+11. Executing SIMPLEMAP pass (map simple cells to gate primitives).
+
+12. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+13. Executing AIGMAP pass (map logic to AIG).
+Module rr_equiv: replaced 171 cells with 906 new cells, skipped 157 cells.
+  replaced 3 cell types:
+      97 $_OR_
+      13 $_XOR_
+      61 $_MUX_
+  not replaced 7 cell types:
+       2 $assert
+       2 $assume
+       2 $scopeinfo
+       2 $anyinit
+      63 $_NOT_
+      82 $_AND_
+       4 $_FF_
+
+14. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module \rr_equiv..
+Removed 0 unused cells and 115 unused wires.
+<suppressed ~1 debug messages>
+
+15. Printing statistics.
+
+=== rr_equiv ===
+
+   Number of wires:               1029
+   Number of wire bits:           1145
+   Number of public wires:          29
+   Number of public wire bits:     107
+   Number of ports:                  4
+   Number of port bits:             11
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:               1063
+     $_AND_                        401
+     $_FF_                           4
+     $_NOT_                        650
+     $anyinit                        2
+     $assert                         2
+     $assume                         2
+     $scopeinfo                      2
+
+16. Executing AIGER backend.
+
+End of script. Logfile hash: 49cbae08b9, CPU: user 0.16s system 0.02s, MEM: 21.95 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 25% 7x opt_expr (0 sec), 22% 1x techmap (0 sec), ...

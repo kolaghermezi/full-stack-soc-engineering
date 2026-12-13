@@ -1,0 +1,710 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: fifo_sync.sv
+Parsing formal SystemVerilog input from `fifo_sync.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_sync'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: fifo_sync_formal.sv
+Parsing formal SystemVerilog input from `fifo_sync_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\fifo_sync_formal'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_sync_formal'.
+Generating RTLIL representation for module `\fifo_sync_formal'.
+
+3.2.1. Analyzing design hierarchy..
+Top module:  \fifo_sync_formal
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 4
+
+3.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\fifo_sync'.
+Parameter \DATA_WIDTH = 8
+Parameter \DEPTH = 4
+Generating RTLIL representation for module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync'.
+
+3.2.3. Analyzing design hierarchy..
+Top module:  \fifo_sync_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync
+
+3.2.4. Analyzing design hierarchy..
+Top module:  \fifo_sync_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync
+Removing unused module `$abstract\fifo_sync_formal'.
+Removing unused module `$abstract\fifo_sync'.
+Removed 2 unused modules.
+Module fifo_sync_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.3. Executing PROC pass (convert processes to netlists).
+
+3.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Cleaned up 0 empty switches.
+
+3.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Marked 4 switch rules as full_case in process $proc$fifo_sync.sv:51$214 in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+Marked 1 switch rules as full_case in process $proc$fifo_sync_formal.sv:531$178 in module fifo_sync_formal.
+Removed 1 dead cases from process $proc$fifo_sync_formal.sv:388$144 in module fifo_sync_formal.
+Marked 2 switch rules as full_case in process $proc$fifo_sync_formal.sv:388$144 in module fifo_sync_formal.
+Removed 1 dead cases from process $proc$fifo_sync_formal.sv:213$32 in module fifo_sync_formal.
+Marked 2 switch rules as full_case in process $proc$fifo_sync_formal.sv:213$32 in module fifo_sync_formal.
+Removed a total of 2 dead cases.
+
+3.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 5 redundant assignments.
+Promoted 42 assignments to connections.
+
+3.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:0$206'.
+  Set init value: \f_past_valid = 1'0
+Found init rule in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:0$199'.
+  Set init value: \clk = 1'0
+
+3.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~21 debug messages>
+
+3.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+     1/10: $2$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$224
+     2/10: $2$memwr$\mem$fifo_sync.sv:61$207_DATA[7:0]$223
+     3/10: $2$memwr$\mem$fifo_sync.sv:61$207_ADDR[1:0]$222
+     4/10: $1$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$221
+     5/10: $1$memwr$\mem$fifo_sync.sv:61$207_DATA[7:0]$220
+     6/10: $1$memwr$\mem$fifo_sync.sv:61$207_ADDR[1:0]$219
+     7/10: $0\rd_ptr[1:0]
+     8/10: $0\wr_ptr[1:0]
+     9/10: $0\occupancy[2:0]
+    10/10: $0\out_data[7:0]
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:0$206'.
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:0$203'.
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:0$200'.
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:0$199'.
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:567$186'.
+     1/4: $cover$fifo_sync_formal.sv:585$195_EN
+     2/4: $cover$fifo_sync_formal.sv:578$190_EN
+     3/4: $cover$fifo_sync_formal.sv:575$188_EN
+     4/4: $cover$fifo_sync_formal.sv:572$187_EN
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:531$178'.
+     1/2: $0\formal_read_count[2:0]
+     2/2: $0\formal_write_count[2:0]
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:497$174'.
+     1/1: $assert$fifo_sync_formal.sv:501$176_EN
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+     1/10: $assert$fifo_sync_formal.sv:455$171_EN
+     2/10: $assert$fifo_sync_formal.sv:445$168_EN
+     3/10: $assert$fifo_sync_formal.sv:435$165_EN
+     4/10: $assert$fifo_sync_formal.sv:426$163_EN
+     5/10: $assert$fifo_sync_formal.sv:409$161_EN
+     6/10: $assert$fifo_sync_formal.sv:407$159_EN
+     7/10: $assert$fifo_sync_formal.sv:405$158_EN
+     8/10: $assert$fifo_sync_formal.sv:403$156_EN
+     9/10: $assert$fifo_sync_formal.sv:401$155_EN
+    10/10: $assert$fifo_sync_formal.sv:399$153_EN
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:377$143'.
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:326$117'.
+     1/9: $assert$fifo_sync_formal.sv:355$140_EN
+     2/9: $assert$fifo_sync_formal.sv:352$137_EN
+     3/9: $assert$fifo_sync_formal.sv:349$135_EN
+     4/9: $assert$fifo_sync_formal.sv:346$132_EN
+     5/9: $assert$fifo_sync_formal.sv:343$129_EN
+     6/9: $assert$fifo_sync_formal.sv:340$126_EN
+     7/9: $assert$fifo_sync_formal.sv:337$123_EN
+     8/9: $assert$fifo_sync_formal.sv:334$120_EN
+     9/9: $assert$fifo_sync_formal.sv:331$118_EN
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+     1/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$99
+     2/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_DATA[7:0]$98
+     3/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_ADDR[2:0]$97
+     4/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$96
+     5/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_DATA[7:0]$95
+     6/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$94
+     7/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_DATA[7:0]$93
+     8/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$92
+     9/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_DATA[7:0]$91
+    10/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$90
+    11/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$89
+    12/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_DATA[7:0]$88
+    13/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$87
+    14/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_DATA[7:0]$86
+    15/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$85
+    16/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_DATA[7:0]$84
+    17/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$83
+    18/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_DATA[7:0]$82
+    19/51: $2$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_ADDR[2:0]$81
+    20/51: $2\i[31:0]
+    21/51: $1\i[31:0]
+    22/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$60
+    23/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$59
+    24/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$58
+    25/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$57
+    26/51: $0\read_pending[0:0]
+    27/51: $0\ghost_count[2:0]
+    28/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$79
+    29/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_DATA[7:0]$78
+    30/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_ADDR[2:0]$77
+    31/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$76
+    32/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_DATA[7:0]$75
+    33/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$74
+    34/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_DATA[7:0]$73
+    35/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$72
+    36/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_DATA[7:0]$71
+    37/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$70
+    38/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$69
+    39/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_DATA[7:0]$68
+    40/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$67
+    41/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_DATA[7:0]$66
+    42/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$65
+    43/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_DATA[7:0]$64
+    44/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$63
+    45/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_DATA[7:0]$62
+    46/51: $1$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_ADDR[2:0]$61
+    47/51: $assert$fifo_sync_formal.sv:291$111_EN
+    48/51: $assert$fifo_sync_formal.sv:289$109_EN
+    49/51: $assert$fifo_sync_formal.sv:272$103_EN
+    50/51: $assert$fifo_sync_formal.sv:261$100_EN
+    51/51: $0\expected_read_data[7:0]
+Creating decoders for process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:39$24'.
+
+3.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+
+3.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.\out_data' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$644' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.\occupancy' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$645' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.\wr_ptr' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$646' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.\rd_ptr' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$647' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$memwr$\mem$fifo_sync.sv:61$207_ADDR' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$648' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$memwr$\mem$fifo_sync.sv:61$207_DATA' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$649' with positive edge clock.
+Creating register for signal `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$memwr$\mem$fifo_sync.sv:61$207_EN' using process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+  created $dff cell `$procdff$650' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\formal_write_count' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:531$178'.
+  created $dff cell `$procdff$651' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\formal_read_count' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:531$178'.
+  created $dff cell `$procdff$652' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:397$4$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$653' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:421$5$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$654' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:421$6$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$655' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:427$7$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$656' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:437$8$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$657' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:447$9$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$658' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$past$fifo_sync_formal.sv:456$10$0' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+  created $dff cell `$procdff$659' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\f_past_valid' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:377$143'.
+  created $dff cell `$procdff$660' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\ghost_count' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$661' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\i' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$662' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\read_pending' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$663' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\expected_read_data' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$664' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$665' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$666' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$667' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$668' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_ADDR' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$669' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$670' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$671' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$672' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$673' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$674' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$675' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$676' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$677' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$678' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$679' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$680' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$681' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$682' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$683' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$684' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_ADDR' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$685' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_DATA' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$686' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+  created $dff cell `$procdff$687' with positive edge clock.
+Creating register for signal `\fifo_sync_formal.\clk' using process `\fifo_sync_formal.$proc$fifo_sync_formal.sv:39$24'.
+  created $ff cell `$procdff$688' with global clock.
+
+3.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 8 empty switches in `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+Removing empty process `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$proc$fifo_sync.sv:51$214'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:0$206'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:0$203'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:0$200'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:0$199'.
+Found and cleaned up 1 empty switch in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:567$186'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:567$186'.
+Found and cleaned up 3 empty switches in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:531$178'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:531$178'.
+Found and cleaned up 1 empty switch in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:497$174'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:497$174'.
+Found and cleaned up 4 empty switches in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:388$144'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:377$143'.
+Found and cleaned up 1 empty switch in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:326$117'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:326$117'.
+Found and cleaned up 3 empty switches in `\fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:213$32'.
+Removing empty process `fifo_sync_formal.$proc$fifo_sync_formal.sv:39$24'.
+Cleaned up 21 empty switches.
+
+3.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+<suppressed ~11 debug messages>
+Optimizing module fifo_sync_formal.
+<suppressed ~80 debug messages>
+
+3.4. Executing FUTURE pass.
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+Optimizing module fifo_sync_formal.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+Removed 38 unused cells and 291 unused wires.
+<suppressed ~41 debug messages>
+
+3.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync...
+Checking module fifo_sync_formal...
+Found and reported 0 problems.
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+Optimizing module fifo_sync_formal.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync'.
+Finding identical cells in module `\fifo_sync_formal'.
+<suppressed ~174 debug messages>
+Removed a total of 58 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$236.
+    dead port 2/2 on $mux $procmux$242.
+    dead port 2/2 on $mux $procmux$248.
+Running muxtree optimizer on module \fifo_sync_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+    dead port 2/2 on $mux $procmux$402.
+    dead port 2/2 on $mux $procmux$407.
+    dead port 2/2 on $mux $procmux$412.
+    dead port 2/2 on $mux $procmux$420.
+    dead port 2/2 on $mux $procmux$425.
+    dead port 2/2 on $mux $procmux$433.
+    dead port 2/2 on $mux $procmux$438.
+    dead port 2/2 on $mux $procmux$446.
+    dead port 2/2 on $mux $procmux$451.
+    dead port 2/2 on $mux $procmux$459.
+    dead port 2/2 on $mux $procmux$467.
+    dead port 2/2 on $mux $procmux$473.
+    dead port 2/2 on $mux $procmux$481.
+    dead port 2/2 on $mux $procmux$487.
+    dead port 2/2 on $mux $procmux$495.
+    dead port 2/2 on $mux $procmux$501.
+    dead port 2/2 on $mux $procmux$509.
+    dead port 2/2 on $mux $procmux$516.
+    dead port 2/2 on $mux $procmux$523.
+Removed 22 multiplexer ports.
+<suppressed ~63 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+    Consolidated identical input bits for $mux cell $procmux$233:
+      Old ports: A=8'00000000, B=8'11111111, Y=$procmux$233_Y
+      New ports: A=1'0, B=1'1, Y=$procmux$233_Y [0]
+      New connections: $procmux$233_Y [7:1] = { $procmux$233_Y [0] $procmux$233_Y [0] $procmux$233_Y [0] $procmux$233_Y [0] $procmux$233_Y [0] $procmux$233_Y [0] $procmux$233_Y [0] }
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+    Consolidated identical input bits for $mux cell $procmux$251:
+      Old ports: A=8'00000000, B=$2$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$224, Y=$0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217
+      New ports: A=1'0, B=$procmux$233_Y [0], Y=$0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0]
+      New connections: $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [7:1] = { $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] $0$memwr$\mem$fifo_sync.sv:61$207_EN[7:0]$217 [0] }
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+  Optimizing cells in module \fifo_sync_formal.
+    Consolidated identical input bits for $pmux cell $procmux$396:
+      Old ports: A=8'x, B=255, Y=$procmux$396_Y
+      New ports: A=1'x, B=4'0001, Y=$procmux$396_Y [0]
+      New connections: $procmux$396_Y [7:1] = { $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] $procmux$396_Y [0] }
+    New ctrl vector for $pmux cell $procmux$396: { $auto$opt_reduce.cc:137:opt_pmux$704 $procmux$397_CMP }
+    Consolidated identical input bits for $pmux cell $procmux$414:
+      Old ports: A=8'x, B=255, Y=$procmux$414_Y
+      New ports: A=1'x, B=4'0001, Y=$procmux$414_Y [0]
+      New connections: $procmux$414_Y [7:1] = { $procmux$414_Y [0] $procmux$414_Y [0] $procmux$414_Y [0] $procmux$414_Y [0] $procmux$414_Y [0] $procmux$414_Y [0] $procmux$414_Y [0] }
+    New ctrl vector for $pmux cell $procmux$414: { $auto$opt_reduce.cc:137:opt_pmux$706 $procmux$397_CMP }
+    Consolidated identical input bits for $pmux cell $procmux$427:
+      Old ports: A=8'x, B=255, Y=$procmux$427_Y
+      New ports: A=1'x, B=4'0001, Y=$procmux$427_Y [0]
+      New connections: $procmux$427_Y [7:1] = { $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] $procmux$427_Y [0] }
+    New ctrl vector for $pmux cell $procmux$427: { $auto$opt_reduce.cc:137:opt_pmux$708 $procmux$397_CMP }
+    Consolidated identical input bits for $pmux cell $procmux$440:
+      Old ports: A=8'x, B=255, Y=$procmux$440_Y
+      New ports: A=1'x, B=4'0001, Y=$procmux$440_Y [0]
+      New connections: $procmux$440_Y [7:1] = { $procmux$440_Y [0] $procmux$440_Y [0] $procmux$440_Y [0] $procmux$440_Y [0] $procmux$440_Y [0] $procmux$440_Y [0] $procmux$440_Y [0] }
+    New ctrl vector for $pmux cell $procmux$440: { $auto$opt_reduce.cc:137:opt_pmux$710 $procmux$397_CMP }
+    Consolidated identical input bits for $pmux cell $procmux$453:
+      Old ports: A=8'x, B=65280, Y=$procmux$453_Y
+      New ports: A=1'x, B=4'0010, Y=$procmux$453_Y [0]
+      New connections: $procmux$453_Y [7:1] = { $procmux$453_Y [0] $procmux$453_Y [0] $procmux$453_Y [0] $procmux$453_Y [0] $procmux$453_Y [0] $procmux$453_Y [0] $procmux$453_Y [0] }
+    New ctrl vector for $pmux cell $procmux$453: { $procmux$398_CMP $auto$opt_reduce.cc:137:opt_pmux$712 }
+    Consolidated identical input bits for $pmux cell $procmux$461:
+      Old ports: A=8'x, B=65280, Y=$procmux$461_Y
+      New ports: A=1'x, B=4'0010, Y=$procmux$461_Y [0]
+      New connections: $procmux$461_Y [7:1] = { $procmux$461_Y [0] $procmux$461_Y [0] $procmux$461_Y [0] $procmux$461_Y [0] $procmux$461_Y [0] $procmux$461_Y [0] $procmux$461_Y [0] }
+    New ctrl vector for $pmux cell $procmux$461: { $procmux$398_CMP $auto$opt_reduce.cc:137:opt_pmux$714 }
+    Consolidated identical input bits for $pmux cell $procmux$475:
+      Old ports: A=8'x, B=65280, Y=$procmux$475_Y
+      New ports: A=1'x, B=4'0010, Y=$procmux$475_Y [0]
+      New connections: $procmux$475_Y [7:1] = { $procmux$475_Y [0] $procmux$475_Y [0] $procmux$475_Y [0] $procmux$475_Y [0] $procmux$475_Y [0] $procmux$475_Y [0] $procmux$475_Y [0] }
+    New ctrl vector for $pmux cell $procmux$475: { $procmux$398_CMP $auto$opt_reduce.cc:137:opt_pmux$716 }
+    Consolidated identical input bits for $pmux cell $procmux$489:
+      Old ports: A=8'x, B=65280, Y=$procmux$489_Y
+      New ports: A=1'x, B=4'0010, Y=$procmux$489_Y [0]
+      New connections: $procmux$489_Y [7:1] = { $procmux$489_Y [0] $procmux$489_Y [0] $procmux$489_Y [0] $procmux$489_Y [0] $procmux$489_Y [0] $procmux$489_Y [0] $procmux$489_Y [0] }
+    New ctrl vector for $pmux cell $procmux$489: { $procmux$398_CMP $auto$opt_reduce.cc:137:opt_pmux$718 }
+    Consolidated identical input bits for $pmux cell $procmux$503:
+      Old ports: A=8'x, B=16711680, Y=$procmux$503_Y
+      New ports: A=1'x, B=4'0100, Y=$procmux$503_Y [0]
+      New connections: $procmux$503_Y [7:1] = { $procmux$503_Y [0] $procmux$503_Y [0] $procmux$503_Y [0] $procmux$503_Y [0] $procmux$503_Y [0] $procmux$503_Y [0] $procmux$503_Y [0] }
+    New ctrl vector for $pmux cell $procmux$503: { $procmux$399_CMP $auto$opt_reduce.cc:137:opt_pmux$720 }
+    Consolidated identical input bits for $mux cell $procmux$537:
+      Old ports: A=8'11111111, B=8'00000000, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36
+      New ports: A=1'1, B=1'0, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$14_EN[7:0]$36 [0] }
+    Consolidated identical input bits for $mux cell $procmux$540:
+      Old ports: A=8'11111111, B=8'00000000, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35
+      New ports: A=1'1, B=1'0, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$13_EN[7:0]$35 [0] }
+    Consolidated identical input bits for $mux cell $procmux$543:
+      Old ports: A=8'11111111, B=8'00000000, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34
+      New ports: A=1'1, B=1'0, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$12_EN[7:0]$34 [0] }
+    Consolidated identical input bits for $mux cell $procmux$546:
+      Old ports: A=8'11111111, B=8'00000000, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33
+      New ports: A=1'1, B=1'0, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:225$11_EN[7:0]$33 [0] }
+    New ctrl vector for $pmux cell $procmux$551: { $procmux$399_CMP $procmux$398_CMP $auto$opt_reduce.cc:137:opt_pmux$722 }
+  Optimizing cells in module \fifo_sync_formal.
+    Consolidated identical input bits for $mux cell $procmux$560:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$99, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55
+      New ports: A=1'0, B=$procmux$396_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_EN[7:0]$55 [0] }
+    Consolidated identical input bits for $mux cell $procmux$569:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$96, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52
+      New ports: A=1'0, B=$procmux$414_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$22_EN[7:0]$52 [0] }
+    Consolidated identical input bits for $mux cell $procmux$575:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$94, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50
+      New ports: A=1'0, B=$procmux$427_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$21_EN[7:0]$50 [0] }
+    Consolidated identical input bits for $mux cell $procmux$581:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$92, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48
+      New ports: A=1'0, B=$procmux$440_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:295$20_EN[7:0]$48 [0] }
+    Consolidated identical input bits for $mux cell $procmux$587:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$90, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46
+      New ports: A=1'0, B=$procmux$453_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:280$19_EN[7:0]$46 [0] }
+    Consolidated identical input bits for $mux cell $procmux$590:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$89, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45
+      New ports: A=1'0, B=$procmux$461_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$18_EN[7:0]$45 [0] }
+    Consolidated identical input bits for $mux cell $procmux$596:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$87, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43
+      New ports: A=1'0, B=$procmux$475_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$17_EN[7:0]$43 [0] }
+    Consolidated identical input bits for $mux cell $procmux$602:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$85, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41
+      New ports: A=1'0, B=$procmux$489_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:276$16_EN[7:0]$41 [0] }
+    Consolidated identical input bits for $mux cell $procmux$608:
+      Old ports: A=8'00000000, B=$2$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$83, Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39
+      New ports: A=1'0, B=$procmux$503_Y [0], Y=$0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0]
+      New connections: $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [7:1] = { $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] $0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_EN[7:0]$39 [0] }
+  Optimizing cells in module \fifo_sync_formal.
+Performed a total of 34 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync'.
+Finding identical cells in module `\fifo_sync_formal'.
+<suppressed ~135 debug messages>
+Removed a total of 45 cells.
+
+3.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+Removed 0 unused cells and 125 unused wires.
+<suppressed ~2 debug messages>
+
+3.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+Optimizing module fifo_sync_formal.
+
+3.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \fifo_sync_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~36 debug messages>
+
+3.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+  Optimizing cells in module \fifo_sync_formal.
+Performed a total of 0 changes.
+
+3.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync'.
+Finding identical cells in module `\fifo_sync_formal'.
+Removed a total of 0 cells.
+
+3.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+
+3.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+Optimizing module fifo_sync_formal.
+
+3.8.14. Finished OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.$procmux$276_CMP0 ($eq).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$690 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$691 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$692 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$693 (ghost_mem).
+Removed top 1 address bits (of 3) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$694 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$695 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$696 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$697 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$698 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$699 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$700 (ghost_mem).
+Removed top 30 address bits (of 32) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$701 (ghost_mem).
+Removed top 1 address bits (of 3) from memory init port fifo_sync_formal.$auto$proc_memwr.cc:45:proc_memwr$702 (ghost_mem).
+Removed top 30 address bits (of 32) from memory read port fifo_sync_formal.$memrd$\ghost_mem$fifo_sync_formal.sv:240$80 (ghost_mem).
+Removed top 30 address bits (of 32) from memory read port fifo_sync_formal.$memrd$\ghost_mem$fifo_sync_formal.sv:276$105 (ghost_mem).
+Removed top 30 address bits (of 32) from memory read port fifo_sync_formal.$memrd$\ghost_mem$fifo_sync_formal.sv:276$106 (ghost_mem).
+Removed top 30 address bits (of 32) from memory read port fifo_sync_formal.$memrd$\ghost_mem$fifo_sync_formal.sv:276$107 (ghost_mem).
+Removed top 31 bits (of 32) from port B of cell fifo_sync_formal.$gt$fifo_sync_formal.sv:272$104 ($gt).
+Removed top 29 bits (of 32) from port B of cell fifo_sync_formal.$lt$fifo_sync_formal.sv:543$180 ($lt).
+Removed top 29 bits (of 32) from port B of cell fifo_sync_formal.$lt$fifo_sync_formal.sv:551$183 ($lt).
+Removed top 29 bits (of 32) from port B of cell fifo_sync_formal.$gt$fifo_sync_formal.sv:586$196 ($gt).
+Removed top 29 bits (of 32) from port B of cell fifo_sync_formal.$gt$fifo_sync_formal.sv:587$197 ($gt).
+Removed top 1 bits (of 2) from port B of cell fifo_sync_formal.$procmux$317_CMP0 ($eq).
+Removed top 1 bits (of 2) from port B of cell fifo_sync_formal.$procmux$398_CMP0 ($eq).
+Removed top 1 bits (of 3) from mux cell fifo_sync_formal.$procmux$566 ($mux).
+Removed top 1 bits (of 3) from mux cell fifo_sync_formal.$procmux$614 ($mux).
+Removed top 1 bits (of 3) from mux cell fifo_sync_formal.$procmux$409 ($mux).
+Removed top 1 bits (of 3) from mux cell fifo_sync_formal.$procmux$520 ($mux).
+Removed top 1 bits (of 3) from wire fifo_sync_formal.$0$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_ADDR[2:0]$37.
+Removed top 1 bits (of 3) from wire fifo_sync_formal.$0$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_ADDR[2:0]$53.
+Removed top 1 bits (of 3) from wire fifo_sync_formal.$2$memwr$\ghost_mem$fifo_sync_formal.sv:263$15_ADDR[2:0]$81.
+Removed top 1 bits (of 3) from wire fifo_sync_formal.$2$memwr$\ghost_mem$fifo_sync_formal.sv:299$23_ADDR[2:0]$97.
+
+3.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+Removed 0 unused cells and 4 unused wires.
+<suppressed ~1 debug messages>
+
+3.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.12. Executing OPT pass (performing simple optimizations).
+
+3.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync.
+Optimizing module fifo_sync_formal.
+
+3.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync'.
+Finding identical cells in module `\fifo_sync_formal'.
+Removed a total of 0 cells.
+
+3.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync..
+Finding unused cells or wires in module \fifo_sync_formal..
+
+3.12.4. Finished fast OPT passes.
+
+3.13. Printing statistics.
+
+=== $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync ===
+
+   Number of wires:                 40
+   Number of wire bits:            125
+   Number of public wires:          15
+   Number of public wire bits:      33
+   Number of ports:                 11
+   Number of port bits:             27
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 35
+     $add                            3
+     $dff                            4
+     $eq                             5
+     $logic_and                      2
+     $logic_not                      3
+     $mem_v2                         1
+     $mux                           15
+     $pmux                           1
+     $sub                            1
+
+=== fifo_sync_formal ===
+
+   Number of wires:                150
+   Number of wire bits:            418
+   Number of public wires:          19
+   Number of public wire bits:      48
+   Number of ports:                  0
+   Number of port bits:              0
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                174
+     $add                            4
+     $anyseq                         4
+     $check                         32
+     $dff                           13
+     $eq                            17
+     $ff                             1
+     $gt                             3
+     $le                             1
+     $logic_and                     12
+     $logic_not                     11
+     $lt                             3
+     $mem_v2                         1
+     $mux                           58
+     $not                            1
+     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync      1
+     $pmux                           4
+     $reduce_bool                    2
+     $reduce_or                      4
+     $sub                            2
+
+=== design hierarchy ===
+
+   fifo_sync_formal                  1
+     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync      1
+
+   Number of wires:                190
+   Number of wire bits:            543
+   Number of public wires:          34
+   Number of public wire bits:      81
+   Number of ports:                 11
+   Number of port bits:             27
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                208
+     $add                            7
+     $anyseq                         4
+     $check                         32
+     $dff                           17
+     $eq                            22
+     $ff                             1
+     $gt                             3
+     $le                             1
+     $logic_and                     14
+     $logic_not                     14
+     $lt                             3
+     $mem_v2                         2
+     $mux                           73
+     $not                            1
+     $pmux                           5
+     $reduce_bool                    2
+     $reduce_or                      4
+     $sub                            3
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync...
+Checking module fifo_sync_formal...
+Found and reported 0 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `fifo_sync_formal'. Setting top module to fifo_sync_formal.
+
+4.1. Analyzing design hierarchy..
+Top module:  \fifo_sync_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync
+
+4.2. Analyzing design hierarchy..
+Top module:  \fifo_sync_formal
+Used module:     $paramod$0e936b2ce67ef5bdd3d9a1b6fb753579e825cb62\fifo_sync
+Removed 0 unused modules.
+Module fifo_sync_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+End of script. Logfile hash: 089f0bf081, CPU: user 0.13s system 0.02s, MEM: 17.25 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 22% 5x opt_clean (0 sec), 17% 6x opt_expr (0 sec), ...

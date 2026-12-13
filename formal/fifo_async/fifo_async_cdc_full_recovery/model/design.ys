@@ -1,0 +1,9 @@
+# running in formal/fifo_async/fifo_async_cdc_full_recovery/src/
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL -D FIFO_CDC_FULL fifo_async_cdc_recovery_formal.sv
+prep -top fifo_async_cdc_recovery_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

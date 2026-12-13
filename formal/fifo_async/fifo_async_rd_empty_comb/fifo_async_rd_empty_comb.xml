@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-11-25T10:02:56" hostname="Saudado" package="fifo_async_rd_empty_comb" id="0" name="default" tests="7" errors="0" failures="0" time="0" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:127.9-127.57" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:127.9-127.57" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_127_3">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:132.13-132.38" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:132.13-132.38" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_132_6">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:138.13-138.39" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:138.13-138.39" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_138_8">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:144.13-144.38" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:144.13-144.38" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_144_10">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:150.13-150.30" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:150.13-150.30" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_150_12">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:151.13-151.30" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:151.13-151.30" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_151_13">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_rd_empty_comb_formal at fifo_async_rd_empty_comb_formal.sv:152.13-152.27" time="0" type="ASSERT" location="fifo_async_rd_empty_comb_formal.sv:152.13-152.27" id="_witness_.check_assert_fifo_async_rd_empty_comb_formal_sv_152_14">
+</testcase>
+<system-out>SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_empty_comb'.
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_empty_comb/src/fifo_async.sv'.
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_empty_comb_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_rd_empty_comb/src/fifo_async_rd_empty_comb_formal.sv'.
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0: smtbmc z3
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] base: starting process &quot;cd formal/fifo_async/fifo_async_rd_empty_comb/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] base: finished (returncode=0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] prep: starting process &quot;cd formal/fifo_async/fifo_async_rd_empty_comb/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] prep: finished (returncode=0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] smt2: starting process &quot;cd formal/fifo_async/fifo_async_rd_empty_comb/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] smt2: finished (returncode=0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: starting process &quot;cd formal/fifo_async/fifo_async_rd_empty_comb; yosys-smtbmc -s z3 --presat --noprogress -t 5  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: starting process &quot;cd formal/fifo_async/fifo_async_rd_empty_comb; yosys-smtbmc -s z3 --presat -i --noprogress -t 5  --append 0 --dump-vcd engine_0/trace_induct.vcd --dump-yw engine_0/trace_induct.yw --dump-vlogtb engine_0/trace_induct_tb.v --dump-smtc engine_0/trace_induct.smtc model/design_smt2.smt2&quot;
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Solver: z3
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: ##   0:00:00  Solver: z3
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assumptions in step 0..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: ##   0:00:00  Trying induction in step 5..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: ##   0:00:00  Temporal induction successful.
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assertions in step 0..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assumptions in step 1..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: ##   0:00:00  Status: passed
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assertions in step 1..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assumptions in step 2..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: finished (returncode=0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.induction: Status returned by engine for induction: pass
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assertions in step 2..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assumptions in step 3..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assertions in step 3..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assumptions in step 4..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Checking assertions in step 4..
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: ##   0:00:00  Status: passed
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: finished (returncode=0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] engine_0.basecase: Status returned by engine for basecase: pass
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:00 (0)
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] summary: engine_0 (smtbmc z3) returned pass for basecase
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] summary: engine_0 (smtbmc z3) returned pass for induction
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] summary: engine_0 did not produce any traces
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] summary: successful proof by k-induction.
+SBY 10:02:56 [formal/fifo_async/fifo_async_rd_empty_comb] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

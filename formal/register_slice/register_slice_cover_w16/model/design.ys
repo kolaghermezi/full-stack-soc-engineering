@@ -1,0 +1,9 @@
+# running in formal/register_slice/register_slice_cover_w16/src/
+read -formal -sv register_slice.sv register_slice_cover.sv
+chparam -set DATA_WIDTH 16 register_slice_cover
+prep -top register_slice_cover
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

@@ -1,0 +1,9 @@
+# running in formal/fifo_async/fifo_async_cdc_occupancy_cover/src/
+read -formal -D FORMAL fifo_async.sv
+read -formal -D FORMAL fifo_async_cdc_occupancy_formal.sv
+prep -top fifo_async_cdc_occupancy_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

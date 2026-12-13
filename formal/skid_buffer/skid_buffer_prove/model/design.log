@@ -1,0 +1,411 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `../model/design.ys' --
+
+1. Executing Verilog-2005 frontend: skid_buffer.sv
+Parsing formal SystemVerilog input from `skid_buffer.sv' to AST representation.
+Storing AST representation for module `$abstract\skid_buffer'.
+Successfully finished Verilog frontend.
+
+2. Executing Verilog-2005 frontend: skid_buffer_formal.sv
+Parsing formal SystemVerilog input from `skid_buffer_formal.sv' to AST representation.
+Storing AST representation for module `$abstract\skid_buffer_formal'.
+Successfully finished Verilog frontend.
+
+3. Executing PREP pass.
+
+3.1. Executing HIERARCHY pass (managing design hierarchy).
+
+3.2. Executing AST frontend in derive mode using pre-parsed AST for module `\skid_buffer_formal'.
+Generating RTLIL representation for module `\skid_buffer_formal'.
+
+3.2.1. Analyzing design hierarchy..
+Top module:  \skid_buffer_formal
+Parameter \DATA_WIDTH = 8
+Parameter \CLEAR_DATA_ON_RESET = 0
+
+3.2.2. Executing AST frontend in derive mode using pre-parsed AST for module `\skid_buffer'.
+Parameter \DATA_WIDTH = 8
+Parameter \CLEAR_DATA_ON_RESET = 0
+Generating RTLIL representation for module `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer'.
+
+3.2.3. Analyzing design hierarchy..
+Top module:  \skid_buffer_formal
+Used module:     $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer
+
+3.2.4. Analyzing design hierarchy..
+Top module:  \skid_buffer_formal
+Used module:     $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer
+Removing unused module `$abstract\skid_buffer_formal'.
+Removing unused module `$abstract\skid_buffer'.
+Removed 2 unused modules.
+Module skid_buffer_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3.3. Executing PROC pass (convert processes to netlists).
+
+3.3.1. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 1 empty switch in `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+Found and cleaned up 1 empty switch in `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+Cleaned up 2 empty switches.
+
+3.3.2. Executing PROC_RMDEAD pass (remove dead branches from decision trees).
+Removed 1 dead cases from process $proc$skid_buffer.sv:46$94 in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Marked 2 switch rules as full_case in process $proc$skid_buffer.sv:46$94 in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Marked 3 switch rules as full_case in process $proc$skid_buffer_formal.sv:42$13 in module skid_buffer_formal.
+Removed a total of 1 dead cases.
+
+3.3.3. Executing PROC_PRUNE pass (remove redundant assignments in processes).
+Removed 0 redundant assignments.
+Promoted 14 assignments to connections.
+
+3.3.4. Executing PROC_INIT pass (extract init attributes).
+Found init rule in `\skid_buffer_formal.$proc$skid_buffer_formal.sv:37$86'.
+  Set init value: \model_tail = 8'00000000
+Found init rule in `\skid_buffer_formal.$proc$skid_buffer_formal.sv:36$85'.
+  Set init value: \model_head = 8'00000000
+Found init rule in `\skid_buffer_formal.$proc$skid_buffer_formal.sv:35$84'.
+  Set init value: \model_count = 2'00
+Found init rule in `\skid_buffer_formal.$proc$skid_buffer_formal.sv:33$83'.
+  Set init value: \past_valid = 1'0
+
+3.3.5. Executing PROC_ARST pass (detect async resets in processes).
+
+3.3.6. Executing PROC_ROM pass (convert switches to ROMs).
+Converted 0 switches.
+<suppressed ~18 debug messages>
+
+3.3.7. Executing PROC_MUX pass (convert decision trees to multiplexers).
+Creating decoders for process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+     1/3: $0\occupancy[1:0]
+     2/3: $0\skid_data[7:0]
+     3/3: $0\head_data[7:0]
+Creating decoders for process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:0$87'.
+Creating decoders for process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:37$86'.
+Creating decoders for process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:36$85'.
+Creating decoders for process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:35$84'.
+Creating decoders for process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:33$83'.
+Creating decoders for process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+     1/20: $cover$skid_buffer_formal.sv:135$76_EN
+     2/20: $cover$skid_buffer_formal.sv:134$71_EN
+     3/20: $cover$skid_buffer_formal.sv:133$69_EN
+     4/20: $cover$skid_buffer_formal.sv:132$67_EN
+     5/20: $cover$skid_buffer_formal.sv:131$65_EN
+     6/20: $cover$skid_buffer_formal.sv:130$63_EN
+     7/20: $assert$skid_buffer_formal.sv:86$54_EN
+     8/20: $assert$skid_buffer_formal.sv:85$53_EN
+     9/20: $assert$skid_buffer_formal.sv:79$49_EN
+    10/20: $assert$skid_buffer_formal.sv:75$45_EN
+    11/20: $assert$skid_buffer_formal.sv:71$41_EN
+    12/20: $assert$skid_buffer_formal.sv:65$35_EN
+    13/20: $assert$skid_buffer_formal.sv:62$31_EN
+    14/20: $assert$skid_buffer_formal.sv:60$29_EN
+    15/20: $assume$skid_buffer_formal.sv:54$27_EN
+    16/20: $assume$skid_buffer_formal.sv:53$26_EN
+    17/20: $assume$skid_buffer_formal.sv:47$21_EN
+    18/20: $0\model_tail[7:0]
+    19/20: $0\model_head[7:0]
+    20/20: $0\model_count[1:0]
+
+3.3.8. Executing PROC_DLATCH pass (convert process syncs to latches).
+No latch inferred for signal `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.\in_ready' from process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:0$87'.
+No latch inferred for signal `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.\out_valid' from process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:0$87'.
+No latch inferred for signal `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.\out_data' from process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:0$87'.
+
+3.3.9. Executing PROC_DFF pass (convert process syncs to FFs).
+Creating register for signal `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.\head_data' using process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+  created $dff cell `$procdff$207' with positive edge clock.
+Creating register for signal `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.\skid_data' using process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+  created $dff cell `$procdff$208' with positive edge clock.
+Creating register for signal `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.\occupancy' using process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+  created $dff cell `$procdff$209' with positive edge clock.
+Creating register for signal `\skid_buffer_formal.\past_valid' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$210' with global clock.
+Creating register for signal `\skid_buffer_formal.\model_count' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$211' with global clock.
+Creating register for signal `\skid_buffer_formal.\model_head' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$212' with global clock.
+Creating register for signal `\skid_buffer_formal.\model_tail' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$213' with global clock.
+Creating register for signal `\skid_buffer_formal.$past$skid_buffer_formal.sv:50$1$0' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$214' with global clock.
+Creating register for signal `\skid_buffer_formal.$past$skid_buffer_formal.sv:51$2$0' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$215' with global clock.
+Creating register for signal `\skid_buffer_formal.$past$skid_buffer_formal.sv:54$3$0' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$216' with global clock.
+Creating register for signal `\skid_buffer_formal.$past$skid_buffer_formal.sv:82$4$0' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$217' with global clock.
+Creating register for signal `\skid_buffer_formal.$past$skid_buffer_formal.sv:83$5$0' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$218' with global clock.
+Creating register for signal `\skid_buffer_formal.$past$skid_buffer_formal.sv:86$6$0' using process `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+  created $ff cell `$procdff$219' with global clock.
+
+3.3.10. Executing PROC_MEMWR pass (convert process memory writes to cells).
+
+3.3.11. Executing PROC_CLEAN pass (remove empty switches from decision trees).
+Found and cleaned up 5 empty switches in `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+Removing empty process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:46$94'.
+Removing empty process `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$proc$skid_buffer.sv:0$87'.
+Removing empty process `skid_buffer_formal.$proc$skid_buffer_formal.sv:37$86'.
+Removing empty process `skid_buffer_formal.$proc$skid_buffer_formal.sv:36$85'.
+Removing empty process `skid_buffer_formal.$proc$skid_buffer_formal.sv:35$84'.
+Removing empty process `skid_buffer_formal.$proc$skid_buffer_formal.sv:33$83'.
+Found and cleaned up 13 empty switches in `\skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+Removing empty process `skid_buffer_formal.$proc$skid_buffer_formal.sv:42$13'.
+Cleaned up 18 empty switches.
+
+3.3.12. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+<suppressed ~5 debug messages>
+Optimizing module skid_buffer_formal.
+<suppressed ~9 debug messages>
+
+3.4. Executing FUTURE pass.
+
+3.5. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Optimizing module skid_buffer_formal.
+
+3.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+Finding unused cells or wires in module \skid_buffer_formal..
+Removed 3 unused cells and 86 unused wires.
+<suppressed ~5 debug messages>
+
+3.7. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer...
+Checking module skid_buffer_formal...
+Warning: Wire skid_buffer_formal.\clk is used but has no driver.
+Found and reported 1 problems.
+
+3.8. Executing OPT pass (performing simple optimizations).
+
+3.8.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Optimizing module skid_buffer_formal.
+
+3.8.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer'.
+<suppressed ~9 debug messages>
+Finding identical cells in module `\skid_buffer_formal'.
+<suppressed ~48 debug messages>
+Removed a total of 19 cells.
+
+3.8.3. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \skid_buffer_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~23 debug messages>
+
+3.8.4. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+  Optimizing cells in module \skid_buffer_formal.
+Performed a total of 0 changes.
+
+3.8.5. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer'.
+Finding identical cells in module `\skid_buffer_formal'.
+<suppressed ~30 debug messages>
+Removed a total of 10 cells.
+
+3.8.6. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+Finding unused cells or wires in module \skid_buffer_formal..
+Removed 0 unused cells and 29 unused wires.
+<suppressed ~2 debug messages>
+
+3.8.7. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Optimizing module skid_buffer_formal.
+
+3.8.8. Rerunning OPT passes. (Maybe there is more to do..)
+
+3.8.9. Executing OPT_MUXTREE pass (detect dead branches in mux trees).
+Running muxtree optimizer on module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Running muxtree optimizer on module \skid_buffer_formal..
+  Creating internal representation of mux trees.
+  Evaluating internal representation of mux trees.
+  Analyzing evaluation results.
+Removed 0 multiplexer ports.
+<suppressed ~14 debug messages>
+
+3.8.10. Executing OPT_REDUCE pass (consolidate $*mux and $reduce_* inputs).
+  Optimizing cells in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+  Optimizing cells in module \skid_buffer_formal.
+Performed a total of 0 changes.
+
+3.8.11. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer'.
+Finding identical cells in module `\skid_buffer_formal'.
+Removed a total of 0 cells.
+
+3.8.12. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+Finding unused cells or wires in module \skid_buffer_formal..
+
+3.8.13. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Optimizing module skid_buffer_formal.
+
+3.8.14. Finished OPT passes. (There is nothing left to do.)
+
+3.9. Executing WREDUCE pass (reducing word size of cells).
+Removed top 1 bits (of 2) from port B of cell $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$procmux$103_CMP0 ($eq).
+Removed top 30 bits (of 32) from port B of cell $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$lt$skid_buffer.sv:38$88 ($lt).
+Removed top 1 bits (of 2) from port B of cell $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$eq$skid_buffer.sv:68$97 ($eq).
+Removed top 1 bits (of 2) from port B of cell $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$add$skid_buffer.sv:72$98 ($add).
+Removed top 1 bits (of 2) from port B of cell $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.$sub$skid_buffer.sv:81$100 ($sub).
+Removed top 30 bits (of 32) from port B of cell skid_buffer_formal.$le$skid_buffer_formal.sv:60$30 ($le).
+Removed top 30 bits (of 32) from port B of cell skid_buffer_formal.$lt$skid_buffer_formal.sv:63$32 ($lt).
+Removed top 1 bits (of 2) from port B of cell skid_buffer_formal.$eq$skid_buffer_formal.sv:108$58 ($eq).
+Removed top 1 bits (of 2) from port B of cell skid_buffer_formal.$add$skid_buffer_formal.sv:111$59 ($add).
+Removed top 1 bits (of 2) from port B of cell skid_buffer_formal.$sub$skid_buffer_formal.sv:118$61 ($sub).
+Removed top 1 bits (of 2) from port B of cell skid_buffer_formal.$procmux$192_CMP0 ($eq).
+
+3.10. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+Finding unused cells or wires in module \skid_buffer_formal..
+
+3.11. Executing MEMORY_COLLECT pass (generating $mem cells).
+
+3.12. Executing OPT pass (performing simple optimizations).
+
+3.12.1. Executing OPT_EXPR pass (perform const folding).
+Optimizing module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer.
+Optimizing module skid_buffer_formal.
+
+3.12.2. Executing OPT_MERGE pass (detect identical cells).
+Finding identical cells in module `$paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer'.
+Finding identical cells in module `\skid_buffer_formal'.
+Removed a total of 0 cells.
+
+3.12.3. Executing OPT_CLEAN pass (remove unused cells and wires).
+Finding unused cells or wires in module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer..
+Finding unused cells or wires in module \skid_buffer_formal..
+
+3.12.4. Finished fast OPT passes.
+
+3.13. Printing statistics.
+
+=== $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer ===
+
+   Number of wires:                 33
+   Number of wire bits:            122
+   Number of public wires:          13
+   Number of public wire bits:      42
+   Number of ports:                  8
+   Number of port bits:             22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 27
+     $add                            1
+     $dff                            3
+     $eq                             5
+     $logic_and                      4
+     $logic_not                      1
+     $lt                             1
+     $mux                            8
+     $pmux                           2
+     $reduce_bool                    1
+     $sub                            1
+
+=== skid_buffer_formal ===
+
+   Number of wires:                 76
+   Number of wire bits:            179
+   Number of public wires:          14
+   Number of public wire bits:      43
+   Number of ports:                  0
+   Number of port bits:              0
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 90
+     $add                            1
+     $anyseq                         4
+     $check                         17
+     $eq                            10
+     $ff                            10
+     $le                             1
+     $logic_and                     16
+     $logic_not                      5
+     $lt                             1
+     $mux                           20
+     $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer      1
+     $pmux                           2
+     $reduce_bool                    1
+     $sub                            1
+
+=== design hierarchy ===
+
+   skid_buffer_formal                1
+     $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer      1
+
+   Number of wires:                109
+   Number of wire bits:            301
+   Number of public wires:          27
+   Number of public wire bits:      85
+   Number of ports:                  8
+   Number of port bits:             22
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                116
+     $add                            2
+     $anyseq                         4
+     $check                         17
+     $dff                            3
+     $eq                            15
+     $ff                            10
+     $le                             1
+     $logic_and                     20
+     $logic_not                      6
+     $lt                             2
+     $mux                           28
+     $pmux                           4
+     $reduce_bool                    2
+     $sub                            2
+
+3.14. Executing CHECK pass (checking for obvious problems).
+Checking module $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer...
+Checking module skid_buffer_formal...
+Warning: Wire skid_buffer_formal.\clk is used but has no driver.
+Found and reported 1 problems.
+
+4. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `skid_buffer_formal'. Setting top module to skid_buffer_formal.
+
+4.1. Analyzing design hierarchy..
+Top module:  \skid_buffer_formal
+Used module:     $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer
+
+4.2. Analyzing design hierarchy..
+Top module:  \skid_buffer_formal
+Used module:     $paramod$64dbc79b9b512dbb183f0a3cc313230675dccece\skid_buffer
+Removed 0 unused modules.
+Module skid_buffer_formal directly or indirectly contains formal properties -> setting "keep" attribute.
+
+5. Executing jny backend.
+
+6. Executing RTLIL backend.
+Output filename: ../model/design.il
+
+Warnings: 1 unique messages, 2 total
+End of script. Logfile hash: e149772005, CPU: user 0.08s system 0.04s, MEM: 17.30 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 22% 5x opt_clean (0 sec), 18% 6x opt_expr (0 sec), ...

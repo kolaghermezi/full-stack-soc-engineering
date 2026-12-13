@@ -1,0 +1,49 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "latch_count": 13,
+  "input_count": 27,
+  "clocks": [
+    {"edge": "posedge", "input": 1, "offset": 0, "path": ["\\clk"]}
+  ],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\advance"]},
+    {"input": 1, "offset": 0, "path": ["\\clk"]},
+    {"input": 2, "offset": 0, "path": ["\\req"]},
+    {"input": 3, "offset": 1, "path": ["\\req"]},
+    {"input": 4, "offset": 2, "path": ["\\req"]},
+    {"input": 5, "offset": 3, "path": ["\\req"]},
+    {"input": 6, "offset": 4, "path": ["\\req"]},
+    {"input": 7, "offset": 5, "path": ["\\req"]},
+    {"input": 8, "offset": 6, "path": ["\\req"]},
+    {"input": 9, "offset": 7, "path": ["\\req"]},
+    {"input": 10, "offset": 8, "path": ["\\req"]},
+    {"input": 11, "offset": 9, "path": ["\\req"]},
+    {"input": 12, "offset": 10, "path": ["\\req"]},
+    {"input": 13, "offset": 11, "path": ["\\req"]},
+    {"input": 14, "offset": 12, "path": ["\\req"]},
+    {"input": 15, "offset": 13, "path": ["\\req"]},
+    {"input": 16, "offset": 14, "path": ["\\req"]},
+    {"input": 17, "offset": 15, "path": ["\\req"]},
+    {"input": 18, "offset": 0, "path": ["\\rst_n"]}
+  ],
+  "seqs": [],
+  "inits": [
+    {"input": 26, "offset": 3, "path": ["\\old_dut", "\\priority_ptr"]},
+    {"input": 25, "offset": 2, "path": ["\\old_dut", "\\priority_ptr"]},
+    {"input": 24, "offset": 1, "path": ["\\old_dut", "\\priority_ptr"]},
+    {"input": 23, "offset": 0, "path": ["\\old_dut", "\\priority_ptr"]},
+    {"input": 22, "offset": 3, "path": ["\\new_dut", "\\priority_ptr"]},
+    {"input": 21, "offset": 2, "path": ["\\new_dut", "\\priority_ptr"]},
+    {"input": 20, "offset": 1, "path": ["\\new_dut", "\\priority_ptr"]},
+    {"input": 19, "offset": 0, "path": ["\\new_dut", "\\priority_ptr"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_assert_rr_equiv_sv_44_21"],
+    ["\\_witness_", "\\check_assert_rr_equiv_sv_45_23"]
+  ],
+  "assumes": [
+    ["$flatten\\old_dut.$auto$formalff.cc:758:execute$696"],
+    ["\\_witness_", "\\check_assume_rr_equiv_sv_39_19"]
+  ]
+}

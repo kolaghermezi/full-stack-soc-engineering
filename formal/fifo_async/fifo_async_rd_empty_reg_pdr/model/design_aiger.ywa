@@ -1,0 +1,60 @@
+{
+  "version": "Yosys Witness Aiger map",
+  "gennerator": "Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)",
+  "latch_count": 31,
+  "input_count": 40,
+  "clocks": [
+    {"edge": "posedge", "input": 10, "offset": 0, "path": ["\\rd_clk"]}
+  ],
+  "inputs": [
+    {"input": 0, "offset": 0, "path": ["\\in_data"]},
+    {"input": 1, "offset": 1, "path": ["\\in_data"]},
+    {"input": 2, "offset": 2, "path": ["\\in_data"]},
+    {"input": 3, "offset": 3, "path": ["\\in_data"]},
+    {"input": 4, "offset": 4, "path": ["\\in_data"]},
+    {"input": 5, "offset": 5, "path": ["\\in_data"]},
+    {"input": 6, "offset": 6, "path": ["\\in_data"]},
+    {"input": 7, "offset": 7, "path": ["\\in_data"]},
+    {"input": 8, "offset": 0, "path": ["\\in_valid"]},
+    {"input": 9, "offset": 0, "path": ["\\out_ready"]},
+    {"input": 10, "offset": 0, "path": ["\\rd_clk"]},
+    {"input": 11, "offset": 0, "path": ["\\rd_rst_n"]},
+    {"input": 12, "offset": 0, "path": ["\\wr_rst_n"]}
+  ],
+  "seqs": [],
+  "inits": [
+    {"input": 15, "offset": 0, "path": ["\\expected_empty"]},
+    {"input": 24, "offset": 2, "path": ["\\dut", "\\wr_ptr_gray"]},
+    {"input": 23, "offset": 1, "path": ["\\dut", "\\wr_ptr_gray"]},
+    {"input": 22, "offset": 0, "path": ["\\dut", "\\wr_ptr_gray"]},
+    {"input": 27, "offset": 2, "path": ["\\dut", "\\wr_ptr_bin"]},
+    {"input": 26, "offset": 1, "path": ["\\dut", "\\wr_ptr_bin"]},
+    {"input": 25, "offset": 0, "path": ["\\dut", "\\wr_ptr_bin"]},
+    {"input": 14, "offset": 0, "path": ["\\dut", "\\full"]},
+    {"input": 36, "offset": 2, "path": ["\\dut", "\\rd_ptr_gray"]},
+    {"input": 35, "offset": 1, "path": ["\\dut", "\\rd_ptr_gray"]},
+    {"input": 34, "offset": 0, "path": ["\\dut", "\\rd_ptr_gray"]},
+    {"input": 39, "offset": 2, "path": ["\\dut", "\\rd_ptr_bin"]},
+    {"input": 38, "offset": 1, "path": ["\\dut", "\\rd_ptr_bin"]},
+    {"input": 37, "offset": 0, "path": ["\\dut", "\\rd_ptr_bin"]},
+    {"input": 13, "offset": 0, "path": ["\\dut", "\\empty"]},
+    {"input": 30, "offset": 2, "path": ["\\dut", "\\rd_ptr_gray_sync2"]},
+    {"input": 29, "offset": 1, "path": ["\\dut", "\\rd_ptr_gray_sync2"]},
+    {"input": 28, "offset": 0, "path": ["\\dut", "\\rd_ptr_gray_sync2"]},
+    {"input": 33, "offset": 2, "path": ["\\dut", "\\rd_ptr_gray_sync1"]},
+    {"input": 32, "offset": 1, "path": ["\\dut", "\\rd_ptr_gray_sync1"]},
+    {"input": 31, "offset": 0, "path": ["\\dut", "\\rd_ptr_gray_sync1"]},
+    {"input": 18, "offset": 2, "path": ["\\dut", "\\wr_ptr_gray_sync2"]},
+    {"input": 17, "offset": 1, "path": ["\\dut", "\\wr_ptr_gray_sync2"]},
+    {"input": 16, "offset": 0, "path": ["\\dut", "\\wr_ptr_gray_sync2"]},
+    {"input": 21, "offset": 2, "path": ["\\dut", "\\wr_ptr_gray_sync1"]},
+    {"input": 20, "offset": 1, "path": ["\\dut", "\\wr_ptr_gray_sync1"]},
+    {"input": 19, "offset": 0, "path": ["\\dut", "\\wr_ptr_gray_sync1"]}
+  ],
+  "asserts": [
+    ["\\_witness_", "\\check_assert_fifo_async_rd_empty_reg_formal_sv_115_2"]
+  ],
+  "assumes": [
+    ["$flatten\\dut.$auto$formalff.cc:758:execute$136"]
+  ]
+}

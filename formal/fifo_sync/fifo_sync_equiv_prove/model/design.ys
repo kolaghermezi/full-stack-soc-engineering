@@ -1,0 +1,10 @@
+# running in formal/fifo_sync/fifo_sync_equiv_prove/src/
+read -formal -sv fifo_sync.sv
+read -formal -sv fifo_sync_instrumented.sv
+read -formal -sv fifo_sync_equiv_miter.sv
+prep -top fifo_sync_equiv_miter
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il

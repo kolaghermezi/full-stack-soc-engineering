@@ -1,0 +1,122 @@
+
+ /----------------------------------------------------------------------------\
+ |  yosys -- Yosys Open SYnthesis Suite                                       |
+ |  Copyright (C) 2012 - 2025  Claire Xenia Wolf <claire@yosyshq.com>         |
+ |  Distributed under an ISC-like license, type "license" to see terms        |
+ \----------------------------------------------------------------------------/
+ Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+
+-- Executing script file `design_smt2.ys' --
+
+1. Executing RTLIL frontend.
+Input filename: design_prep.il
+
+2. Executing HIERARCHY pass (managing design hierarchy).
+Attribute `top' found on module `rr_arbiter_cover'. Setting top module to rr_arbiter_cover.
+
+2.1. Analyzing design hierarchy..
+Top module:  \rr_arbiter_cover
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100
+
+2.2. Analyzing design hierarchy..
+Top module:  \rr_arbiter_cover
+Used module:     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100
+Removed 0 unused modules.
+Module rr_arbiter_cover directly or indirectly contains formal properties -> setting "keep" attribute.
+
+3. Executing FORMALFF pass.
+
+4. Executing DFFUNMAP pass (unmap clock enable and synchronous reset from FFs).
+
+5. Printing statistics.
+
+=== rr_arbiter_cover ===
+
+   Number of wires:                 33
+   Number of wire bits:             49
+   Number of public wires:           9
+   Number of public wire bits:      17
+   Number of ports:                  4
+   Number of port bits:              7
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 34
+     $add                            1
+     $anyinit                        2
+     $assume                         2
+     $cover                          4
+     $eq                             1
+     $ff                             6
+     $logic_and                      5
+     $logic_not                      2
+     $mux                            8
+     $not                            1
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100      1
+     $reduce_and                     1
+
+=== $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100 ===
+
+   Number of wires:                 37
+   Number of wire bits:             62
+   Number of public wires:          12
+   Number of public wire bits:      29
+   Number of ports:                  6
+   Number of port bits:             12
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 41
+     $add                            1
+     $anyinit                        1
+     $assume                         1
+     $eq                             1
+     $le                             4
+     $logic_and                     11
+     $logic_not                      6
+     $mux                            7
+     $not                            1
+     $or                             2
+     $reduce_or                      6
+
+=== design hierarchy ===
+
+   rr_arbiter_cover                  1
+     $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100      1
+
+   Number of wires:                 70
+   Number of wire bits:            111
+   Number of public wires:          21
+   Number of public wire bits:      46
+   Number of ports:                 10
+   Number of port bits:             19
+   Number of memories:               0
+   Number of memory bits:            0
+   Number of processes:              0
+   Number of cells:                 74
+     $add                            2
+     $anyinit                        3
+     $assume                         3
+     $cover                          4
+     $eq                             2
+     $ff                             6
+     $le                             4
+     $logic_and                     16
+     $logic_not                      8
+     $mux                           15
+     $not                            2
+     $or                             2
+     $reduce_and                     1
+     $reduce_or                      6
+
+6. Executing SMT2 backend.
+
+6.1. Executing BMUXMAP pass.
+
+6.2. Executing DEMUXMAP pass.
+Creating SMT-LIBv2 representation of module $paramod\rr_arbiter\NUM_REQ=32'00000000000000000000000000000100.
+Creating SMT-LIBv2 representation of module rr_arbiter_cover.
+
+End of script. Logfile hash: 5a44a1c747, CPU: user 0.01s system 0.01s, MEM: 16.84 MB peak
+Yosys 0.52 (git sha1 fee39a3284c90249e1d9684cf6944ffbbcbb8f90)
+Time spent: 56% 2x write_smt2 (0 sec), 29% 2x read_rtlil (0 sec), ...

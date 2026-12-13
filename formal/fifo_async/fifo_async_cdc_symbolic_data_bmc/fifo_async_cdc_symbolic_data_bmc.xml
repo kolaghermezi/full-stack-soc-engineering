@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-11-26T09:56:42" hostname="Saudado" package="fifo_async_cdc_symbolic_data_bmc" id="0" name="default" tests="11" errors="0" failures="0" time="234" skipped="1">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="build execution" time="0">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:383.13-383.40" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:383.13-383.40" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_383_33">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:385.13-385.46" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:385.13-385.46" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_385_34">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:399.13-399.53" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:399.13-399.53" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_399_38">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:413.13-413.54" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:413.13-413.54" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_413_42">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:427.13-427.55" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:427.13-427.55" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_427_45">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:441.13-444.14" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:441.13-444.14" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_441_48">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:458.13-461.14" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:458.13-461.14" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_458_51">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:463.13-466.14" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:463.13-466.14" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_463_54">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:468.13-468.38" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:468.13-468.38" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_468_57">
+</testcase>
+<testcase classname="default" name="Property ASSERT in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:469.13-469.40" time="0" type="ASSERT" location="fifo_async_cdc_symbolic_data_formal.sv:469.13-469.40" id="_witness_.check_assert_fifo_async_cdc_symbolic_data_formal_sv_469_60">
+</testcase>
+<testcase classname="default" name="Property COVER in fifo_async_cdc_symbolic_data_formal at fifo_async_cdc_symbolic_data_formal.sv:492.9-496.10" time="0" type="COVER" location="fifo_async_cdc_symbolic_data_formal.sv:492.9-496.10" id="_witness_.check_cover_fifo_async_cdc_symbolic_data_formal_sv_492_64">
+<skipped />
+</testcase>
+<system-out>SBY  9:52:47 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_symbolic_data_bmc'.
+SBY  9:52:47 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_async.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_symbolic_data_bmc/src/fifo_async.sv'.
+SBY  9:52:47 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_symbolic_data_formal.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_async/fifo_async_cdc_symbolic_data_bmc/src/fifo_async_cdc_symbolic_data_formal.sv'.
+SBY  9:52:47 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: smtbmc z3
+SBY  9:52:47 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] base: starting process &quot;cd formal/fifo_async/fifo_async_cdc_symbolic_data_bmc/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] base: finished (returncode=0)
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] prep: starting process &quot;cd formal/fifo_async/fifo_async_cdc_symbolic_data_bmc/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] prep: finished (returncode=0)
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] smt2: starting process &quot;cd formal/fifo_async/fifo_async_cdc_symbolic_data_bmc/model; yosys -ql design_smt2.log design_smt2.ys&quot;
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] smt2: finished (returncode=0)
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: starting process &quot;cd formal/fifo_async/fifo_async_cdc_symbolic_data_bmc; yosys-smtbmc -s z3 --presat --noprogress -t 20  --append 0 --dump-vcd engine_0/trace.vcd --dump-yw engine_0/trace.yw --dump-vlogtb engine_0/trace_tb.v --dump-smtc engine_0/trace.smtc model/design_smt2.smt2&quot;
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Solver: z3
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 0..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 0..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 1..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 1..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 2..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 2..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 3..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 3..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 4..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 4..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 5..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 5..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 6..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 6..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 7..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 7..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 8..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 8..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 9..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 9..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assumptions in step 10..
+SBY  9:52:48 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:00  Checking assertions in step 10..
+SBY  9:52:49 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:01  Checking assumptions in step 11..
+SBY  9:52:49 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:01  Checking assertions in step 11..
+SBY  9:52:50 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:02  Checking assumptions in step 12..
+SBY  9:52:50 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:02  Checking assertions in step 12..
+SBY  9:52:52 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:04  Checking assumptions in step 13..
+SBY  9:52:53 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:04  Checking assertions in step 13..
+SBY  9:52:57 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:08  Checking assumptions in step 14..
+SBY  9:52:57 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:09  Checking assertions in step 14..
+SBY  9:53:03 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:15  Checking assumptions in step 15..
+SBY  9:53:04 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:16  Checking assertions in step 15..
+SBY  9:53:26 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:38  Checking assumptions in step 16..
+SBY  9:53:26 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:38  Checking assertions in step 16..
+SBY  9:53:44 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:56  Checking assumptions in step 17..
+SBY  9:53:45 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:00:57  Checking assertions in step 17..
+SBY  9:54:28 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:01:40  Checking assumptions in step 18..
+SBY  9:54:29 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:01:41  Checking assertions in step 18..
+SBY  9:55:08 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:02:20  Checking assumptions in step 19..
+SBY  9:55:08 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:02:20  Checking assertions in step 19..
+SBY  9:56:08 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:03:20  waiting for solver (1 minute)
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: ##   0:03:54  Status: passed
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: finished (returncode=0)
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] engine_0: Status returned by engine: pass
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] summary: Elapsed clock time [H:MM:SS (secs)]: 0:03:54 (234)
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] summary: Elapsed process time [H:MM:SS (secs)]: 0:03:54 (234)
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] summary: engine_0 (smtbmc z3) returned pass
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] summary: engine_0 did not produce any traces
+SBY  9:56:42 [formal/fifo_async/fifo_async_cdc_symbolic_data_bmc] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

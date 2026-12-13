@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites>
+<testsuite timestamp="2026-11-27T11:43:17" hostname="Saudado" package="fifo_sync_equiv_pdr" id="0" name="default" tests="1" errors="0" failures="0" time="6" skipped="0">
+<properties>
+<property name="os" value="Linux"/>
+<property name="expect" value="PASS"/>
+<property name="status" value="PASS"/>
+</properties>
+<testcase classname="default" name="default" time="6">
+</testcase>
+<system-out>SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] Removing directory '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr'.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/rtl/common/fifo_sync.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr/src/fifo_sync.sv'.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_instrumented.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr/src/fifo_sync_instrumented.sv'.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] Copy '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_miter.sv' to '/home/mcjesus_abernathy/ca_soc_engineering/full-stack-soc/formal/fifo_sync/fifo_sync_equiv_pdr/src/fifo_sync_equiv_miter.sv'.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: abc pdr
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] base: starting process &quot;cd formal/fifo_sync/fifo_sync_equiv_pdr/src; yosys -ql ../model/design.log ../model/design.ys&quot;
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] base: finished (returncode=0)
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] prep: starting process &quot;cd formal/fifo_sync/fifo_sync_equiv_pdr/model; yosys -ql design_prep.log design_prep.ys&quot;
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] prep: finished (returncode=0)
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] aig: starting process &quot;cd formal/fifo_sync/fifo_sync_equiv_pdr/model; yosys -ql design_aiger.log design_aiger.ys&quot;
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] aig: finished (returncode=0)
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: starting process &quot;cd formal/fifo_sync/fifo_sync_equiv_pdr; yosys-abc -c 'read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw'&quot;
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: ABC command line: &quot;read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw&quot;.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Warning: The last 2 outputs are interpreted as constraints.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 219. MonoCNF = no. SkipGen = no. SolveAll = no.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 1 : 0 2                                                                 1     3      0.00 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 2 : 0 2 1                                                               1     4      0.00 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 3 : 0 7 28 56                                                           7    58      0.02 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 4 : 0 5 3 24 31 ~23                                                      1    58      0.02 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 5 : 0 5 3 24 27 14 ~23                                                   3    58      0.03 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 7 10 38 41 28 21 ~23                                              22    81      0.05 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 7 12 43 48 49 52 ~23                                              28    91      0.07 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 7 12 47 58 75 82 ~23                                               5   103      0.09 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 7 12 51 68 98 113 ~23                                              5   113      0.11 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 7 12 52 71 111 129 ~23                                             5   115      0.12 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 7 : 0 7 4 45 40 98 69 56 ~32                                             0   115      0.14 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 8 : 0 7 4 45 40 97 69 51 11 ~32                                          1   115      0.15 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 92 85 16 13 ~32                                     35   117      0.19 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 95 106 56 17 ~32                                    50   117      0.21 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 96 114 68 64 ~32                                    43   117      0.23 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 98 135 87 88 ~32                                    25   119      0.25 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 101 156 107 112 ~32                                 22   121      0.27 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 101 157 112 133 ~32                                 16   123      0.28 sec  T/O =  0  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Timing out on output 5 in frame 9 (retrying in next anytime pass).
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 7 4 46 41 103 101 157 112 133 ~32                                  0   123      0.28 sec  T/O =  1  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 10 : 0 7 4 45 39 80 52 72 34 66 130 ~32                                   0   123      0.31 sec  T/O =  1  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 11 : 0 7 4 45 39 80 52 70 33 57 86 43 ~32                                 2   123      0.34 sec  T/O =  1  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 7 4 45 39 80 52 70 33 56 36 8 64 ~42                               0   123      0.36 sec  T/O =  1  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 7 4 45 39 80 52 70 33 56 36 8 0 63 ~42                             0   123      0.38 sec  T/O =  1  PRV =  0
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Proved output 0 in frame -1386133680 (converged).
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Proved output 1 in frame 0 (converged).
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Proved output 2 in frame 0 (converged).
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Proved output 3 in frame 0 (converged).
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Proved output 4 in frame 0 (converged).
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 1 : 0 270 ~105                                                           0     0      0.03 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 2 : 0 4 266 ~105                                                         0     0      0.03 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 3 : 0 4 2 264 ~105                                                       0     0      0.03 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 4 : 0 4 2 12 252 ~105                                                    0     0      0.04 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 5 : 0 4 2 12 11 241 ~105                                                 0     0      0.04 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 4 2 12 11 50 191 ~105                                              0     0      0.04 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 7 : 0 4 2 12 11 50 39 152 ~105                                           0     0      0.04 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 8 : 0 4 2 12 11 50 39 55 97 ~105                                         0     0      0.05 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 51 41 75 39 101 ~105                                    11    45      0.07 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 52 43 97 57 124 ~105                                    11    65      0.10 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 54 45 118 72 153 ~105                                   10    72      0.12 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 55 47 136 91 182 ~105                                   12    88      0.14 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 57 49 157 109 210 ~105                                  10   102      0.17 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 58 51 175 126 238 ~105                                  11   108      0.19 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 60 53 193 145 266 ~105                                  11   112      0.21 sec  T/O =  0  PRV =  5
+SBY 11:43:11 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 60 53 197 152 280 ~105                                  11   113      0.22 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 10 : 0 4 2 12 11 41 30 111 81 231 96 ~102                                 0   113      0.27 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 11 : 0 4 2 12 11 41 30 111 81 229 82 15 ~102                              1   113      0.30 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 244 105 39 -1 ~102                           28   119      0.34 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 251 112 53 -1 ~102                           40   119      0.35 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Timing out on output 5 in frame 12 (retrying in next anytime pass).
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 251 112 53 -1 ~102                            0   119      0.35 sec  T/O =  1  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 222 122 55 10 -2 ~102               0   119      0.38 sec  T/O =  1  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: All outputs solved or timed out in frame 13.
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 1 : 0 698 ~102                                                           0     0      0.06 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 2 : 0 4 694 ~102                                                         0     0      0.06 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 3 : 0 4 2 692 ~102                                                       0     0      0.06 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 4 : 0 4 2 12 680 ~102                                                    0     0      0.06 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 5 : 0 4 2 12 11 669 ~102                                                 0     0      0.06 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 4 2 12 11 41 628 ~102                                              0     0      0.07 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 7 : 0 4 2 12 11 41 30 598 ~102                                           0     0      0.07 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 8 : 0 4 2 12 11 41 30 111 487 ~102                                       0     0      0.07 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 41 30 111 81 406 ~102                                    0     0      0.08 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 10 : 0 4 2 12 11 41 30 111 81 222 184 ~102                                0     0      0.10 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 11 : 0 4 2 12 11 41 30 111 81 222 122 62 ~102                             0     0      0.12 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 232 142 85 10 ~102                         33    33      0.17 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 236 148 106 54 ~102                        37    38      0.20 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 242 161 134 73 ~102                        19    42      0.22 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 245 166 163 108 ~102                       25    42      0.25 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 254 180 190 124 ~102                       24    54      0.27 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 255 186 212 169 ~102                       25    58      0.30 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 264 203 241 182 ~102                       28    66      0.32 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 267 213 264 213 ~102                       23    74      0.35 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 274 223 294 237 ~102                       22    78      0.37 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 274 223 300 256 ~102                       11    79      0.38 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 201 137 241 207 163 ~103                   21    90      0.50 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 202 140 255 226 197 ~103                   17    92      0.53 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 209 155 280 235 205 ~103                   29    92      0.56 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 209 157 296 263 234 ~103                   35    92      0.59 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 209 163 310 279 269 ~103                   16    96      0.62 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 209 163 314 291 284 ~103                   13    96      0.63 sec  T/O =  0  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Timing out on output 5 in frame 13 (retrying in next anytime pass).
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 209 163 314 291 284 ~103                    0    96      0.63 sec  T/O =  1  PRV =  5
+SBY 11:43:12 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 14 : 0 4 2 12 11 41 30 111 81 194 123 200 197 266 125 ~104                0    96      0.74 sec  T/O =  1  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: All outputs solved or timed out in frame 14.
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 1 : 0 1382 ~104                                                          0     0      0.17 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 2 : 0 4 1378 ~104                                                        0     0      0.18 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 3 : 0 4 2 1376 ~104                                                      0     0      0.18 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 4 : 0 4 2 12 1364 ~104                                                   0     0      0.18 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 5 : 0 4 2 12 11 1353 ~104                                                0     0      0.19 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 4 2 12 11 41 1312 ~104                                             0     0      0.19 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 7 : 0 4 2 12 11 41 30 1282 ~104                                          0     0      0.20 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 8 : 0 4 2 12 11 41 30 111 1171 ~104                                      0     0      0.21 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 41 30 111 81 1090 ~104                                   0     0      0.22 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 10 : 0 4 2 12 11 41 30 111 81 194 896 ~104                                0     0      0.24 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 11 : 0 4 2 12 11 41 30 111 81 194 122 774 ~104                            0     0      0.26 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 41 30 111 81 194 122 199 575 ~104                        0     0      0.30 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 200 135 229 201 387 ~104                   31    36      0.37 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 200 135 235 224 431 ~104                   28    43      0.41 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 207 146 265 235 437 ~104                   28    53      0.44 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 207 150 273 255 476 ~104                   25    62      0.46 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 215 164 300 270 480 ~104                   31    68      0.49 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 215 165 314 292 518 ~104                   33    70      0.52 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 222 181 338 295 527 ~104                   26    78      0.55 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 223 182 351 321 566 ~104                   29    82      0.58 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 230 200 374 326 576 ~104                   26    90      0.61 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 230 201 391 351 608 ~104                   27    95      0.64 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 241 214 409 356 625 ~104                   18    95      0.66 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 242 218 433 382 643 ~104                   31    95      0.69 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 243 229 449 391 670 ~104                   16    95      0.72 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 251 237 474 417 675 ~104                   33    95      0.75 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 253 241 484 428 716 ~104                   35    95      0.77 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 261 256 511 441 720 ~104                   31    95      0.80 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 41 30 111 81 261 256 518 456 761 ~104                   33    96      0.83 sec  T/O =  0  PRV =  5
+SBY 11:43:13 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 14 : 0 4 2 12 11 41 30 111 81 179 141 313 334 517 364 ~104                1    96      1.04 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 179 140 314 336 529 324 83 ~104            11   104      1.20 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 179 142 318 340 547 343 105 ~104           18   106      1.23 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 179 142 319 344 561 362 129 ~104           14   108      1.26 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 179 142 321 347 576 377 163 ~104           14   108      1.28 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 143 325 353 598 394 183 ~104           14   108      1.31 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 143 330 359 613 408 205 ~104           14   108      1.33 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 145 337 367 637 427 212 ~104           26   108      1.36 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 145 337 370 654 449 235 ~104           27   109      1.39 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 146 340 375 667 464 263 ~104           30   117      1.41 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 146 340 376 679 482 294 ~104           12   121      1.44 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 146 341 379 698 501 318 ~104           12   129      1.47 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 146 342 380 709 514 337 ~104           15   129      1.49 sec  T/O =  0  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Timing out on output 5 in frame 15 (retrying in next anytime pass).
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 41 30 111 81 180 146 342 380 709 514 337 ~104            0   129      1.49 sec  T/O =  1  PRV =  5
+SBY 11:43:14 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : ... 4 2 12 11 41 30 111 81 172 128 184 153 389 379 315 427 ~104      0   129      1.70 sec  T/O =  1  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: All outputs solved or timed out in frame 16.
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Starting new anytime pass, reusing clauses.
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Frame Clauses                                                     Max Queue Flops Time
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 1 : 0 1490 ~155                                                          0     0      0.43 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 2 : 0 4 1486 ~155                                                        0     0      0.44 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 3 : 0 4 2 1484 ~155                                                      0     0      0.44 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 4 : 0 4 2 12 1472 ~155                                                   0     0      0.45 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 5 : 0 4 2 12 11 1461 ~155                                                0     0      0.45 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 6 : 0 4 2 12 11 22 1439 ~155                                             0     0      0.46 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 7 : 0 4 2 12 11 22 11 1428 ~155                                          0     0      0.47 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 8 : 0 4 2 12 11 22 11 43 1385 ~155                                       0     0      0.47 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 9 : 0 4 2 12 11 22 11 43 36 1349 ~155                                    0     0      0.48 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 10 : 0 4 2 12 11 22 11 43 36 76 1273 ~155                                 0     0      0.49 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 11 : 0 4 2 12 11 22 11 43 36 76 53 1220 ~155                              0     0      0.51 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 12 : 0 4 2 12 11 22 11 43 36 76 53 87 1133 ~155                           0     0      0.52 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 13 : 0 4 2 12 11 22 11 43 36 76 53 87 81 1052 ~155                        0     0      0.54 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 14 : 0 4 2 12 11 22 11 43 36 76 53 87 81 261 791 ~155                     0     0      0.58 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 15 : 0 4 2 12 11 22 11 43 36 76 53 87 81 261 286 506 ~155                 1     3      0.63 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 81 265 302 258 290 ~134            21    36      0.76 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 81 268 316 284 316 ~134            22    54      0.78 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 81 271 324 309 352 ~134            23    70      0.81 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 81 278 337 343 364 ~134            24    80      0.85 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 285 344 363 398 ~134            16    83      0.88 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 289 359 387 422 ~134            19    84      0.91 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 292 365 407 455 ~134            21    88      0.94 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 296 375 438 482 ~134            26    96      0.98 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 301 387 464 507 ~134            19   108      1.02 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 308 398 489 533 ~134            21   120      1.05 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 16 : 0 4 2 12 11 22 11 43 36 76 53 87 82 308 398 493 547 ~134            10   120      1.06 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 17 : ... 4 2 12 11 22 11 43 36 76 53 87 67 126 166 262 298 622 ~134      14   120      1.29 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 17 : ... 4 2 12 11 22 11 43 36 76 53 87 67 126 167 273 323 654 ~134      16   120      1.32 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 17 : ... 4 2 12 11 22 11 43 36 76 53 87 67 128 181 297 342 661 ~134      24   121      1.35 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 17 : ... 4 2 12 11 22 11 43 36 76 53 87 68 131 183 308 357 694 ~134      25   121      1.37 sec  T/O =  0  PRV =  5
+SBY 11:43:15 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 17 : ... 4 2 12 11 22 11 43 36 76 53 87 68 131 189 326 378 720 ~134      16   121      1.40 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 17 : ... 4 2 12 11 22 11 43 36 76 53 87 68 131 189 328 383 732 ~134       8   121      1.41 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 18 : ... 2 12 11 22 11 43 36 76 53 85 64 91 135 240 316 443 408 ~135     30   121      1.62 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 18 : ... 2 12 11 22 11 43 36 76 53 85 64 91 135 242 323 469 443 ~135     31   121      1.65 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 12 11 22 11 43 36 76 53 85 62 79 94 149 118 93 63 989 ~135      20   123      1.85 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 94 161 128 107 75 1009 ~135       16   129      1.88 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 94 164 139 128 93 1022 ~135       24   129      1.91 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 95 173 150 138 103 1044 ~135      17   129      1.94 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 95 177 160 163 126 1050 ~135      30   129      1.97 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 95 187 174 181 128 1070 ~135      24   129      2.00 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 95 188 177 192 155 1102 ~135      26   129      2.03 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 97 196 188 207 164 1115 ~135      19   129      2.06 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 79 98 200 196 220 187 1136 ~135      25   129      2.10 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 83 103 208 205 236 196 1156 ~135     16   129      2.14 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 89 110 218 212 246 206 1170 ~135     17   129      2.17 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 89 110 230 228 270 218 1171 ~135     44   129      2.21 sec  T/O =  0  PRV =  5
+SBY 11:43:16 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 19 : ... 11 22 11 43 36 76 53 85 62 89 110 230 228 270 230 1209 ~135     43   129      2.23 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 20 : ... 11 22 11 43 36 76 53 85 60 71 52 52 35 39 58 35 442 ~1170       20   129      2.58 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 20 : ... 11 22 11 43 36 76 53 85 60 71 52 52 38 50 75 50 461 ~1170       18   129      2.61 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 21 : ... 11 22 11 43 36 76 53 85 60 71 52 49 28 29 36 27 13 47 ~1205     17   129      2.76 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 21 : ... 11 22 11 43 36 76 53 85 60 71 52 51 32 38 48 42 25 58 ~1205     19   129      2.79 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 21 : ... 11 22 11 43 36 76 53 85 60 71 52 51 32 40 52 53 34 86 ~1205     11   129      2.82 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 22 : ... 22 11 43 36 76 53 85 60 71 49 29 14 8 15 13 20 16 50 ~1042      16   129      2.93 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 22 : ... 22 11 43 36 76 53 85 60 71 49 29 14 8 15 13 20 16 53 ~1042       0   129      2.93 sec  T/O =  0  PRV =  5
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Proved output 5 in frame 22.
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: 23 : ... 43 36 76 53 85 60 71 49 29 14 0 0 0 0 0 0 -26 ~1107       0   129      2.99 sec  T/O =  0  PRV =  6
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Block =   54  Oblig = 10022  Clause =  6774  Call =116828 (sat=66.4%)  Cex =   0  Start = 351
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: SAT solving =     4.06 sec ( 65.03 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: unsat     =     0.75 sec ( 11.95 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: sat       =     3.31 sec ( 53.08 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Generalize  =     2.11 sec ( 33.87 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Push clause =     2.05 sec ( 32.84 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Ternary sim =     0.05 sec (  0.84 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Containment =     0.03 sec (  0.47 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: CNF compute =     0.14 sec (  2.18 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Refinement  =     0.00 sec (  0.00 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: TOTAL       =     6.24 sec (100.00 %)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Property proved.  Time =     6.25 sec
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Counter-example is not available.
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: finished (returncode=0)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] engine_0: Status returned by engine: PASS
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] summary: Elapsed clock time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] summary: Elapsed process time [H:MM:SS (secs)]: 0:00:06 (6)
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] summary: engine_0 (abc pdr) returned PASS
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] summary: engine_0 did not produce any traces
+SBY 11:43:17 [formal/fifo_sync/fifo_sync_equiv_pdr] DONE (PASS, rc=0)
+</system-out>
+<system-err>
+</system-err>
+</testsuite>
+</testsuites>

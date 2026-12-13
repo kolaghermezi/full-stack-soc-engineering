@@ -1,0 +1,75 @@
+ABC command line: "read_aiger model/design_aiger.aig; fold; strash; pdr -v -l; write_cex -a engine_0/trace.aiw".
+Warning: The last 4 outputs are interpreted as constraints.
+VarMax = 300. FrameMax = 10000. QueMax = 0. TimeMax = 319. MonoCNF = no. SkipGen = no. SolveAll = no.
+Proved output 10 in frame 0 (trivial).
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 7                                                                 1     9      0.02 sec  T/O =  0  PRV =  1
+Proved output 0 in frame 1.
+Proved output 1 in frame 1.
+2 : 0 3 159 ~2                                                           1   225      0.22 sec  T/O =  0  PRV =  3
+Timing out on output  5 in frame 2 (retrying in next anytime pass).
+2 : 0 3 160 ~2                                                           1   226      0.22 sec  T/O =  1  PRV =  3
+3 : 0 3 3 361 ~5                                                         1   363      0.47 sec  T/O =  1  PRV =  3
+Timing out on output  9 in frame 3 (retrying in next anytime pass).
+3 : 0 3 3 361 ~5                                                         0   363      0.47 sec  T/O =  2  PRV =  3
+Proved output 2 in frame 3.
+Proved output 3 in frame 3.
+Proved output 4 in frame 3.
+Proved output 6 in frame 3.
+Proved output 7 in frame 3.
+Proved output 8 in frame 3.
+4 : 0 3 3 154 0 ~212                                                     0   363      0.58 sec  T/O =  2  PRV =  9
+5 : 0 3 3 154 0 0 ~212                                                   0   363      0.63 sec  T/O =  2  PRV =  9
+All outputs solved or timed out in frame 5.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 160 ~212                                                           0     0      0.03 sec  T/O =  0  PRV =  9
+2 : 0 3 259 ~212                                                         1   166      0.18 sec  T/O =  0  PRV =  9
+3 : 0 3 3 285 ~212                                                       1   177      0.29 sec  T/O =  0  PRV =  9
+Timing out on output  5 in frame 3 (retrying in next anytime pass).
+3 : 0 3 3 338 ~212                                                       1   235      0.36 sec  T/O =  1  PRV =  9
+Proved output 9 in frame 3.
+4 : 0 3 3 256 29 ~265                                                    0   235      0.53 sec  T/O =  1  PRV = 10
+5 : 0 3 3 256 29 0 ~265                                                  0   235      0.58 sec  T/O =  1  PRV = 10
+All outputs solved or timed out in frame 5.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 291 ~265                                                           0     0      0.06 sec  T/O =  0  PRV = 10
+2 : 0 3 288 ~265                                                         0     0      0.07 sec  T/O =  0  PRV = 10
+3 : 0 3 3 512 ~265                                                       1   246      0.46 sec  T/O =  0  PRV = 10
+4 : 0 3 3 256 259 ~265                                                   2   251      0.65 sec  T/O =  0  PRV = 10
+Timing out on output  5 in frame 4 (retrying in next anytime pass).
+4 : 0 3 3 256 259 ~265                                                   0   251      0.65 sec  T/O =  1  PRV = 10
+5 : 0 3 3 254 254 2 ~269                                                 0   251      0.83 sec  T/O =  1  PRV = 10
+All outputs solved or timed out in frame 5.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 512 ~271                                                           0     0      0.24 sec  T/O =  0  PRV = 10
+2 : 0 2 510 ~271                                                         0     0      0.25 sec  T/O =  0  PRV = 10
+3 : 0 2 2 508 ~271                                                       0     0      0.27 sec  T/O =  0  PRV = 10
+4 : 0 2 2 254 686 ~271                                                   2   503      1.13 sec  T/O =  0  PRV = 10
+Timing out on output  5 in frame 4 (retrying in next anytime pass).
+4 : 0 2 2 254 686 ~271                                                   0   503      1.13 sec  T/O =  1  PRV = 10
+5 : 0 2 2 38 38 41 ~919                                                  0   503      1.38 sec  T/O =  1  PRV = 10
+All outputs solved or timed out in frame 5.
+Starting new anytime pass, reusing clauses.
+Frame Clauses                                                     Max Queue Flops Time
+1 : 0 39 ~960                                                            0     0      0.17 sec  T/O =  0  PRV = 10
+2 : 0 2 37 ~960                                                          0     0      0.18 sec  T/O =  0  PRV = 10
+3 : 0 2 2 35 ~960                                                        0     0      0.19 sec  T/O =  0  PRV = 10
+4 : 0 2 2 38 73 ~960                                                     2   147      0.39 sec  T/O =  0  PRV = 10
+Proved output 5 in frame 4.
+5 : 0 2 2 0 0 -40 ~1033                                           0   147      0.58 sec  T/O =  0  PRV = 11
+Block = 1041  Oblig =  1555  Clause =  1294  Call = 11624 (sat=71.2%)  Cex =   0  Start =  25
+SAT solving =     2.05 sec ( 51.08 %)
+unsat     =     0.16 sec (  3.95 %)
+sat       =     1.90 sec ( 47.13 %)
+Generalize  =     1.30 sec ( 32.35 %)
+Push clause =     0.58 sec ( 14.32 %)
+Ternary sim =     0.28 sec (  6.96 %)
+Containment =     0.01 sec (  0.29 %)
+CNF compute =     0.07 sec (  1.63 %)
+Refinement  =     0.00 sec (  0.00 %)
+TOTAL       =     4.02 sec (100.00 %)
+Property proved.  Time =     4.03 sec
+Counter-example is not available.

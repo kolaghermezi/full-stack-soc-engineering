@@ -1,0 +1,87 @@
+initial
+assume (= [$auto$clk2fflogic.cc:81:sample_control_edge$/clk#sampled$294] true)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$0/reset_sampled[0:0]#sampled$398] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$0/saw_read[0:0]#sampled$428] true)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$0/saw_simultaneous[0:0]#sampled$418] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$0/saw_write[0:0]#sampled$438] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$assert$fifo_sync_equiv_miter.sv:67$12_EN#sampled$332] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$assume$fifo_sync_equiv_miter.sv:61$9_EN#sampled$300] true)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$eq$fifo_sync_equiv_miter.sv:67$13_Y#sampled$394] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$eq$fifo_sync_equiv_miter.sv:68$15_Y#sampled$380] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$eq$fifo_sync_equiv_miter.sv:69$17_Y#sampled$366] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$eq$fifo_sync_equiv_miter.sv:70$19_Y#sampled$352] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$eq$fifo_sync_equiv_miter.sv:71$21_Y#sampled$338] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$eq$fifo_sync_equiv_miter.sv:74$23_Y#sampled$324] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$$logic_not$fifo_sync_equiv_miter.sv:55$38_Y#sampled$306] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$/first_edge#sampled$406] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$/reset_sampled#sampled$396] true)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$/saw_read#sampled$426] false)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$/saw_simultaneous#sampled$416] true)
+assume (= [$auto$clk2fflogic.cc:95:sample_data$/saw_write#sampled$436] false)
+assume (= [clk] true)
+assume (= [instrumented.$auto$clk2fflogic.cc:180:execute$mem#0#past_clk#/clk$446] false)
+assume (= [instrumented.$auto$clk2fflogic.cc:196:execute$mem#0#en_q$450] #xa5)
+assume (= [instrumented.$auto$clk2fflogic.cc:199:execute$mem#0#addr_q$452] #b10)
+assume (= [instrumented.$auto$clk2fflogic.cc:202:execute$mem#0#data_q$454] #x20)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$$0/occupancy[2:0]#sampled$480] #b010)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$$0/out_data[7:0]#sampled$490] #x02)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$$0/rd_ptr[1:0]#sampled$460] #b11)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$$0/wr_ptr[1:0]#sampled$470] #b10)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$/occupancy#sampled$478] #b000)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$/out_data#sampled$488] #x00)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$/rd_ptr#sampled$458] #b00)
+assume (= [instrumented.$auto$clk2fflogic.cc:95:sample_data$/wr_ptr#sampled$468] #b00)
+assume (= [production.$auto$clk2fflogic.cc:180:execute$mem#0#past_clk#/clk$498] true)
+assume (= [production.$auto$clk2fflogic.cc:196:execute$mem#0#en_q$502] #x80)
+assume (= [production.$auto$clk2fflogic.cc:199:execute$mem#0#addr_q$504] #b10)
+assume (= [production.$auto$clk2fflogic.cc:202:execute$mem#0#data_q$506] #x00)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$$0/occupancy[2:0]#sampled$532] #b000)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$$0/out_data[7:0]#sampled$542] #x00)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$$0/rd_ptr[1:0]#sampled$512] #b10)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$$0/wr_ptr[1:0]#sampled$522] #b00)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$/occupancy#sampled$530] #b010)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$/out_data#sampled$540] #x02)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$/rd_ptr#sampled$510] #b00)
+assume (= [production.$auto$clk2fflogic.cc:95:sample_data$/wr_ptr#sampled$520] #b01)
+assume (= (select [instrumented.mem] #b11) #x00)
+assume (= (select [instrumented.mem] #b00) #x08)
+assume (= (select [instrumented.mem] #b01) #x10)
+assume (= (select [instrumented.mem] #b10) #x40)
+assume (= (select [production.mem] #b00) #x00)
+assume (= (select [production.mem] #b01) #x08)
+assume (= (select [production.mem] #b10) #xf8)
+assume (= (select [production.mem] #b11) #x40)
+
+state 0
+
+state 1
+
+state 2
+
+state 3
+
+state 4
+
+state 5
+
+state 6
+
+state 7
+
+state 8
+
+state 9
+
+state 10
+
+state 11
+
+state 12
+
+state 13
+
+state 14
+
+state 15
+
+state 16

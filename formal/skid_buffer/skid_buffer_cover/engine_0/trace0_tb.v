@@ -1,0 +1,58 @@
+`ifndef VERILATOR
+module testbench;
+  reg [4095:0] vcdfile;
+  reg clock;
+`else
+module testbench(input clock, output reg genclock);
+  initial genclock = 1;
+`endif
+  reg genclock = 1;
+  reg [31:0] cycle = 0;
+  skid_buffer_formal UUT (
+
+  );
+`ifndef VERILATOR
+  initial begin
+    if ($value$plusargs("vcd=%s", vcdfile)) begin
+      $dumpfile(vcdfile);
+      $dumpvars(0, testbench);
+    end
+    #5 clock = 0;
+    while (genclock) begin
+      #5 clock = 0;
+      #5 clock = 1;
+    end
+  end
+`endif
+  initial begin
+`ifndef VERILATOR
+    #1;
+`endif
+    UUT._witness_.anyinit_procdff_214 = 1'b0;
+    UUT._witness_.anyinit_procdff_215 = 1'b0;
+    UUT._witness_.anyinit_procdff_216 = 8'b00000000;
+    UUT.dut.head_data = 8'b00000001;
+    UUT.dut.occupancy = 2'b10;
+    UUT.dut.skid_data = 8'b00000000;
+    UUT.model_count = 2'b00;
+    UUT.past_valid = 1'b0;
+
+    // state 0
+    UUT.rst_n = 1'b0;
+    UUT.in_valid = 1'b0;
+    UUT.in_data = 8'b00000000;
+    UUT.out_ready = 1'b1;
+  end
+  always @(posedge clock) begin
+    // state 1
+    if (cycle == 0) begin
+      UUT.rst_n <= 1'b1;
+      UUT.in_valid <= 1'b0;
+      UUT.in_data <= 8'b00000000;
+      UUT.out_ready <= 1'b0;
+    end
+
+    genclock <= cycle < 1;
+    cycle <= cycle + 1;
+  end
+endmodule

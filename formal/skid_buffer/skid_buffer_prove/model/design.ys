@@ -1,0 +1,8 @@
+# running in formal/skid_buffer/skid_buffer_prove/src/
+read -formal -sv skid_buffer.sv skid_buffer_formal.sv
+prep -top skid_buffer_formal
+
+hierarchy -smtcheck
+rename -witness
+write_jny -no-connections ../model/design.json
+write_rtlil ../model/design.il
